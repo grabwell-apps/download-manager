@@ -1,4 +1,4 @@
-# Changes
+# Grabwell Download Manager: what's new
 
 ## 0.2.2 (23 December 2026)
 
