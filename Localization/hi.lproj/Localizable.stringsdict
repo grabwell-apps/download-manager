@@ -1,0 +1,838 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>%@ downloaded in the last %lld hours (allowance: %lld MB).</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%2$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>पिछले %2$lld घंटे में %1$@ डाउनलोड हुआ (भत्ता: %3$lld MB)।</string>
+			<key>other</key>
+			<string>पिछले %2$lld घंटे में %1$@ डाउनलोड हुआ (भत्ता: %3$lld MB)।</string>
+		</dict>
+	</dict>
+	<key>%@: %lld of %lld videos</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%3$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%1$@: %2$lld में से %3$lld वीडियो</string>
+			<key>other</key>
+			<string>%1$@: %2$lld में से %3$lld वीडियो</string>
+		</dict>
+	</dict>
+	<key>%lld Downloads Selected</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%1$lld डाउनलोड चुना गया</string>
+			<key>other</key>
+			<string>%1$lld डाउनलोड चुने गए</string>
+		</dict>
+	</dict>
+	<key>%lld connections</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%1$lld कनेक्शन</string>
+			<key>other</key>
+			<string>%1$lld कनेक्शन</string>
+		</dict>
+	</dict>
+	<key>%lld downloads</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%1$lld डाउनलोड</string>
+			<key>other</key>
+			<string>%1$lld डाउनलोड</string>
+		</dict>
+	</dict>
+	<key>%lld downloads aren't finished. What they downloaded so far is deleted.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>एक डाउनलोड पूरा नहीं हुआ। अब तक जो डाउनलोड हुआ, वह हटा दिया जाएगा।</string>
+			<key>other</key>
+			<string>%1$lld डाउनलोड पूरे नहीं हुए। अब तक जो डाउनलोड हुआ, वह हटा दिया जाएगा।</string>
+		</dict>
+	</dict>
+	<key>%lld downloads failed.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%1$lld डाउनलोड विफल रहा।</string>
+			<key>other</key>
+			<string>%1$lld डाउनलोड विफल रहे।</string>
+		</dict>
+	</dict>
+	<key>%lld duplicates hidden</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%1$lld डुप्लिकेट छिपाया गया</string>
+			<key>other</key>
+			<string>%1$lld डुप्लिकेट छिपाए गए</string>
+		</dict>
+	</dict>
+	<key>%lld files</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%1$lld फ़ाइल</string>
+			<key>other</key>
+			<string>%1$lld फ़ाइलें</string>
+		</dict>
+	</dict>
+	<key>%lld files found</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%1$lld फ़ाइल मिली</string>
+			<key>other</key>
+			<string>%1$lld फ़ाइलें मिलीं</string>
+		</dict>
+	</dict>
+	<key>%lld files, %@ unpacked</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%1$lld फ़ाइल, %2$@ अनपैक हुई</string>
+			<key>other</key>
+			<string>%1$lld फ़ाइलें, %2$@ अनपैक हुईं</string>
+		</dict>
+	</dict>
+	<key>%lld files: %@ … %@</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%1$lld फ़ाइल: %2$@ … %3$@</string>
+			<key>other</key>
+			<string>%1$lld फ़ाइलें: %2$@ … %3$@</string>
+		</dict>
+	</dict>
+	<key>%lld leftover parts</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%1$lld बचा हुआ हिस्सा</string>
+			<key>other</key>
+			<string>%1$lld बचे हुए हिस्से</string>
+		</dict>
+	</dict>
+	<key>%lld levels on other sites</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>अन्य साइटों पर %1$lld स्तर</string>
+			<key>other</key>
+			<string>अन्य साइटों पर %1$lld स्तर</string>
+		</dict>
+	</dict>
+	<key>%lld levels on this site</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>इस साइट पर %1$lld स्तर</string>
+			<key>other</key>
+			<string>इस साइट पर %1$lld स्तर</string>
+		</dict>
+	</dict>
+	<key>%lld links from %@</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%2$@ से %1$lld लिंक</string>
+			<key>other</key>
+			<string>%2$@ से %1$lld लिंक</string>
+		</dict>
+	</dict>
+	<key>%lld links · level %lld</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%1$lld लिंक · स्तर %2$lld</string>
+			<key>other</key>
+			<string>%1$lld लिंक · स्तर %2$lld</string>
+		</dict>
+	</dict>
+	<key>%lld newer versions found, downloading</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%1$lld नया संस्करण मिला, डाउनलोड हो रहा है</string>
+			<key>other</key>
+			<string>%1$lld नए संस्करण मिले, डाउनलोड हो रहे हैं</string>
+		</dict>
+	</dict>
+	<key>%lld of %lld files</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%2$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%1$lld में से %2$lld फ़ाइल</string>
+			<key>other</key>
+			<string>%1$lld में से %2$lld फ़ाइलें</string>
+		</dict>
+	</dict>
+	<key>%lld of %lld files have newer versions</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%2$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%1$lld में से %2$lld फ़ाइल का नया संस्करण है</string>
+			<key>other</key>
+			<string>%1$lld में से %2$lld फ़ाइलों के नए संस्करण हैं</string>
+		</dict>
+	</dict>
+	<key>%lld other downloads are still running or waiting and will stop.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%1$lld अन्य डाउनलोड अभी चल रहा है या प्रतीक्षा में है और रुक जाएगा।</string>
+			<key>other</key>
+			<string>%1$lld अन्य डाउनलोड अभी चल रहे हैं या प्रतीक्षा में हैं और रुक जाएँगे।</string>
+		</dict>
+	</dict>
+	<key>%lld pages explored</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%1$lld पृष्ठ खोजा गया</string>
+			<key>other</key>
+			<string>%1$lld पृष्ठ खोजे गए</string>
+		</dict>
+	</dict>
+	<key>%lld pages not opened</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%1$lld पृष्ठ नहीं खोला गया</string>
+			<key>other</key>
+			<string>%1$lld पृष्ठ नहीं खोले गए</string>
+		</dict>
+	</dict>
+	<key>%lld percent</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%1$lld प्रतिशत</string>
+			<key>other</key>
+			<string>%1$lld प्रतिशत</string>
+		</dict>
+	</dict>
+	<key>%lld videos</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%1$lld वीडियो</string>
+			<key>other</key>
+			<string>%1$lld वीडियो</string>
+		</dict>
+	</dict>
+	<key>Added %lld addresses to %@ without starting.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%1$lld पता बिना शुरू किए %2$@ में जोड़ा गया।</string>
+			<key>other</key>
+			<string>%1$lld पते बिना शुरू किए %2$@ में जोड़े गए।</string>
+		</dict>
+	</dict>
+	<key>Added %lld downloads, paused</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%1$lld डाउनलोड रुका हुआ जोड़ा गया</string>
+			<key>other</key>
+			<string>%1$lld डाउनलोड रुके हुए जोड़े गए</string>
+		</dict>
+	</dict>
+	<key>Added %lld files to the list</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%1$lld फ़ाइल सूची में जोड़ी गई</string>
+			<key>other</key>
+			<string>%1$lld फ़ाइलें सूची में जोड़ी गईं</string>
+		</dict>
+	</dict>
+	<key>All %lld files are up to date</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>सभी %1$lld फ़ाइलें अप टू डेट हैं</string>
+			<key>other</key>
+			<string>सभी %1$lld फ़ाइलें अप टू डेट हैं</string>
+		</dict>
+	</dict>
+	<key>At most %lld addresses at once.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>एक बार में अधिकतम %1$lld पता।</string>
+			<key>other</key>
+			<string>एक बार में अधिकतम %1$lld पते।</string>
+		</dict>
+	</dict>
+	<key>Download %lld Videos</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%1$lld वीडियो डाउनलोड करें</string>
+			<key>other</key>
+			<string>%1$lld वीडियो डाउनलोड करें</string>
+		</dict>
+	</dict>
+	<key>Download %lld files at a time</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>एक बार में %1$lld फ़ाइल डाउनलोड करें</string>
+			<key>other</key>
+			<string>एक बार में %1$lld फ़ाइलें डाउनलोड करें</string>
+		</dict>
+	</dict>
+	<key>Download %lld videos of a playlist at a time</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>एक बार में प्लेलिस्ट का %1$lld वीडियो डाउनलोड करें</string>
+			<key>other</key>
+			<string>एक बार में प्लेलिस्ट के %1$lld वीडियो डाउनलोड करें</string>
+		</dict>
+	</dict>
+	<key>Every %lld hours</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>हर %1$lld घंटे में</string>
+			<key>other</key>
+			<string>हर %1$lld घंटे में</string>
+		</dict>
+	</dict>
+	<key>Every %lld minutes</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>हर %1$lld मिनट में</string>
+			<key>other</key>
+			<string>हर %1$lld मिनट में</string>
+		</dict>
+	</dict>
+	<key>Explore %lld pages at a time</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>एक बार में %1$lld पृष्ठ खोजें</string>
+			<key>other</key>
+			<string>एक बार में %1$lld पृष्ठ खोजें</string>
+		</dict>
+	</dict>
+	<key>In any %lld hours</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>किसी भी %1$lld घंटे में</string>
+			<key>other</key>
+			<string>किसी भी %1$lld घंटे में</string>
+		</dict>
+	</dict>
+	<key>Its %lld downloads move to the Main queue. </key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>इसका %1$lld डाउनलोड मुख्य कतार में चला जाता है। </string>
+			<key>other</key>
+			<string>इसके %1$lld डाउनलोड मुख्य कतार में चले जाते हैं। </string>
+		</dict>
+	</dict>
+	<key>Pause the %lld files this project is downloading; resume them from the list</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>इस प्रोजेक्ट की डाउनलोड हो रही %1$lld फ़ाइल रोकें; उसे सूची से फिर शुरू करें</string>
+			<key>other</key>
+			<string>इस प्रोजेक्ट की डाउनलोड हो रही %1$lld फ़ाइलें रोकें; उन्हें सूची से फिर शुरू करें</string>
+		</dict>
+	</dict>
+	<key>Remove %lld downloads from the list?</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%1$lld डाउनलोड सूची से हटाएँ?</string>
+			<key>other</key>
+			<string>%1$lld डाउनलोड सूची से हटाएँ?</string>
+		</dict>
+	</dict>
+	<key>Remove the playlist “%@” (%lld videos) from the list?</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%2$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>प्लेलिस्ट “%1$@” (%2$lld वीडियो) को सूची से हटाएँ?</string>
+			<key>other</key>
+			<string>प्लेलिस्ट “%1$@” (%2$lld वीडियो) को सूची से हटाएँ?</string>
+		</dict>
+	</dict>
+	<key>Sent %lld addresses to %@.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%2$@ को %1$lld पता भेजा गया।</string>
+			<key>other</key>
+			<string>%2$@ को %1$lld पते भेजे गए।</string>
+		</dict>
+	</dict>
+	<key>Sent %lld addresses to %@; downloading.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%2$@ को %1$lld पता भेजा गया; डाउनलोड हो रहा है।</string>
+			<key>other</key>
+			<string>%2$@ को %1$lld पते भेजे गए; डाउनलोड हो रहे हैं।</string>
+		</dict>
+	</dict>
+	<key>Showing the first %lld of %lld pictures.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%2$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%1$lld में से पहले %2$lld चित्र दिखाए जा रहे हैं।</string>
+			<key>other</key>
+			<string>%1$lld में से पहले %2$lld चित्र दिखाए जा रहे हैं।</string>
+		</dict>
+	</dict>
+	<key>Sleep, shut down and quit wait %lld seconds, so you can cancel.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>सोना, बंद करना और छोड़ना %1$lld सेकंड प्रतीक्षा करते हैं, ताकि आप रद्द कर सकें।</string>
+			<key>other</key>
+			<string>सोना, बंद करना और छोड़ना %1$lld सेकंड प्रतीक्षा करते हैं, ताकि आप रद्द कर सकें।</string>
+		</dict>
+	</dict>
+	<key>Start %lld Downloads</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%1$lld डाउनलोड शुरू करें</string>
+			<key>other</key>
+			<string>%1$lld डाउनलोड शुरू करें</string>
+		</dict>
+	</dict>
+	<key>The Mac wakes from sleep %lld minutes before each start. It can't start a Mac that is shut down.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>हर शुरुआत से %1$lld मिनट पहले Mac नींद से जागता है। यह बंद किए गए Mac को शुरू नहीं कर सकता।</string>
+			<key>other</key>
+			<string>हर शुरुआत से %1$lld मिनट पहले Mac नींद से जागता है। यह बंद किए गए Mac को शुरू नहीं कर सकता।</string>
+		</dict>
+	</dict>
+	<key>Try a failed download again: %lld times</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>विफल डाउनलोड फिर आज़माएँ: %1$lld बार</string>
+			<key>other</key>
+			<string>विफल डाउनलोड फिर आज़माएँ: %1$lld बार</string>
+		</dict>
+	</dict>
+	<key>Up to %lld connections fetch different parts of the file at once.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>एक साथ %1$lld कनेक्शन तक फ़ाइल के अलग-अलग हिस्से लाते हैं।</string>
+			<key>other</key>
+			<string>एक साथ %1$lld कनेक्शन तक फ़ाइल के अलग-अलग हिस्से लाते हैं।</string>
+		</dict>
+	</dict>
+	<key>Used in the last %lld hours: %@.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>पिछले %1$lld घंटे में इस्तेमाल: %2$@।</string>
+			<key>other</key>
+			<string>पिछले %1$lld घंटे में इस्तेमाल: %2$@।</string>
+		</dict>
+	</dict>
+	<key>Without a limit, a failed download goes to the end of the queue and is tried again every %lld seconds until it downloads. With a limit, the queue can finish and do what's set for when it's done.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>सीमा के बिना, विफल डाउनलोड कतार के अंत में चला जाता है और डाउनलोड होने तक हर %1$lld सेकंड में फिर आज़माया जाता है। सीमा होने पर कतार पूरी हो सकती है और पूरी होने के लिए जो सेट है वह कर सकती है।</string>
+			<key>other</key>
+			<string>सीमा के बिना, विफल डाउनलोड कतार के अंत में चला जाता है और डाउनलोड होने तक हर %1$lld सेकंड में फिर आज़माया जाता है। सीमा होने पर कतार पूरी हो सकती है और पूरी होने के लिए जो सेट है वह कर सकती है।</string>
+		</dict>
+	</dict>
+	<key>You get %lld seconds to change your mind first.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>पहले आपको मन बदलने के लिए %1$lld सेकंड मिलते हैं।</string>
+			<key>other</key>
+			<string>पहले आपको मन बदलने के लिए %1$lld सेकंड मिलते हैं।</string>
+		</dict>
+	</dict>
+</dict>
+</plist>

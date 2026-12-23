@@ -1,0 +1,4 @@
+/* pl: Info.plist text. {APP_NAME} is filled in when the app is built. */
+
+"NSAppleEventsUsageDescription" = "{APP_NAME} prosi program System Events o wyłączenie Twojego Maca, gdy wybierzesz „Wyłącz Maca” na moment zakończenia pobierania.";
+"Web Link" = "Łącze internetowe";

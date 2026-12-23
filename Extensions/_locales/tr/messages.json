@@ -1,0 +1,405 @@
+{
+  "extensionDescription": {
+    "message": "Linkleri ve indirmeleri Mac’inizdeki {APP_NAME} uygulamasına gönderir."
+  },
+  "menuDownloadLink": {
+    "message": "Linki {APP_NAME} ile İndir"
+  },
+  "menuDownloadMedia": {
+    "message": "Medyayı {APP_NAME} ile İndir"
+  },
+  "menuDownloadSelectedLinks": {
+    "message": "Seçili Linkleri {APP_NAME} ile İndir…"
+  },
+  "menuDownloadAllLinks": {
+    "message": "Tüm Linkleri {APP_NAME} ile İndir…"
+  },
+  "menuDownloadPageVideo": {
+    "message": "Bu Sayfadaki Videoyu {APP_NAME} ile İndir…"
+  },
+  "menuExploreSite": {
+    "message": "Bu Siteyi {APP_NAME} Site Yakalayıcı ile Tara…"
+  },
+  "errorNoWebLinks": {
+    "message": "Web linki bulunamadı."
+  },
+  "errorNotWebLink": {
+    "message": "Bu bir web linki değil."
+  },
+  "errorNotWebPage": {
+    "message": "Bu sayfa bir web sayfası değil (http veya https)."
+  },
+  "errorUnknown": {
+    "message": "Bilinmeyen hata"
+  },
+  "errorNoReply": {
+    "message": "{APP_NAME} yanıt vermedi"
+  },
+  "badgeSent": {
+    "message": "✓"
+  },
+  "badgeError": {
+    "message": "!"
+  },
+  "popupChecking": {
+    "message": "Denetleniyor…"
+  },
+  "popupConnected": {
+    "message": "$APP$ uygulamasına bağlı",
+    "placeholders": {
+      "app": {
+        "content": "$1",
+        "example": "Grabwell"
+      }
+    }
+  },
+  "popupConnectedVersion": {
+    "message": "$APP$ $VERSION$ uygulamasına bağlı",
+    "placeholders": {
+      "app": {
+        "content": "$1",
+        "example": "Grabwell"
+      },
+      "version": {
+        "content": "$2",
+        "example": "0.2.0"
+      }
+    }
+  },
+  "popupCannotReach": {
+    "message": "{APP_NAME} uygulamasına ulaşılamıyor"
+  },
+  "popupHelpSafari": {
+    "message": "{APP_NAME} uygulamasını bir kez açın, sonra yeniden deneyin."
+  },
+  "popupHelpConnect": {
+    "message": "{APP_NAME} uygulamasını açın, Ayarlar › Tarayıcılar’ı seçin ve Bağla’ya tıklayın. O zamana kadar indirmeler tarayıcıda kalır."
+  },
+  "popupTakeOver": {
+    "message": "İndirmeleri devral"
+  },
+  "popupTakeOverOnSite": {
+    "message": "$SITE$ sitesinde devral",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "popupDownloadPageLinks": {
+    "message": "Bu sayfadaki linkleri indir…"
+  },
+  "popupDownloadPageMedia": {
+    "message": "Bu sayfadaki medyayı indir…"
+  },
+  "popupExploreSite": {
+    "message": "Bu siteyi tara…"
+  },
+  "popupSkipNext": {
+    "message": "Sonraki indirmeyi tarayıcıya bırak"
+  },
+  "popupSkipNextDone": {
+    "message": "Sonraki indirme (bir dakika içinde) tarayıcıda kalacak"
+  },
+  "popupSettings": {
+    "message": "Ayarlar"
+  },
+  "popupSending": {
+    "message": "Gönderiliyor…"
+  },
+  "popupLookingForMedia": {
+    "message": "Medya aranıyor…"
+  },
+  "optionsPageTitle": {
+    "message": "{APP_NAME} uzantısı ayarları"
+  },
+  "optionsHeading": {
+    "message": "{APP_NAME} tarayıcı uzantısı"
+  },
+  "optionsIntro": {
+    "message": "Bu tarayıcıdaki linkleri ve indirmeleri Mac’inizdeki {APP_NAME} uygulamasına gönderir."
+  },
+  "optionsSectionCapture": {
+    "message": "İndirmeleri devralma"
+  },
+  "optionsNoCaptureSafari": {
+    "message": "Safari, uzantıların indirmelerini devralmasına izin vermez. {APP_NAME} uygulamasına bir şey göndermek için sağ tık menüsünü, bir linke ⌥-tıklamayı veya video oynatıcılarının üzerindeki düğmeyi kullanın."
+  },
+  "optionsCapture": {
+    "message": "Tarayıcının başlattığı indirmeleri {APP_NAME} uygulamasına gönder"
+  },
+  "optionsFileTypes": {
+    "message": "Dosya türleri"
+  },
+  "optionsFileTypesNote": {
+    "message": "Boşlukla ayrılmış dosya uzantıları. Diğer dosyalar her zamanki gibi tarayıcıda iner."
+  },
+  "optionsRestoreDefaultTypes": {
+    "message": "Varsayılan Türleri Geri Yükle"
+  },
+  "optionsMinSize": {
+    "message": "Devralınacak en küçük boyut (KB)"
+  },
+  "optionsMinSizeNote": {
+    "message": "0 her boyutu devralır. Boyutunu tarayıcının henüz bilmediği indirmeler her zaman devralınır."
+  },
+  "optionsExcludedSites": {
+    "message": "Dokunulmayacak siteler ve adresler"
+  },
+  "optionsExcludedSitesNote": {
+    "message": "Her satıra bir tane. example.com alt alan adlarını da kapsar. * içeren satır bir adres kalıbıdır: https://example.org/files/* veya *.example.net/*.zip (* herhangi bir şey anlamına gelir)."
+  },
+  "optionsClearList": {
+    "message": "Listeyi Temizle"
+  },
+  "optionsCapturePrivate": {
+    "message": "Özel pencerelerdeki indirmeleri de devral"
+  },
+  "optionsSendCookies": {
+    "message": "Her linkle sitenin çerezlerini gönder"
+  },
+  "optionsSectionClicks": {
+    "message": "Linklere tıklama"
+  },
+  "optionsForceKey": {
+    "message": "Bir linki {APP_NAME} uygulamasına göndermek için tıklarken basılı tutun"
+  },
+  "keyOption": {
+    "message": "⌥ Option"
+  },
+  "keyOptionShift": {
+    "message": "⌥⇧ Option-Shift"
+  },
+  "keyControlOption": {
+    "message": "⌃⌥ Control-Option"
+  },
+  "keyNone": {
+    "message": "Tuş yok"
+  },
+  "optionsForceKeyNote": {
+    "message": "Linki dosya türü ne olursa olsun gönderir; tarayıcının sayfa olarak açacağı bir link olsa bile."
+  },
+  "optionsForceKeyHold": {
+    "message": "Tuşu basılı tutmak, başlayan sonraki indirmeyi de gönderir (“indirmeniz birkaç saniye içinde başlayacak” sayfaları için)"
+  },
+  "optionsForceKeySkipsPages": {
+    "message": "Tuş, sayfalara, resimlere ve betiklere giden linkleri tarayıcıya bırakır"
+  },
+  "optionsSkipKey": {
+    "message": "Bir linki tarayıcının indirmesi için tıklarken basılı tutun"
+  },
+  "optionsSelectionPanel": {
+    "message": "Seçili metindeki linkleri indirmeyi öner"
+  },
+  "optionsSelectionPanelMini": {
+    "message": "Bu düğmeyi küçült (yalnızca simge)"
+  },
+  "optionsSelectionPanelSites": {
+    "message": "Yalnızca bu sitelerde"
+  },
+  "optionsSelectionPanelSitesPlaceholder": {
+    "message": "Tüm siteler"
+  },
+  "optionsSelectionPanelSitesNote": {
+    "message": "Her satıra bir tane, yukarıdaki liste gibi. Boşsa her yerde önerilir."
+  },
+  "optionsSectionMenu": {
+    "message": "Sağ tık menüsü"
+  },
+  "optionsMenuLink": {
+    "message": "Linki İndir"
+  },
+  "optionsMenuMedia": {
+    "message": "Medyayı İndir (resim, video, ses)"
+  },
+  "optionsMenuSelection": {
+    "message": "Seçili Linkleri İndir"
+  },
+  "optionsMenuPage": {
+    "message": "Tüm Linkleri İndir (sayfadaki)"
+  },
+  "optionsMenuPageVideo": {
+    "message": "Bu Sayfadaki Videoyu İndir"
+  },
+  "optionsMenuGrab": {
+    "message": "Bu Siteyi Site Yakalayıcı ile Tara"
+  },
+  "optionsCookiesNote": {
+    "message": "Çerezler olmadan, sitede oturum açmanızı gerektiren indirmeler uygulamada başarısız olur. Özel pencereler için çerezler asla gönderilmez."
+  },
+  "optionsSectionPlayers": {
+    "message": "Video ve ses oynatıcıları"
+  },
+  "optionsMediaButton": {
+    "message": "Video ve ses oynatıcılarının üzerinde indirme düğmesi göster"
+  },
+  "optionsMediaButtonMini": {
+    "message": "Düğmeyi küçült (yalnızca simge)"
+  },
+  "optionsMediaButtonVideo": {
+    "message": "Video oynatıcılarının üzerinde"
+  },
+  "optionsMediaButtonAudio": {
+    "message": "Ses oynatıcılarının üzerinde"
+  },
+  "optionsMediaButtonHideDRM": {
+    "message": "DRM korumalı oynatıcıların üzerinde düğme olmasın"
+  },
+  "optionsMediaMinSeconds": {
+    "message": "Yalnızca en az bu uzunluktaki medya için (saniye)"
+  },
+  "optionsMediaMinSecondsNote": {
+    "message": "0 her uzunlukta gösterir. Aksi halde önizleme ve reklam gibi kısa klipler düğme almaz. Uzunluğu henüz bilinmeyen medya her zaman düğme alır."
+  },
+  "optionsMediaButtonNote": {
+    "message": "Düğme, sıradan bir web dosyası olduğunda oynatıcının dosyasını sunar. Parçalar halinde yayın yapan oynatıcılar ve DRM korumalı medya bu şekilde indirilemez (yukarıda onlar için kapatılmadıkça düğme bunu belirtir). Lütfen her sitenin koşullarına uyun. Yukarıda listelenen siteler de düğme almaz."
+  },
+  "optionsSaved": {
+    "message": "Kaydedildi."
+  },
+  "optionsSectionPrivacy": {
+    "message": "Bu uzantı neyi, nereye gönderir"
+  },
+  "optionsPrivacyIntro": {
+    "message": "Komutlarından birini kullandığınızda veya bir indirme devralındığında uzantı, tarayıcının yerel mesajlaşması (native messaging) aracılığıyla bu Mac’teki {APP_NAME} uygulamasına şunları iletir:"
+  },
+  "optionsPrivacyItemLink": {
+    "message": "linkin adresi, sayfadaki metni ve tarayıcı biliyorsa dosyanın adı, boyutu ve türü;"
+  },
+  "optionsPrivacyItemPage": {
+    "message": "linkin bulunduğu sayfanın adresi ve başlığı;"
+  },
+  "optionsPrivacyItemUserAgent": {
+    "message": "tarayıcınızın user-agent dizesi;"
+  },
+  "optionsPrivacyItemCookies": {
+    "message": "yukarıdaki ayar açıksa sitenin o linke ait çerezleri."
+  },
+  "optionsPrivacyMedia": {
+    "message": "Oynatıcı düğmesinde dosya sunabilmek için uzantı, bir sekmenin oynattığı ses ve video dosyalarının adreslerini not eder. Bu liste o sekme için tarayıcının belleğinde kalır, sekme başka bir sayfaya geçtiğinde temizlenir ve yalnızca düğmeye tıkladığınızda gönderilir."
+  },
+  "optionsPrivacyNothingElse": {
+    "message": "Ağ üzerinden hiçbir şey göndermez ve başka hiç kimseye bir şey iletmez. Uygulama bunları yalnızca indirme isteklerini yapmak için kullanır, çerezleri asla indirme listesiyle birlikte kaydetmez (bitmemiş bir indirmenin çerezleri, uygulamanın ayarlarından bunu kapatmadığınız sürece indirme bitene kadar macOS Anahtar Zinciri’nde bekler) ve sayfa adresi, dosyanın Finder’daki “Nereden” bilgisi olur. Uzantı, bir sayfanın linklerini yalnızca bir “… Linkleri İndir” komutunu seçtiğinizde okur."
+  },
+  "playerDownloadVideo": {
+    "message": "Videoyu indir"
+  },
+  "playerDownloadAudio": {
+    "message": "Sesi indir"
+  },
+  "playerSending": {
+    "message": "Gönderiliyor…"
+  },
+  "playerSent": {
+    "message": "Gönderildi"
+  },
+  "playerNotSent": {
+    "message": "Gönderilmedi"
+  },
+  "playerNoAnswer": {
+    "message": "İndirme yöneticisi yanıt vermedi."
+  },
+  "playerDRM": {
+    "message": "Bu oynatıcının medyası korumalı (DRM), bu yüzden indirilemez."
+  },
+  "playerStreamsInPieces": {
+    "message": "Bu oynatıcı medyayı parçalar halinde yayınlıyor. Sağ tık menüsünden “Bu Sayfadaki Videoyu İndir”i kullanın."
+  },
+  "playerNoMediaYet": {
+    "message": "Bu oynatıcı için henüz medya dosyası bulunamadı. Oynatmaya başlayın, sonra yeniden deneyin."
+  },
+  "playerFindOnPage": {
+    "message": "Bu sayfadaki videoyu bul"
+  },
+  "playerDownloadCover": {
+    "message": "Kapak görselini indir"
+  },
+  "playerChooseQualityInApp": {
+    "message": "Kaliteyi uygulamada seçin"
+  },
+  "playerChooseQualityInAppHost": {
+    "message": "Kaliteyi uygulamada seçin · $HOST$",
+    "placeholders": {
+      "host": {
+        "content": "$1",
+        "example": "cdn.example.com"
+      }
+    }
+  },
+  "playerStreamDASH": {
+    "message": "Video yayını (DASH)"
+  },
+  "playerStreamHLS": {
+    "message": "Video yayını (HLS)"
+  },
+  "playerChooseInAppWithSizes": {
+    "message": "Uygulamada boyutlarıyla seçin"
+  },
+  "sizeBytes": {
+    "message": "$SIZE$ bayt",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "512"
+      }
+    }
+  },
+  "sizeKB": {
+    "message": "$SIZE$ KB",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "640.5"
+      }
+    }
+  },
+  "sizeMB": {
+    "message": "$SIZE$ MB",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "12.3"
+      }
+    }
+  },
+  "sizeGB": {
+    "message": "$SIZE$ GB",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "1.4"
+      }
+    }
+  },
+  "qualityBest": {
+    "message": "En iyi kalite"
+  },
+  "qualityHeight": {
+    "message": "$HEIGHT$p",
+    "placeholders": {
+      "height": {
+        "content": "$1",
+        "example": "720"
+      }
+    }
+  },
+  "qualityAudioOnly": {
+    "message": "Yalnızca ses"
+  },
+  "qualityOther": {
+    "message": "Diğer kaliteler…"
+  },
+  "selectionDownloadLink": {
+    "message": "Linki {APP_NAME} ile indir"
+  },
+  "selectionDownloadLinks": {
+    "message": "Linkleri {APP_NAME} ile indir ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  }
+}

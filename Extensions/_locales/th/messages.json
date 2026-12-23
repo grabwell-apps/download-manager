@@ -1,0 +1,405 @@
+{
+  "extensionDescription": {
+    "message": "ส่งลิงก์และดาวน์โหลดไปยัง {APP_NAME} บน Mac ของคุณ"
+  },
+  "menuDownloadLink": {
+    "message": "ดาวน์โหลดลิงก์ด้วย {APP_NAME}"
+  },
+  "menuDownloadMedia": {
+    "message": "ดาวน์โหลดสื่อด้วย {APP_NAME}"
+  },
+  "menuDownloadSelectedLinks": {
+    "message": "ดาวน์โหลดลิงก์ที่เลือกด้วย {APP_NAME}…"
+  },
+  "menuDownloadAllLinks": {
+    "message": "ดาวน์โหลดลิงก์ทั้งหมดด้วย {APP_NAME}…"
+  },
+  "menuDownloadPageVideo": {
+    "message": "ดาวน์โหลดวิดีโอในหน้านี้ด้วย {APP_NAME}…"
+  },
+  "menuExploreSite": {
+    "message": "สำรวจไซต์นี้ด้วยตัวดึงเว็บไซต์ของ {APP_NAME}…"
+  },
+  "errorNoWebLinks": {
+    "message": "ไม่พบลิงก์เว็บ"
+  },
+  "errorNotWebLink": {
+    "message": "นั่นไม่ใช่ลิงก์เว็บ"
+  },
+  "errorNotWebPage": {
+    "message": "หน้านี้ไม่ใช่หน้าเว็บ (http หรือ https)"
+  },
+  "errorUnknown": {
+    "message": "ข้อผิดพลาดที่ไม่รู้จัก"
+  },
+  "errorNoReply": {
+    "message": "ไม่มีการตอบกลับจาก {APP_NAME}"
+  },
+  "badgeSent": {
+    "message": "✓"
+  },
+  "badgeError": {
+    "message": "!"
+  },
+  "popupChecking": {
+    "message": "กำลังตรวจสอบ…"
+  },
+  "popupConnected": {
+    "message": "เชื่อมต่อกับ $APP$ แล้ว",
+    "placeholders": {
+      "app": {
+        "content": "$1",
+        "example": "Grabwell"
+      }
+    }
+  },
+  "popupConnectedVersion": {
+    "message": "เชื่อมต่อกับ $APP$ $VERSION$ แล้ว",
+    "placeholders": {
+      "app": {
+        "content": "$1",
+        "example": "Grabwell"
+      },
+      "version": {
+        "content": "$2",
+        "example": "0.2.0"
+      }
+    }
+  },
+  "popupCannotReach": {
+    "message": "ติดต่อ {APP_NAME} ไม่ได้"
+  },
+  "popupHelpSafari": {
+    "message": "เปิด {APP_NAME} หนึ่งครั้ง แล้วลองอีกครั้ง"
+  },
+  "popupHelpConnect": {
+    "message": "เปิด {APP_NAME} เลือก การตั้งค่า › เบราว์เซอร์ แล้วคลิก เชื่อมต่อ จนกว่าจะถึงตอนนั้นดาวน์โหลดจะยังอยู่ในเบราว์เซอร์"
+  },
+  "popupTakeOver": {
+    "message": "รับช่วงดาวน์โหลด"
+  },
+  "popupTakeOverOnSite": {
+    "message": "รับช่วงบน $SITE$",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "popupDownloadPageLinks": {
+    "message": "ดาวน์โหลดลิงก์ในหน้านี้…"
+  },
+  "popupDownloadPageMedia": {
+    "message": "ดาวน์โหลดสื่อในหน้านี้…"
+  },
+  "popupExploreSite": {
+    "message": "สำรวจไซต์นี้…"
+  },
+  "popupSkipNext": {
+    "message": "ให้เบราว์เซอร์จัดการดาวน์โหลดถัดไป"
+  },
+  "popupSkipNextDone": {
+    "message": "ดาวน์โหลดถัดไป (ภายในหนึ่งนาที) จะอยู่ในเบราว์เซอร์"
+  },
+  "popupSettings": {
+    "message": "การตั้งค่า"
+  },
+  "popupSending": {
+    "message": "กำลังส่ง…"
+  },
+  "popupLookingForMedia": {
+    "message": "กำลังค้นหาสื่อ…"
+  },
+  "optionsPageTitle": {
+    "message": "การตั้งค่าส่วนขยาย {APP_NAME}"
+  },
+  "optionsHeading": {
+    "message": "ส่วนขยายเบราว์เซอร์ {APP_NAME}"
+  },
+  "optionsIntro": {
+    "message": "ส่งลิงก์และดาวน์โหลดจากเบราว์เซอร์นี้ไปยัง {APP_NAME} บน Mac ของคุณ"
+  },
+  "optionsSectionCapture": {
+    "message": "การรับช่วงดาวน์โหลด"
+  },
+  "optionsNoCaptureSafari": {
+    "message": "Safari ไม่อนุญาตให้ส่วนขยายรับช่วงดาวน์โหลด ใช้เมนูคลิกขวา คลิกลิงก์พร้อมกด ⌥ หรือปุ่มเหนือเครื่องเล่นวิดีโอเพื่อส่งไปยัง {APP_NAME}"
+  },
+  "optionsCapture": {
+    "message": "ส่งดาวน์โหลดที่เบราว์เซอร์เริ่มไปยัง {APP_NAME}"
+  },
+  "optionsFileTypes": {
+    "message": "ประเภทไฟล์"
+  },
+  "optionsFileTypesNote": {
+    "message": "นามสกุลไฟล์คั่นด้วยช่องว่าง ไฟล์อื่นจะดาวน์โหลดในเบราว์เซอร์ตามปกติ"
+  },
+  "optionsRestoreDefaultTypes": {
+    "message": "คืนค่าประเภทเริ่มต้น"
+  },
+  "optionsMinSize": {
+    "message": "ขนาดเล็กที่สุดที่จะรับช่วง (KB)"
+  },
+  "optionsMinSizeNote": {
+    "message": "0 คือรับทุกขนาด ดาวน์โหลดที่เบราว์เซอร์ยังไม่ทราบขนาดจะถูกรับช่วงเสมอ"
+  },
+  "optionsExcludedSites": {
+    "message": "ไซต์และที่อยู่ที่จะไม่รับช่วง"
+  },
+  "optionsExcludedSitesNote": {
+    "message": "บรรทัดละหนึ่งรายการ example.com ครอบคลุมโดเมนย่อยด้วย บรรทัดที่มี * คือรูปแบบที่อยู่: https://example.org/files/* หรือ *.example.net/*.zip (* แทนอะไรก็ได้)"
+  },
+  "optionsClearList": {
+    "message": "ล้างรายการ"
+  },
+  "optionsCapturePrivate": {
+    "message": "รับช่วงดาวน์โหลดในหน้าต่างส่วนตัวด้วย"
+  },
+  "optionsSendCookies": {
+    "message": "ส่งคุกกี้ของไซต์ไปพร้อมกับแต่ละลิงก์"
+  },
+  "optionsSectionClicks": {
+    "message": "การคลิกลิงก์"
+  },
+  "optionsForceKey": {
+    "message": "กดค้างไว้ขณะคลิกลิงก์เพื่อส่งไปยัง {APP_NAME}"
+  },
+  "keyOption": {
+    "message": "⌥ Option"
+  },
+  "keyOptionShift": {
+    "message": "⌥⇧ Option-Shift"
+  },
+  "keyControlOption": {
+    "message": "⌃⌥ Control-Option"
+  },
+  "keyNone": {
+    "message": "ไม่ใช้ปุ่ม"
+  },
+  "optionsForceKeyNote": {
+    "message": "ส่งลิงก์ไม่ว่าจะเป็นไฟล์ประเภทใด แม้แต่ไฟล์ที่เบราว์เซอร์นี้จะเปิดเป็นหน้าเว็บ"
+  },
+  "optionsForceKeyHold": {
+    "message": "การกดปุ่มค้างไว้จะส่งดาวน์โหลดถัดไปที่เริ่มด้วย (สำหรับหน้าแบบ “ดาวน์โหลดจะเริ่มในไม่กี่วินาที”)"
+  },
+  "optionsForceKeySkipsPages": {
+    "message": "ปุ่มนี้จะปล่อยลิงก์ไปยังหน้าเว็บ รูปภาพ และสคริปต์ให้เบราว์เซอร์จัดการ"
+  },
+  "optionsSkipKey": {
+    "message": "กดค้างไว้ขณะคลิกลิงก์เพื่อให้เบราว์เซอร์ดาวน์โหลดเอง"
+  },
+  "optionsSelectionPanel": {
+    "message": "เสนอให้ดาวน์โหลดลิงก์ในข้อความที่เลือก"
+  },
+  "optionsSelectionPanelMini": {
+    "message": "ทำให้ปุ่มนั้นเล็ก (แสดงเฉพาะไอคอน)"
+  },
+  "optionsSelectionPanelSites": {
+    "message": "เฉพาะบนไซต์เหล่านี้"
+  },
+  "optionsSelectionPanelSitesPlaceholder": {
+    "message": "ทุกไซต์"
+  },
+  "optionsSelectionPanelSitesNote": {
+    "message": "บรรทัดละหนึ่งรายการ เหมือนรายการด้านบน หากว่างไว้จะเสนอทุกที่"
+  },
+  "optionsSectionMenu": {
+    "message": "เมนูคลิกขวา"
+  },
+  "optionsMenuLink": {
+    "message": "ดาวน์โหลดลิงก์"
+  },
+  "optionsMenuMedia": {
+    "message": "ดาวน์โหลดสื่อ (รูปภาพ วิดีโอ เสียง)"
+  },
+  "optionsMenuSelection": {
+    "message": "ดาวน์โหลดลิงก์ที่เลือก"
+  },
+  "optionsMenuPage": {
+    "message": "ดาวน์โหลดลิงก์ทั้งหมด (ในหน้า)"
+  },
+  "optionsMenuPageVideo": {
+    "message": "ดาวน์โหลดวิดีโอในหน้านี้"
+  },
+  "optionsMenuGrab": {
+    "message": "สำรวจไซต์นี้ด้วยตัวดึงเว็บไซต์"
+  },
+  "optionsCookiesNote": {
+    "message": "หากไม่มีคุกกี้ ดาวน์โหลดที่ต้องลงชื่อเข้าใช้ไซต์จะล้มเหลวในแอป และจะไม่มีการส่งคุกกี้จากหน้าต่างส่วนตัว"
+  },
+  "optionsSectionPlayers": {
+    "message": "เครื่องเล่นวิดีโอและเสียง"
+  },
+  "optionsMediaButton": {
+    "message": "แสดงปุ่มดาวน์โหลดเหนือเครื่องเล่นวิดีโอและเสียง"
+  },
+  "optionsMediaButtonMini": {
+    "message": "ทำให้ปุ่มเล็ก (แสดงเฉพาะไอคอน)"
+  },
+  "optionsMediaButtonVideo": {
+    "message": "เหนือเครื่องเล่นวิดีโอ"
+  },
+  "optionsMediaButtonAudio": {
+    "message": "เหนือเครื่องเล่นเสียง"
+  },
+  "optionsMediaButtonHideDRM": {
+    "message": "ไม่แสดงปุ่มเหนือเครื่องเล่นที่ป้องกันด้วย DRM"
+  },
+  "optionsMediaMinSeconds": {
+    "message": "เฉพาะสื่อที่ยาวอย่างน้อยเท่านี้ (วินาที)"
+  },
+  "optionsMediaMinSecondsNote": {
+    "message": "0 คือแสดงสำหรับทุกความยาว หากตั้งค่าอื่น คลิปสั้น ๆ เช่น ตัวอย่างและโฆษณาจะไม่มีปุ่ม สื่อที่ยังไม่ทราบความยาวจะมีปุ่มเสมอ"
+  },
+  "optionsMediaButtonNote": {
+    "message": "ปุ่มจะเสนอไฟล์ของเครื่องเล่นเมื่อเป็นไฟล์เว็บธรรมดา เครื่องเล่นที่สตรีมเป็นส่วน ๆ และสื่อที่ป้องกันด้วย DRM ไม่สามารถดาวน์โหลดด้วยวิธีนี้ได้ (ปุ่มจะแจ้งไว้ เว้นแต่ปิดไว้สำหรับกรณีนั้นด้านบน) โปรดเคารพข้อกำหนดของแต่ละไซต์ ไซต์ในรายการด้านบนจะไม่มีปุ่มเช่นกัน"
+  },
+  "optionsSaved": {
+    "message": "บันทึกแล้ว"
+  },
+  "optionsSectionPrivacy": {
+    "message": "สิ่งที่ส่วนขยายนี้ส่ง และส่งไปที่ใด"
+  },
+  "optionsPrivacyIntro": {
+    "message": "เมื่อคุณใช้คำสั่งของส่วนขยาย หรือเมื่อมีการรับช่วงดาวน์โหลด ส่วนขยายจะส่งข้อมูลต่อไปนี้ไปยัง {APP_NAME} บน Mac เครื่องนี้ผ่าน native messaging ของเบราว์เซอร์:"
+  },
+  "optionsPrivacyItemLink": {
+    "message": "ที่อยู่ของลิงก์ ข้อความของลิงก์บนหน้า และชื่อ ขนาด และประเภทของไฟล์เมื่อเบราว์เซอร์ทราบ"
+  },
+  "optionsPrivacyItemPage": {
+    "message": "ที่อยู่และชื่อเรื่องของหน้าที่มีลิงก์นั้น"
+  },
+  "optionsPrivacyItemUserAgent": {
+    "message": "สตริง user-agent ของเบราว์เซอร์ของคุณ"
+  },
+  "optionsPrivacyItemCookies": {
+    "message": "คุกกี้ของไซต์สำหรับลิงก์นั้น หากเปิดการตั้งค่าด้านบนไว้"
+  },
+  "optionsPrivacyMedia": {
+    "message": "เพื่อเสนอไฟล์ในปุ่มของเครื่องเล่น ส่วนขยายจะจดที่อยู่ของไฟล์เสียงและวิดีโอที่แท็บเล่น รายการนี้อยู่ในหน่วยความจำของเบราว์เซอร์สำหรับแท็บนั้น จะถูกล้างเมื่อแท็บไปยังหน้าอื่น และจะส่งเฉพาะเมื่อคุณคลิกปุ่ม"
+  },
+  "optionsPrivacyNothingElse": {
+    "message": "ส่วนขยายไม่ส่งสิ่งใดผ่านเครือข่ายและไม่ส่งให้ผู้อื่น แอปใช้ข้อมูลเหล่านี้เพื่อสร้างคำขอดาวน์โหลดเท่านั้น ไม่บันทึกคุกกี้พร้อมกับรายการดาวน์โหลดเลย (คุกกี้ของดาวน์โหลดที่ยังไม่เสร็จจะรออยู่ในพวงกุญแจของ macOS จนกว่าจะดาวน์โหลดเสร็จ เว้นแต่คุณจะปิดตัวเลือกนี้ในการตั้งค่าของแอป) และที่อยู่ของหน้าจะกลายเป็น “ที่มา” ของไฟล์ใน Finder ส่วนขยายจะอ่านลิงก์ของหน้าเฉพาะเมื่อคุณเลือกคำสั่ง “ดาวน์โหลดลิงก์…”"
+  },
+  "playerDownloadVideo": {
+    "message": "ดาวน์โหลดวิดีโอ"
+  },
+  "playerDownloadAudio": {
+    "message": "ดาวน์โหลดเสียง"
+  },
+  "playerSending": {
+    "message": "กำลังส่ง…"
+  },
+  "playerSent": {
+    "message": "ส่งแล้ว"
+  },
+  "playerNotSent": {
+    "message": "ส่งไม่สำเร็จ"
+  },
+  "playerNoAnswer": {
+    "message": "ตัวจัดการดาวน์โหลดไม่ตอบกลับ"
+  },
+  "playerDRM": {
+    "message": "สื่อของเครื่องเล่นนี้ได้รับการป้องกัน (DRM) จึงไม่สามารถดาวน์โหลดได้"
+  },
+  "playerStreamsInPieces": {
+    "message": "เครื่องเล่นนี้สตรีมสื่อเป็นส่วน ๆ ใช้ “ดาวน์โหลดวิดีโอในหน้านี้” จากเมนูคลิกขวา"
+  },
+  "playerNoMediaYet": {
+    "message": "ยังไม่พบไฟล์สื่อสำหรับเครื่องเล่นนี้ เริ่มเล่นก่อน แล้วลองอีกครั้ง"
+  },
+  "playerFindOnPage": {
+    "message": "ค้นหาวิดีโอในหน้านี้"
+  },
+  "playerDownloadCover": {
+    "message": "ดาวน์โหลดภาพปก"
+  },
+  "playerChooseQualityInApp": {
+    "message": "เลือกคุณภาพในแอป"
+  },
+  "playerChooseQualityInAppHost": {
+    "message": "เลือกคุณภาพในแอป · $HOST$",
+    "placeholders": {
+      "host": {
+        "content": "$1",
+        "example": "cdn.example.com"
+      }
+    }
+  },
+  "playerStreamDASH": {
+    "message": "สตรีมวิดีโอ (DASH)"
+  },
+  "playerStreamHLS": {
+    "message": "สตรีมวิดีโอ (HLS)"
+  },
+  "playerChooseInAppWithSizes": {
+    "message": "เลือกในแอป พร้อมขนาด"
+  },
+  "sizeBytes": {
+    "message": "$SIZE$ ไบต์",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "512"
+      }
+    }
+  },
+  "sizeKB": {
+    "message": "$SIZE$ KB",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "640.5"
+      }
+    }
+  },
+  "sizeMB": {
+    "message": "$SIZE$ MB",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "12.3"
+      }
+    }
+  },
+  "sizeGB": {
+    "message": "$SIZE$ GB",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "1.4"
+      }
+    }
+  },
+  "qualityBest": {
+    "message": "คุณภาพดีที่สุด"
+  },
+  "qualityHeight": {
+    "message": "$HEIGHT$p",
+    "placeholders": {
+      "height": {
+        "content": "$1",
+        "example": "720"
+      }
+    }
+  },
+  "qualityAudioOnly": {
+    "message": "เฉพาะเสียง"
+  },
+  "qualityOther": {
+    "message": "คุณภาพอื่น ๆ…"
+  },
+  "selectionDownloadLink": {
+    "message": "ดาวน์โหลดลิงก์ด้วย {APP_NAME}"
+  },
+  "selectionDownloadLinks": {
+    "message": "ดาวน์โหลดลิงก์ด้วย {APP_NAME} ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  }
+}

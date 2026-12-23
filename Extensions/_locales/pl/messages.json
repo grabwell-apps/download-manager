@@ -1,0 +1,405 @@
+{
+  "extensionDescription": {
+    "message": "Wysyłaj łącza i pobrania do programu {APP_NAME} na Macu."
+  },
+  "menuDownloadLink": {
+    "message": "Pobierz łącze za pomocą {APP_NAME}"
+  },
+  "menuDownloadMedia": {
+    "message": "Pobierz multimedia za pomocą {APP_NAME}"
+  },
+  "menuDownloadSelectedLinks": {
+    "message": "Pobierz zaznaczone łącza za pomocą {APP_NAME}…"
+  },
+  "menuDownloadAllLinks": {
+    "message": "Pobierz wszystkie łącza za pomocą {APP_NAME}…"
+  },
+  "menuDownloadPageVideo": {
+    "message": "Pobierz wideo na tej stronie za pomocą {APP_NAME}…"
+  },
+  "menuExploreSite": {
+    "message": "Przeszukaj tę witrynę za pomocą Pobierania witryn w {APP_NAME}…"
+  },
+  "errorNoWebLinks": {
+    "message": "Nie znaleziono łączy internetowych."
+  },
+  "errorNotWebLink": {
+    "message": "To nie jest łącze internetowe."
+  },
+  "errorNotWebPage": {
+    "message": "Ta strona nie jest stroną internetową (http lub https)."
+  },
+  "errorUnknown": {
+    "message": "Nieznany błąd"
+  },
+  "errorNoReply": {
+    "message": "Brak odpowiedzi od programu {APP_NAME}"
+  },
+  "badgeSent": {
+    "message": "✓"
+  },
+  "badgeError": {
+    "message": "!"
+  },
+  "popupChecking": {
+    "message": "Sprawdzanie…"
+  },
+  "popupConnected": {
+    "message": "Połączono z $APP$",
+    "placeholders": {
+      "app": {
+        "content": "$1",
+        "example": "Grabwell"
+      }
+    }
+  },
+  "popupConnectedVersion": {
+    "message": "Połączono z $APP$ $VERSION$",
+    "placeholders": {
+      "app": {
+        "content": "$1",
+        "example": "Grabwell"
+      },
+      "version": {
+        "content": "$2",
+        "example": "0.2.0"
+      }
+    }
+  },
+  "popupCannotReach": {
+    "message": "Brak połączenia z programem {APP_NAME}"
+  },
+  "popupHelpSafari": {
+    "message": "Otwórz raz program {APP_NAME}, a potem spróbuj ponownie."
+  },
+  "popupHelpConnect": {
+    "message": "Otwórz program {APP_NAME}, wybierz Ustawienia › Przeglądarki i kliknij Połącz. Do tego czasu pobrania pozostają w przeglądarce."
+  },
+  "popupTakeOver": {
+    "message": "Przejmuj pobrania"
+  },
+  "popupTakeOverOnSite": {
+    "message": "Przejmuj w witrynie $SITE$",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "popupDownloadPageLinks": {
+    "message": "Pobierz łącza z tej strony…"
+  },
+  "popupDownloadPageMedia": {
+    "message": "Pobierz multimedia z tej strony…"
+  },
+  "popupExploreSite": {
+    "message": "Przeszukaj tę witrynę…"
+  },
+  "popupSkipNext": {
+    "message": "Pozwól przeglądarce obsłużyć następne pobieranie"
+  },
+  "popupSkipNextDone": {
+    "message": "Następne pobieranie (w ciągu minuty) zostanie w przeglądarce"
+  },
+  "popupSettings": {
+    "message": "Ustawienia"
+  },
+  "popupSending": {
+    "message": "Wysyłanie…"
+  },
+  "popupLookingForMedia": {
+    "message": "Szukanie multimediów…"
+  },
+  "optionsPageTitle": {
+    "message": "Ustawienia rozszerzenia {APP_NAME}"
+  },
+  "optionsHeading": {
+    "message": "Rozszerzenie przeglądarki {APP_NAME}"
+  },
+  "optionsIntro": {
+    "message": "Wysyła łącza i pobrania z tej przeglądarki do programu {APP_NAME} na Macu."
+  },
+  "optionsSectionCapture": {
+    "message": "Przejmowanie pobrań"
+  },
+  "optionsNoCaptureSafari": {
+    "message": "Safari nie pozwala rozszerzeniom przejmować swoich pobrań. Aby wysłać coś do programu {APP_NAME}, użyj menu kontekstowego, kliknij łącze z ⌥ lub użyj przycisku nad odtwarzaczami wideo."
+  },
+  "optionsCapture": {
+    "message": "Wysyłaj do programu {APP_NAME} pobrania rozpoczęte przez przeglądarkę"
+  },
+  "optionsFileTypes": {
+    "message": "Typy plików"
+  },
+  "optionsFileTypesNote": {
+    "message": "Rozszerzenia plików rozdzielone spacjami. Inne pliki pobierają się w przeglądarce jak zwykle."
+  },
+  "optionsRestoreDefaultTypes": {
+    "message": "Przywróć domyślne typy"
+  },
+  "optionsMinSize": {
+    "message": "Najmniejszy rozmiar do przejęcia (KB)"
+  },
+  "optionsMinSizeNote": {
+    "message": "0 przejmuje każdy rozmiar. Pobrania, których rozmiaru przeglądarka jeszcze nie zna, są zawsze przejmowane."
+  },
+  "optionsExcludedSites": {
+    "message": "Witryny i adresy do pominięcia"
+  },
+  "optionsExcludedSitesNote": {
+    "message": "Po jednym w wierszu. example.com obejmuje też swoje subdomeny. Wiersz ze znakiem * to wzorzec adresu: https://example.org/files/* lub *.example.net/*.zip (* oznacza cokolwiek)."
+  },
+  "optionsClearList": {
+    "message": "Wyczyść listę"
+  },
+  "optionsCapturePrivate": {
+    "message": "Przejmuj też pobrania w oknach prywatnych"
+  },
+  "optionsSendCookies": {
+    "message": "Wysyłaj pliki cookie witryny z każdym łączem"
+  },
+  "optionsSectionClicks": {
+    "message": "Klikanie łączy"
+  },
+  "optionsForceKey": {
+    "message": "Przytrzymaj podczas klikania łącza, aby wysłać je do programu {APP_NAME}"
+  },
+  "keyOption": {
+    "message": "⌥ Option"
+  },
+  "keyOptionShift": {
+    "message": "⌥⇧ Option-Shift"
+  },
+  "keyControlOption": {
+    "message": "⌃⌥ Control-Option"
+  },
+  "keyNone": {
+    "message": "Bez klawisza"
+  },
+  "optionsForceKeyNote": {
+    "message": "Wysyła łącze bez względu na typ pliku, nawet taki, który ta przeglądarka otworzyłaby jako stronę."
+  },
+  "optionsForceKeyHold": {
+    "message": "Przytrzymanie klawisza wysyła też następne rozpoczęte pobieranie (dla stron typu „pobieranie rozpocznie się za kilka sekund”)"
+  },
+  "optionsForceKeySkipsPages": {
+    "message": "Klawisz zostawia przeglądarce łącza do stron, obrazów i skryptów"
+  },
+  "optionsSkipKey": {
+    "message": "Przytrzymaj podczas klikania łącza, aby pobrała je przeglądarka"
+  },
+  "optionsSelectionPanel": {
+    "message": "Proponuj pobranie łączy z zaznaczonego tekstu"
+  },
+  "optionsSelectionPanelMini": {
+    "message": "Zmniejsz ten przycisk (tylko ikona)"
+  },
+  "optionsSelectionPanelSites": {
+    "message": "Tylko w tych witrynach"
+  },
+  "optionsSelectionPanelSitesPlaceholder": {
+    "message": "Każda witryna"
+  },
+  "optionsSelectionPanelSitesNote": {
+    "message": "Po jednej w wierszu, jak na liście powyżej. Puste oznacza wszędzie."
+  },
+  "optionsSectionMenu": {
+    "message": "Menu kontekstowe"
+  },
+  "optionsMenuLink": {
+    "message": "Pobierz łącze"
+  },
+  "optionsMenuMedia": {
+    "message": "Pobierz multimedia (obrazy, wideo, audio)"
+  },
+  "optionsMenuSelection": {
+    "message": "Pobierz zaznaczone łącza"
+  },
+  "optionsMenuPage": {
+    "message": "Pobierz wszystkie łącza (na stronie)"
+  },
+  "optionsMenuPageVideo": {
+    "message": "Pobierz wideo na tej stronie"
+  },
+  "optionsMenuGrab": {
+    "message": "Przeszukaj tę witrynę za pomocą Pobierania witryn"
+  },
+  "optionsCookiesNote": {
+    "message": "Bez plików cookie pobrania wymagające zalogowania się w witrynie nie powiodą się w programie. Pliki cookie nigdy nie są wysyłane dla okien prywatnych."
+  },
+  "optionsSectionPlayers": {
+    "message": "Odtwarzacze wideo i audio"
+  },
+  "optionsMediaButton": {
+    "message": "Pokazuj przycisk pobierania nad odtwarzaczami wideo i audio"
+  },
+  "optionsMediaButtonMini": {
+    "message": "Zmniejsz przycisk (tylko ikona)"
+  },
+  "optionsMediaButtonVideo": {
+    "message": "Nad odtwarzaczami wideo"
+  },
+  "optionsMediaButtonAudio": {
+    "message": "Nad odtwarzaczami audio"
+  },
+  "optionsMediaButtonHideDRM": {
+    "message": "Bez przycisku nad odtwarzaczami chronionymi DRM"
+  },
+  "optionsMediaMinSeconds": {
+    "message": "Tylko dla multimediów o co najmniej tej długości (sekundy)"
+  },
+  "optionsMediaMinSecondsNote": {
+    "message": "0 pokazuje go dla każdej długości; przy większej wartości krótkie klipy, takie jak zwiastuny i reklamy, nie dostają przycisku. Multimedia o jeszcze nieznanej długości zawsze go dostają."
+  },
+  "optionsMediaButtonNote": {
+    "message": "Przycisk proponuje plik odtwarzacza, jeśli jest to zwykły plik internetowy. Odtwarzaczy przesyłających strumieniowo w kawałkach ani multimediów chronionych DRM nie da się pobrać w ten sposób (przycisk o tym informuje, chyba że wyłączono go dla nich powyżej). Szanuj warunki każdej witryny. Witryny wymienione powyżej też nie dostają przycisku."
+  },
+  "optionsSaved": {
+    "message": "Zapisano."
+  },
+  "optionsSectionPrivacy": {
+    "message": "Co i dokąd wysyła to rozszerzenie"
+  },
+  "optionsPrivacyIntro": {
+    "message": "Gdy używasz jednego z jego poleceń lub pobieranie zostaje przejęte, rozszerzenie przekazuje do programu {APP_NAME} na tym Macu, przez natywną komunikację przeglądarki (native messaging):"
+  },
+  "optionsPrivacyItemLink": {
+    "message": "adres łącza, jego tekst na stronie oraz nazwę, rozmiar i typ pliku, jeśli przeglądarka je zna;"
+  },
+  "optionsPrivacyItemPage": {
+    "message": "adres i tytuł strony, na której było łącze;"
+  },
+  "optionsPrivacyItemUserAgent": {
+    "message": "ciąg user-agent twojej przeglądarki;"
+  },
+  "optionsPrivacyItemCookies": {
+    "message": "pliki cookie witryny dla tego łącza, jeśli powyższe ustawienie jest włączone."
+  },
+  "optionsPrivacyMedia": {
+    "message": "Aby proponować pliki w przycisku odtwarzacza, rozszerzenie zapisuje adresy plików audio i wideo odtwarzanych w karcie. Ta lista pozostaje w pamięci przeglądarki dla tej karty, jest czyszczona, gdy karta przechodzi na inną stronę, i jest wysyłana tylko po kliknięciu przycisku."
+  },
+  "optionsPrivacyNothingElse": {
+    "message": "Rozszerzenie nie wysyła niczego przez sieć ani nikomu innemu. Aplikacja używa tych danych tylko do wysyłania żądań pobierania, nigdy nie zapisuje plików cookie z listą pobierania (pliki cookie niedokończonego pobierania czekają w Pęku kluczy macOS do jego zakończenia, chyba że wyłączysz to w ustawieniach aplikacji), a adres strony staje się polem „Skąd” pliku w Finderze. Rozszerzenie odczytuje łącza strony tylko wtedy, gdy wybierzesz polecenie „Pobierz … łącza”."
+  },
+  "playerDownloadVideo": {
+    "message": "Pobierz wideo"
+  },
+  "playerDownloadAudio": {
+    "message": "Pobierz audio"
+  },
+  "playerSending": {
+    "message": "Wysyłanie…"
+  },
+  "playerSent": {
+    "message": "Wysłano"
+  },
+  "playerNotSent": {
+    "message": "Nie wysłano"
+  },
+  "playerNoAnswer": {
+    "message": "Menedżer pobierania nie odpowiedział."
+  },
+  "playerDRM": {
+    "message": "Multimedia tego odtwarzacza są chronione (DRM), więc nie można ich pobrać."
+  },
+  "playerStreamsInPieces": {
+    "message": "Ten odtwarzacz przesyła multimedia w kawałkach. Użyj polecenia „Pobierz wideo na tej stronie” z menu kontekstowego."
+  },
+  "playerNoMediaYet": {
+    "message": "Nie znaleziono jeszcze pliku multimedialnego dla tego odtwarzacza. Rozpocznij odtwarzanie, a potem spróbuj ponownie."
+  },
+  "playerFindOnPage": {
+    "message": "Znajdź wideo na tej stronie"
+  },
+  "playerDownloadCover": {
+    "message": "Pobierz obraz okładki"
+  },
+  "playerChooseQualityInApp": {
+    "message": "Wybierz jakość w programie"
+  },
+  "playerChooseQualityInAppHost": {
+    "message": "Wybierz jakość w programie · $HOST$",
+    "placeholders": {
+      "host": {
+        "content": "$1",
+        "example": "cdn.example.com"
+      }
+    }
+  },
+  "playerStreamDASH": {
+    "message": "Strumień wideo (DASH)"
+  },
+  "playerStreamHLS": {
+    "message": "Strumień wideo (HLS)"
+  },
+  "playerChooseInAppWithSizes": {
+    "message": "Wybierz w programie, z rozmiarami"
+  },
+  "sizeBytes": {
+    "message": "$SIZE$ bajtów",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "512"
+      }
+    }
+  },
+  "sizeKB": {
+    "message": "$SIZE$ KB",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "640.5"
+      }
+    }
+  },
+  "sizeMB": {
+    "message": "$SIZE$ MB",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "12.3"
+      }
+    }
+  },
+  "sizeGB": {
+    "message": "$SIZE$ GB",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "1.4"
+      }
+    }
+  },
+  "qualityBest": {
+    "message": "Najlepsza jakość"
+  },
+  "qualityHeight": {
+    "message": "$HEIGHT$p",
+    "placeholders": {
+      "height": {
+        "content": "$1",
+        "example": "720"
+      }
+    }
+  },
+  "qualityAudioOnly": {
+    "message": "Tylko dźwięk"
+  },
+  "qualityOther": {
+    "message": "Inne jakości…"
+  },
+  "selectionDownloadLink": {
+    "message": "Pobierz łącze za pomocą {APP_NAME}"
+  },
+  "selectionDownloadLinks": {
+    "message": "Pobierz łącza za pomocą {APP_NAME} ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  }
+}

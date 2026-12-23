@@ -1,0 +1,4 @@
+/* ro: Info.plist text. {APP_NAME} is filled in when the app is built. */
+
+"NSAppleEventsUsageDescription" = "{APP_NAME} cere System Events să oprească Mac-ul când alegi „Oprește Mac-ul” pentru momentul în care se termină descărcările.";
+"Web Link" = "Link web";

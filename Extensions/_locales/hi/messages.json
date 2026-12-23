@@ -1,0 +1,405 @@
+{
+  "extensionDescription": {
+    "message": "अपने Mac पर {APP_NAME} को लिंक और डाउनलोड भेजें।"
+  },
+  "menuDownloadLink": {
+    "message": "{APP_NAME} से लिंक डाउनलोड करें"
+  },
+  "menuDownloadMedia": {
+    "message": "{APP_NAME} से मीडिया डाउनलोड करें"
+  },
+  "menuDownloadSelectedLinks": {
+    "message": "{APP_NAME} से चुने हुए लिंक डाउनलोड करें…"
+  },
+  "menuDownloadAllLinks": {
+    "message": "{APP_NAME} से सभी लिंक डाउनलोड करें…"
+  },
+  "menuDownloadPageVideo": {
+    "message": "{APP_NAME} से इस पृष्ठ का वीडियो डाउनलोड करें…"
+  },
+  "menuExploreSite": {
+    "message": "{APP_NAME} के साइट संग्राहक से यह साइट खोजें…"
+  },
+  "errorNoWebLinks": {
+    "message": "कोई वेब लिंक नहीं मिला।"
+  },
+  "errorNotWebLink": {
+    "message": "यह वेब लिंक नहीं है।"
+  },
+  "errorNotWebPage": {
+    "message": "यह पृष्ठ वेब पृष्ठ नहीं है (http या https)।"
+  },
+  "errorUnknown": {
+    "message": "अज्ञात त्रुटि"
+  },
+  "errorNoReply": {
+    "message": "{APP_NAME} से कोई जवाब नहीं"
+  },
+  "badgeSent": {
+    "message": "✓"
+  },
+  "badgeError": {
+    "message": "!"
+  },
+  "popupChecking": {
+    "message": "जाँच हो रही है…"
+  },
+  "popupConnected": {
+    "message": "$APP$ से कनेक्ट है",
+    "placeholders": {
+      "app": {
+        "content": "$1",
+        "example": "Grabwell"
+      }
+    }
+  },
+  "popupConnectedVersion": {
+    "message": "$APP$ $VERSION$ से कनेक्ट है",
+    "placeholders": {
+      "app": {
+        "content": "$1",
+        "example": "Grabwell"
+      },
+      "version": {
+        "content": "$2",
+        "example": "0.2.0"
+      }
+    }
+  },
+  "popupCannotReach": {
+    "message": "{APP_NAME} तक नहीं पहुँच सकते"
+  },
+  "popupHelpSafari": {
+    "message": "{APP_NAME} को एक बार खोलें, फिर दोबारा कोशिश करें।"
+  },
+  "popupHelpConnect": {
+    "message": "{APP_NAME} खोलें, सेटिंग्ज़ › ब्राउज़र चुनें, और “कनेक्ट करें” पर क्लिक करें। तब तक डाउनलोड ब्राउज़र में ही रहते हैं।"
+  },
+  "popupTakeOver": {
+    "message": "डाउनलोड अपने हाथ में लें"
+  },
+  "popupTakeOverOnSite": {
+    "message": "$SITE$ पर डाउनलोड अपने हाथ में लें",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "popupDownloadPageLinks": {
+    "message": "इस पृष्ठ के लिंक डाउनलोड करें…"
+  },
+  "popupDownloadPageMedia": {
+    "message": "इस पृष्ठ का मीडिया डाउनलोड करें…"
+  },
+  "popupExploreSite": {
+    "message": "यह साइट खोजें…"
+  },
+  "popupSkipNext": {
+    "message": "अगला डाउनलोड ब्राउज़र को करने दें"
+  },
+  "popupSkipNextDone": {
+    "message": "अगला डाउनलोड (एक मिनट के भीतर) ब्राउज़र में रहेगा"
+  },
+  "popupSettings": {
+    "message": "सेटिंग्ज़"
+  },
+  "popupSending": {
+    "message": "भेजा जा रहा है…"
+  },
+  "popupLookingForMedia": {
+    "message": "मीडिया खोजा जा रहा है…"
+  },
+  "optionsPageTitle": {
+    "message": "{APP_NAME} एक्सटेंशन सेटिंग्ज़"
+  },
+  "optionsHeading": {
+    "message": "{APP_NAME} ब्राउज़र एक्सटेंशन"
+  },
+  "optionsIntro": {
+    "message": "इस ब्राउज़र से लिंक और डाउनलोड आपके Mac पर {APP_NAME} को भेजता है।"
+  },
+  "optionsSectionCapture": {
+    "message": "डाउनलोड अपने हाथ में लेना"
+  },
+  "optionsNoCaptureSafari": {
+    "message": "Safari एक्सटेंशन को अपने डाउनलोड अपने हाथ में लेने नहीं देता। {APP_NAME} को चीज़ें भेजने के लिए राइट-क्लिक मेनू, लिंक पर ⌥-क्लिक, या वीडियो प्लेयर के ऊपर का बटन इस्तेमाल करें।"
+  },
+  "optionsCapture": {
+    "message": "ब्राउज़र जो डाउनलोड शुरू करे, उन्हें {APP_NAME} को भेजें"
+  },
+  "optionsFileTypes": {
+    "message": "फ़ाइल प्रकार"
+  },
+  "optionsFileTypesNote": {
+    "message": "स्पेस से अलग किए गए फ़ाइल एक्सटेंशन। बाकी फ़ाइलें हमेशा की तरह ब्राउज़र में डाउनलोड होती हैं।"
+  },
+  "optionsRestoreDefaultTypes": {
+    "message": "डिफ़ॉल्ट प्रकार बहाल करें"
+  },
+  "optionsMinSize": {
+    "message": "अपने हाथ में लेने का सबसे छोटा आकार (KB)"
+  },
+  "optionsMinSizeNote": {
+    "message": "0 हर आकार लेता है। जिन डाउनलोड का आकार ब्राउज़र को अभी पता नहीं, वे हमेशा अपने हाथ में लिए जाते हैं।"
+  },
+  "optionsExcludedSites": {
+    "message": "छोड़ी जाने वाली साइटें और पते"
+  },
+  "optionsExcludedSitesNote": {
+    "message": "हर पंक्ति में एक। example.com में उसके सबडोमेन भी आते हैं। * वाली पंक्ति पता पैटर्न है: https://example.org/files/* या *.example.net/*.zip (* का मतलब कुछ भी)।"
+  },
+  "optionsClearList": {
+    "message": "सूची साफ़ करें"
+  },
+  "optionsCapturePrivate": {
+    "message": "निजी विंडो के डाउनलोड भी अपने हाथ में लें"
+  },
+  "optionsSendCookies": {
+    "message": "हर लिंक के साथ साइट की कुकी भेजें"
+  },
+  "optionsSectionClicks": {
+    "message": "लिंक पर क्लिक करना"
+  },
+  "optionsForceKey": {
+    "message": "लिंक को {APP_NAME} को भेजने के लिए क्लिक करते समय दबाए रखें"
+  },
+  "keyOption": {
+    "message": "⌥ Option"
+  },
+  "keyOptionShift": {
+    "message": "⌥⇧ Option-Shift"
+  },
+  "keyControlOption": {
+    "message": "⌃⌥ Control-Option"
+  },
+  "keyNone": {
+    "message": "कोई कुंजी नहीं"
+  },
+  "optionsForceKeyNote": {
+    "message": "लिंक भेजता है, फ़ाइल प्रकार चाहे जो हो, वह भी जिसे यह ब्राउज़र पृष्ठ की तरह खोलता।"
+  },
+  "optionsForceKeyHold": {
+    "message": "कुंजी दबाए रखने से अगला शुरू होने वाला डाउनलोड भी भेजा जाता है (“आपका डाउनलोड कुछ सेकंड में शुरू होगा” वाले पृष्ठों के लिए)"
+  },
+  "optionsForceKeySkipsPages": {
+    "message": "कुंजी पृष्ठों, चित्रों और स्क्रिप्ट के लिंक ब्राउज़र पर छोड़ती है"
+  },
+  "optionsSkipKey": {
+    "message": "लिंक को ब्राउज़र से डाउनलोड करवाने के लिए क्लिक करते समय दबाए रखें"
+  },
+  "optionsSelectionPanel": {
+    "message": "चुने हुए टेक्स्ट के लिंक डाउनलोड करने का सुझाव दें"
+  },
+  "optionsSelectionPanelMini": {
+    "message": "वह बटन छोटा करें (केवल आइकन)"
+  },
+  "optionsSelectionPanelSites": {
+    "message": "केवल इन साइटों पर"
+  },
+  "optionsSelectionPanelSitesPlaceholder": {
+    "message": "हर साइट"
+  },
+  "optionsSelectionPanelSitesNote": {
+    "message": "हर पंक्ति में एक, ऊपर की सूची की तरह। खाली हो तो हर जगह सुझाव मिलता है।"
+  },
+  "optionsSectionMenu": {
+    "message": "राइट-क्लिक मेनू"
+  },
+  "optionsMenuLink": {
+    "message": "लिंक डाउनलोड करें"
+  },
+  "optionsMenuMedia": {
+    "message": "मीडिया डाउनलोड करें (चित्र, वीडियो, ऑडियो)"
+  },
+  "optionsMenuSelection": {
+    "message": "चुने हुए लिंक डाउनलोड करें"
+  },
+  "optionsMenuPage": {
+    "message": "सभी लिंक डाउनलोड करें (पृष्ठ पर)"
+  },
+  "optionsMenuPageVideo": {
+    "message": "इस पृष्ठ का वीडियो डाउनलोड करें"
+  },
+  "optionsMenuGrab": {
+    "message": "साइट संग्राहक से यह साइट खोजें"
+  },
+  "optionsCookiesNote": {
+    "message": "कुकी के बिना, जिन डाउनलोड के लिए साइट पर साइन इन होना ज़रूरी है वे ऐप में विफल होंगे। निजी विंडो के लिए कुकी कभी नहीं भेजी जातीं।"
+  },
+  "optionsSectionPlayers": {
+    "message": "वीडियो और ऑडियो प्लेयर"
+  },
+  "optionsMediaButton": {
+    "message": "वीडियो और ऑडियो प्लेयर के ऊपर डाउनलोड बटन दिखाएँ"
+  },
+  "optionsMediaButtonMini": {
+    "message": "बटन छोटा करें (केवल आइकन)"
+  },
+  "optionsMediaButtonVideo": {
+    "message": "वीडियो प्लेयर के ऊपर"
+  },
+  "optionsMediaButtonAudio": {
+    "message": "ऑडियो प्लेयर के ऊपर"
+  },
+  "optionsMediaButtonHideDRM": {
+    "message": "DRM-सुरक्षित प्लेयर के ऊपर कोई बटन नहीं"
+  },
+  "optionsMediaMinSeconds": {
+    "message": "केवल कम से कम इतने लंबे मीडिया के लिए (सेकंड)"
+  },
+  "optionsMediaMinSecondsNote": {
+    "message": "0 पर यह हर लंबाई के लिए दिखता है। इससे ज़्यादा मान पर प्रीव्यू और विज्ञापन जैसी छोटी क्लिप को बटन नहीं मिलता। जिस मीडिया की लंबाई अभी पता नहीं, उसे हमेशा बटन मिलता है।"
+  },
+  "optionsMediaButtonNote": {
+    "message": "जब प्लेयर की फ़ाइल सामान्य वेब फ़ाइल हो, तो बटन उसे पेश करता है। टुकड़ों में स्ट्रीम करने वाले प्लेयर और DRM-सुरक्षित मीडिया इस तरह डाउनलोड नहीं हो सकते (बटन यह बताता है, जब तक ऊपर उनके लिए इसे बंद न किया गया हो)। कृपया हर साइट की शर्तों का सम्मान करें। ऊपर सूचीबद्ध साइटों को भी बटन नहीं मिलता।"
+  },
+  "optionsSaved": {
+    "message": "सहेजा गया।"
+  },
+  "optionsSectionPrivacy": {
+    "message": "यह एक्सटेंशन क्या भेजता है, और कहाँ"
+  },
+  "optionsPrivacyIntro": {
+    "message": "जब आप इसका कोई कमांड इस्तेमाल करते हैं, या कोई डाउनलोड अपने हाथ में लिया जाता है, तो एक्सटेंशन ब्राउज़र के नेटिव मैसेजिंग से ये चीज़ें इसी Mac पर {APP_NAME} को देता है:"
+  },
+  "optionsPrivacyItemLink": {
+    "message": "लिंक का पता, पृष्ठ पर उसका टेक्स्ट, और फ़ाइल का नाम, आकार और प्रकार, जब ब्राउज़र को पता हो;"
+  },
+  "optionsPrivacyItemPage": {
+    "message": "उस पृष्ठ का पता और शीर्षक जिस पर लिंक था;"
+  },
+  "optionsPrivacyItemUserAgent": {
+    "message": "आपके ब्राउज़र की user-agent स्ट्रिंग;"
+  },
+  "optionsPrivacyItemCookies": {
+    "message": "उस लिंक के लिए साइट की कुकी, अगर ऊपर की सेटिंग चालू हो।"
+  },
+  "optionsPrivacyMedia": {
+    "message": "प्लेयर बटन में फ़ाइलें पेश करने के लिए, एक्सटेंशन उन ऑडियो और वीडियो फ़ाइलों के पते नोट करता है जिन्हें कोई टैब चलाता है। वह सूची उस टैब के लिए ब्राउज़र की मेमोरी में रहती है, टैब के दूसरे पृष्ठ पर जाने पर मिट जाती है, और केवल तब भेजी जाती है जब आप बटन पर क्लिक करते हैं।"
+  },
+  "optionsPrivacyNothingElse": {
+    "message": "यह नेटवर्क पर कुछ नहीं भेजता और किसी और को कुछ नहीं भेजता। ऐप इनका उपयोग केवल डाउनलोड अनुरोध करने के लिए करता है, कुकी को कभी डाउनलोड सूची के साथ नहीं सहेजता (अधूरे डाउनलोड की कुकी उसके पूरा होने तक macOS कीचेन में रहती हैं, जब तक आप ऐप की सेटिंग्ज़ में इसे बंद न करें), और पृष्ठ का पता Finder में फ़ाइल का “कहाँ से” बन जाता है। एक्सटेंशन पृष्ठ के लिंक केवल तब पढ़ता है जब आप कोई “… लिंक डाउनलोड करें” कमांड चुनते हैं।"
+  },
+  "playerDownloadVideo": {
+    "message": "वीडियो डाउनलोड करें"
+  },
+  "playerDownloadAudio": {
+    "message": "ऑडियो डाउनलोड करें"
+  },
+  "playerSending": {
+    "message": "भेजा जा रहा है…"
+  },
+  "playerSent": {
+    "message": "भेजा गया"
+  },
+  "playerNotSent": {
+    "message": "नहीं भेजा गया"
+  },
+  "playerNoAnswer": {
+    "message": "डाउनलोड मैनेजर ने जवाब नहीं दिया।"
+  },
+  "playerDRM": {
+    "message": "इस प्लेयर का मीडिया सुरक्षित (DRM) है, इसलिए इसे डाउनलोड नहीं किया जा सकता।"
+  },
+  "playerStreamsInPieces": {
+    "message": "यह प्लेयर मीडिया को टुकड़ों में स्ट्रीम करता है। राइट-क्लिक मेनू से “इस पृष्ठ का वीडियो डाउनलोड करें” इस्तेमाल करें।"
+  },
+  "playerNoMediaYet": {
+    "message": "इस प्लेयर के लिए अभी कोई मीडिया फ़ाइल नहीं मिली। इसे चलाना शुरू करें, फिर दोबारा कोशिश करें।"
+  },
+  "playerFindOnPage": {
+    "message": "इस पृष्ठ पर वीडियो खोजें"
+  },
+  "playerDownloadCover": {
+    "message": "कवर छवि डाउनलोड करें"
+  },
+  "playerChooseQualityInApp": {
+    "message": "ऐप में गुणवत्ता चुनें"
+  },
+  "playerChooseQualityInAppHost": {
+    "message": "ऐप में गुणवत्ता चुनें · $HOST$",
+    "placeholders": {
+      "host": {
+        "content": "$1",
+        "example": "cdn.example.com"
+      }
+    }
+  },
+  "playerStreamDASH": {
+    "message": "वीडियो स्ट्रीम (DASH)"
+  },
+  "playerStreamHLS": {
+    "message": "वीडियो स्ट्रीम (HLS)"
+  },
+  "playerChooseInAppWithSizes": {
+    "message": "ऐप में चुनें, आकार के साथ"
+  },
+  "sizeBytes": {
+    "message": "$SIZE$ बाइट",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "512"
+      }
+    }
+  },
+  "sizeKB": {
+    "message": "$SIZE$ KB",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "640.5"
+      }
+    }
+  },
+  "sizeMB": {
+    "message": "$SIZE$ MB",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "12.3"
+      }
+    }
+  },
+  "sizeGB": {
+    "message": "$SIZE$ GB",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "1.4"
+      }
+    }
+  },
+  "qualityBest": {
+    "message": "सर्वश्रेष्ठ गुणवत्ता"
+  },
+  "qualityHeight": {
+    "message": "$HEIGHT$p",
+    "placeholders": {
+      "height": {
+        "content": "$1",
+        "example": "720"
+      }
+    }
+  },
+  "qualityAudioOnly": {
+    "message": "केवल ऑडियो"
+  },
+  "qualityOther": {
+    "message": "अन्य गुणवत्ता…"
+  },
+  "selectionDownloadLink": {
+    "message": "{APP_NAME} से लिंक डाउनलोड करें"
+  },
+  "selectionDownloadLinks": {
+    "message": "{APP_NAME} से लिंक डाउनलोड करें ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  }
+}

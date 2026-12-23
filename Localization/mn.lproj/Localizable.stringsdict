@@ -1,0 +1,838 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>%@ downloaded in the last %lld hours (allowance: %lld MB).</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%2$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>Сүүлийн цагт %1$@ татсан (эрх: %3$lld МБ).</string>
+			<key>other</key>
+			<string>Сүүлийн %2$lld цагт %1$@ татсан (эрх: %3$lld МБ).</string>
+		</dict>
+	</dict>
+	<key>%@: %lld of %lld videos</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%3$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%1$@: %2$lld / %3$lld видео</string>
+			<key>other</key>
+			<string>%1$@: %2$lld / %3$lld видео</string>
+		</dict>
+	</dict>
+	<key>%lld Downloads Selected</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%1$lld татаж авалт сонгосон</string>
+			<key>other</key>
+			<string>%1$lld татаж авалт сонгосон</string>
+		</dict>
+	</dict>
+	<key>%lld connections</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%1$lld холболт</string>
+			<key>other</key>
+			<string>%1$lld холболт</string>
+		</dict>
+	</dict>
+	<key>%lld downloads</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%1$lld татаж авалт</string>
+			<key>other</key>
+			<string>%1$lld татаж авалт</string>
+		</dict>
+	</dict>
+	<key>%lld downloads aren't finished. What they downloaded so far is deleted.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>Нэг татаж авалт дуусаагүй байна. Одоогоор татсан хэсгийг нь устгана.</string>
+			<key>other</key>
+			<string>%1$lld татаж авалт дуусаагүй байна. Одоогоор татсан хэсгийг нь устгана.</string>
+		</dict>
+	</dict>
+	<key>%lld downloads failed.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%1$lld татаж авалт амжилтгүй боллоо.</string>
+			<key>other</key>
+			<string>%1$lld татаж авалт амжилтгүй боллоо.</string>
+		</dict>
+	</dict>
+	<key>%lld duplicates hidden</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%1$lld давхардал нуусан</string>
+			<key>other</key>
+			<string>%1$lld давхардал нуусан</string>
+		</dict>
+	</dict>
+	<key>%lld files</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%1$lld файл</string>
+			<key>other</key>
+			<string>%1$lld файл</string>
+		</dict>
+	</dict>
+	<key>%lld files found</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%1$lld файл олдсон</string>
+			<key>other</key>
+			<string>%1$lld файл олдсон</string>
+		</dict>
+	</dict>
+	<key>%lld files, %@ unpacked</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%1$lld файл, %2$@ задалсан</string>
+			<key>other</key>
+			<string>%1$lld файл, %2$@ задалсан</string>
+		</dict>
+	</dict>
+	<key>%lld files: %@ … %@</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%1$lld файл: %2$@ … %3$@</string>
+			<key>other</key>
+			<string>%1$lld файл: %2$@ … %3$@</string>
+		</dict>
+	</dict>
+	<key>%lld leftover parts</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%1$lld үлдэгдэл хэсэг</string>
+			<key>other</key>
+			<string>%1$lld үлдэгдэл хэсэг</string>
+		</dict>
+	</dict>
+	<key>%lld levels on other sites</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>Бусад сайтад %1$lld түвшин</string>
+			<key>other</key>
+			<string>Бусад сайтад %1$lld түвшин</string>
+		</dict>
+	</dict>
+	<key>%lld levels on this site</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>Энэ сайтад %1$lld түвшин</string>
+			<key>other</key>
+			<string>Энэ сайтад %1$lld түвшин</string>
+		</dict>
+	</dict>
+	<key>%lld links from %@</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%2$@-аас %1$lld холбоос</string>
+			<key>other</key>
+			<string>%2$@-аас %1$lld холбоос</string>
+		</dict>
+	</dict>
+	<key>%lld links · level %lld</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%1$lld холбоос · %2$lld-р түвшин</string>
+			<key>other</key>
+			<string>%1$lld холбоос · %2$lld-р түвшин</string>
+		</dict>
+	</dict>
+	<key>%lld newer versions found, downloading</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%1$lld шинэ хувилбар олдлоо, татаж байна</string>
+			<key>other</key>
+			<string>%1$lld шинэ хувилбар олдлоо, татаж байна</string>
+		</dict>
+	</dict>
+	<key>%lld of %lld files</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%2$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%1$lld / %2$lld файл</string>
+			<key>other</key>
+			<string>%1$lld / %2$lld файл</string>
+		</dict>
+	</dict>
+	<key>%lld of %lld files have newer versions</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%2$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%1$lld / %2$lld файлд шинэ хувилбар байна</string>
+			<key>other</key>
+			<string>%1$lld / %2$lld файлд шинэ хувилбар байна</string>
+		</dict>
+	</dict>
+	<key>%lld other downloads are still running or waiting and will stop.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>Өөр %1$lld татаж авалт ажиллаж эсвэл хүлээж байгаа бөгөөд зогсоно.</string>
+			<key>other</key>
+			<string>Өөр %1$lld татаж авалт ажиллаж эсвэл хүлээж байгаа бөгөөд зогсоно.</string>
+		</dict>
+	</dict>
+	<key>%lld pages explored</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%1$lld хуудас судалсан</string>
+			<key>other</key>
+			<string>%1$lld хуудас судалсан</string>
+		</dict>
+	</dict>
+	<key>%lld pages not opened</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%1$lld хуудас нээгээгүй</string>
+			<key>other</key>
+			<string>%1$lld хуудас нээгээгүй</string>
+		</dict>
+	</dict>
+	<key>%lld percent</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%1$lld хувь</string>
+			<key>other</key>
+			<string>%1$lld хувь</string>
+		</dict>
+	</dict>
+	<key>%lld videos</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%1$lld видео</string>
+			<key>other</key>
+			<string>%1$lld видео</string>
+		</dict>
+	</dict>
+	<key>Added %lld addresses to %@ without starting.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%1$lld хаягийг эхлүүлэхгүйгээр %2$@-д нэмлээ.</string>
+			<key>other</key>
+			<string>%1$lld хаягийг эхлүүлэхгүйгээр %2$@-д нэмлээ.</string>
+		</dict>
+	</dict>
+	<key>Added %lld downloads, paused</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%1$lld татаж авалтыг түр зогсоосон байдлаар нэмлээ</string>
+			<key>other</key>
+			<string>%1$lld татаж авалтыг түр зогсоосон байдлаар нэмлээ</string>
+		</dict>
+	</dict>
+	<key>Added %lld files to the list</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>Жагсаалтад %1$lld файл нэмлээ</string>
+			<key>other</key>
+			<string>Жагсаалтад %1$lld файл нэмлээ</string>
+		</dict>
+	</dict>
+	<key>All %lld files are up to date</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>Бүх %1$lld файл шинэчлэгдсэн</string>
+			<key>other</key>
+			<string>Бүх %1$lld файл шинэчлэгдсэн</string>
+		</dict>
+	</dict>
+	<key>At most %lld addresses at once.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>Нэг дор хамгийн ихдээ %1$lld хаяг.</string>
+			<key>other</key>
+			<string>Нэг дор хамгийн ихдээ %1$lld хаяг.</string>
+		</dict>
+	</dict>
+	<key>Download %lld Videos</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%1$lld видео татах</string>
+			<key>other</key>
+			<string>%1$lld видео татах</string>
+		</dict>
+	</dict>
+	<key>Download %lld files at a time</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>Нэг дор %1$lld файл татах</string>
+			<key>other</key>
+			<string>Нэг дор %1$lld файл татах</string>
+		</dict>
+	</dict>
+	<key>Download %lld videos of a playlist at a time</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>Тоглуулах жагсаалтын %1$lld видеог нэг дор татах</string>
+			<key>other</key>
+			<string>Тоглуулах жагсаалтын %1$lld видеог нэг дор татах</string>
+		</dict>
+	</dict>
+	<key>Every %lld hours</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%1$lld цаг тутамд</string>
+			<key>other</key>
+			<string>%1$lld цаг тутамд</string>
+		</dict>
+	</dict>
+	<key>Every %lld minutes</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%1$lld минут тутам</string>
+			<key>other</key>
+			<string>%1$lld минут тутам</string>
+		</dict>
+	</dict>
+	<key>Explore %lld pages at a time</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>Нэг дор %1$lld хуудас судлах</string>
+			<key>other</key>
+			<string>Нэг дор %1$lld хуудас судлах</string>
+		</dict>
+	</dict>
+	<key>In any %lld hours</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>Дурын цагт</string>
+			<key>other</key>
+			<string>Дурын %1$lld цагт</string>
+		</dict>
+	</dict>
+	<key>Its %lld downloads move to the Main queue. </key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>Түүний %1$lld татаж авалт Үндсэн дараалалд шилжинэ. </string>
+			<key>other</key>
+			<string>Түүний %1$lld татаж авалт Үндсэн дараалалд шилжинэ. </string>
+		</dict>
+	</dict>
+	<key>Pause the %lld files this project is downloading; resume them from the list</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>Энэ төслийн татаж буй %1$lld файлыг түр зогсооно; жагсаалтаас үргэлжлүүлнэ үү</string>
+			<key>other</key>
+			<string>Энэ төслийн татаж буй %1$lld файлыг түр зогсооно; жагсаалтаас үргэлжлүүлнэ үү</string>
+		</dict>
+	</dict>
+	<key>Remove %lld downloads from the list?</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%1$lld татаж авалтыг жагсаалтаас хасах уу?</string>
+			<key>other</key>
+			<string>%1$lld татаж авалтыг жагсаалтаас хасах уу?</string>
+		</dict>
+	</dict>
+	<key>Remove the playlist “%@” (%lld videos) from the list?</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%2$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>“%1$@” тоглуулах жагсаалтыг (%2$lld видео) жагсаалтаас хасах уу?</string>
+			<key>other</key>
+			<string>“%1$@” тоглуулах жагсаалтыг (%2$lld видео) жагсаалтаас хасах уу?</string>
+		</dict>
+	</dict>
+	<key>Sent %lld addresses to %@.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%1$lld хаягийг %2$@-д илгээлээ.</string>
+			<key>other</key>
+			<string>%1$lld хаягийг %2$@-д илгээлээ.</string>
+		</dict>
+	</dict>
+	<key>Sent %lld addresses to %@; downloading.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%1$lld хаягийг %2$@-д илгээлээ; татаж байна.</string>
+			<key>other</key>
+			<string>%1$lld хаягийг %2$@-д илгээлээ; татаж байна.</string>
+		</dict>
+	</dict>
+	<key>Showing the first %lld of %lld pictures.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%2$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%2$lld зургаас эхний %1$lld-г харуулж байна.</string>
+			<key>other</key>
+			<string>%2$lld зургаас эхний %1$lld-г харуулж байна.</string>
+		</dict>
+	</dict>
+	<key>Sleep, shut down and quit wait %lld seconds, so you can cancel.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>Унтах, унтраах, гарах нь %1$lld секунд хүлээх тул та болиулж болно.</string>
+			<key>other</key>
+			<string>Унтах, унтраах, гарах нь %1$lld секунд хүлээх тул та болиулж болно.</string>
+		</dict>
+	</dict>
+	<key>Start %lld Downloads</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%1$lld татаж авалт эхлүүлэх</string>
+			<key>other</key>
+			<string>%1$lld татаж авалт эхлүүлэх</string>
+		</dict>
+	</dict>
+	<key>The Mac wakes from sleep %lld minutes before each start. It can't start a Mac that is shut down.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>Mac эхлэх бүрээс %1$lld минутын өмнө унтлагаас сэрнэ. Унтарсан Mac-ийг асааж чадахгүй.</string>
+			<key>other</key>
+			<string>Mac эхлэх бүрээс %1$lld минутын өмнө унтлагаас сэрнэ. Унтарсан Mac-ийг асааж чадахгүй.</string>
+		</dict>
+	</dict>
+	<key>Try a failed download again: %lld times</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>Амжилтгүй татаж авалтыг дахин оролдох: %1$lld удаа</string>
+			<key>other</key>
+			<string>Амжилтгүй татаж авалтыг дахин оролдох: %1$lld удаа</string>
+		</dict>
+	</dict>
+	<key>Up to %lld connections fetch different parts of the file at once.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>Хамгийн ихдээ %1$lld холболт файлын өөр өөр хэсгийг зэрэг татна.</string>
+			<key>other</key>
+			<string>Хамгийн ихдээ %1$lld холболт файлын өөр өөр хэсгийг зэрэг татна.</string>
+		</dict>
+	</dict>
+	<key>Used in the last %lld hours: %@.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>Сүүлийн цагт ашигласан: %2$@.</string>
+			<key>other</key>
+			<string>Сүүлийн %1$lld цагт ашигласан: %2$@.</string>
+		</dict>
+	</dict>
+	<key>Without a limit, a failed download goes to the end of the queue and is tried again every %lld seconds until it downloads. With a limit, the queue can finish and do what's set for when it's done.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>Хязгааргүй бол амжилтгүй татаж авалт дарааллын төгсгөлд очиж, татагдах хүртлээ %1$lld секунд тутамд дахин оролдогдоно. Хязгаартай бол дараалал дуусч, дууссаны дараа хийхээр тохируулсан зүйлээ хийж чадна.</string>
+			<key>other</key>
+			<string>Хязгааргүй бол амжилтгүй татаж авалт дарааллын төгсгөлд очиж, татагдах хүртлээ %1$lld секунд тутамд дахин оролдогдоно. Хязгаартай бол дараалал дуусч, дууссаны дараа хийхээр тохируулсан зүйлээ хийж чадна.</string>
+		</dict>
+	</dict>
+	<key>You get %lld seconds to change your mind first.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>Санаа өөрчлөхөд танд эхлээд %1$lld секунд байна.</string>
+			<key>other</key>
+			<string>Санаа өөрчлөхөд танд эхлээд %1$lld секунд байна.</string>
+		</dict>
+	</dict>
+</dict>
+</plist>

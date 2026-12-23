@@ -1,0 +1,4 @@
+/* pt-BR: Info.plist text. {APP_NAME} is filled in when the app is built. */
+
+"NSAppleEventsUsageDescription" = "{APP_NAME} pede ao System Events para desligar o Mac quando você escolhe “Desligar o Mac” para quando os downloads terminarem.";
+"Web Link" = "Link da Web";

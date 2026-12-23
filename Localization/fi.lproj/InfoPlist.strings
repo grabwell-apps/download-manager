@@ -1,0 +1,4 @@
+/* fi: Info.plist text. {APP_NAME} is filled in when the app is built. */
+
+"NSAppleEventsUsageDescription" = "{APP_NAME} pyytää System Eventsiä sammuttamaan Macin, kun valitset latausten valmistuttua vaihtoehdon ”Sammuta Mac”.";
+"Web Link" = "Verkkolinkki";

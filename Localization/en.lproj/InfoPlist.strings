@@ -1,0 +1,4 @@
+/* en: Info.plist text (the same as Info.plist; here as the source for translators). {APP_NAME} is filled in when the app is built. */
+
+"NSAppleEventsUsageDescription" = "{APP_NAME} asks System Events to shut down your Mac when you choose “Shut down the Mac” for when downloads finish.";
+"Web Link" = "Web Link";

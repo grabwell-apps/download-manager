@@ -1,0 +1,942 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>%@ downloaded in the last %lld hours (allowance: %lld MB).</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%2$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$@ descărcat în ultimele %2$lld ore (cotă: %3$lld MB).</string>
+			<key>one</key>
+			<string>%1$@ descărcat în ultima oră (cotă: %3$lld MB).</string>
+			<key>other</key>
+			<string>%1$@ descărcat în ultimele %2$lld de ore (cotă: %3$lld MB).</string>
+		</dict>
+	</dict>
+	<key>%@: %lld of %lld videos</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%3$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$@: %2$lld din %3$lld videoclipuri</string>
+			<key>one</key>
+			<string>%1$@: %2$lld din %3$lld videoclip</string>
+			<key>other</key>
+			<string>%1$@: %2$lld din %3$lld de videoclipuri</string>
+		</dict>
+	</dict>
+	<key>%lld Downloads Selected</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$lld descărcări selectate</string>
+			<key>one</key>
+			<string>%1$lld descărcare selectată</string>
+			<key>other</key>
+			<string>%1$lld de descărcări selectate</string>
+		</dict>
+	</dict>
+	<key>%lld connections</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$lld conexiuni</string>
+			<key>one</key>
+			<string>%1$lld conexiune</string>
+			<key>other</key>
+			<string>%1$lld de conexiuni</string>
+		</dict>
+	</dict>
+	<key>%lld downloads</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$lld descărcări</string>
+			<key>one</key>
+			<string>%1$lld descărcare</string>
+			<key>other</key>
+			<string>%1$lld de descărcări</string>
+		</dict>
+	</dict>
+	<key>%lld downloads aren't finished. What they downloaded so far is deleted.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$lld descărcări nu sunt terminate. Ce s-a descărcat până acum se șterge.</string>
+			<key>one</key>
+			<string>O descărcare nu este terminată. Ce a descărcat până acum se șterge.</string>
+			<key>other</key>
+			<string>%1$lld de descărcări nu sunt terminate. Ce s-a descărcat până acum se șterge.</string>
+		</dict>
+	</dict>
+	<key>%lld downloads failed.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$lld descărcări au eșuat.</string>
+			<key>one</key>
+			<string>%1$lld descărcare a eșuat.</string>
+			<key>other</key>
+			<string>%1$lld de descărcări au eșuat.</string>
+		</dict>
+	</dict>
+	<key>%lld duplicates hidden</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$lld duplicate ascunse</string>
+			<key>one</key>
+			<string>%1$lld duplicat ascuns</string>
+			<key>other</key>
+			<string>%1$lld de duplicate ascunse</string>
+		</dict>
+	</dict>
+	<key>%lld files</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$lld fișiere</string>
+			<key>one</key>
+			<string>%1$lld fișier</string>
+			<key>other</key>
+			<string>%1$lld de fișiere</string>
+		</dict>
+	</dict>
+	<key>%lld files found</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$lld fișiere găsite</string>
+			<key>one</key>
+			<string>%1$lld fișier găsit</string>
+			<key>other</key>
+			<string>%1$lld de fișiere găsite</string>
+		</dict>
+	</dict>
+	<key>%lld files, %@ unpacked</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$lld fișiere, %2$@ despachetate</string>
+			<key>one</key>
+			<string>%1$lld fișier, %2$@ despachetat</string>
+			<key>other</key>
+			<string>%1$lld de fișiere, %2$@ despachetate</string>
+		</dict>
+	</dict>
+	<key>%lld files: %@ … %@</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$lld fișiere: %2$@ … %3$@</string>
+			<key>one</key>
+			<string>%1$lld fișier: %2$@ … %3$@</string>
+			<key>other</key>
+			<string>%1$lld de fișiere: %2$@ … %3$@</string>
+		</dict>
+	</dict>
+	<key>%lld leftover parts</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$lld părți rămase</string>
+			<key>one</key>
+			<string>%1$lld parte rămasă</string>
+			<key>other</key>
+			<string>%1$lld de părți rămase</string>
+		</dict>
+	</dict>
+	<key>%lld levels on other sites</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$lld niveluri pe alte site-uri</string>
+			<key>one</key>
+			<string>%1$lld nivel pe alte site-uri</string>
+			<key>other</key>
+			<string>%1$lld de niveluri pe alte site-uri</string>
+		</dict>
+	</dict>
+	<key>%lld levels on this site</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$lld niveluri pe acest site</string>
+			<key>one</key>
+			<string>%1$lld nivel pe acest site</string>
+			<key>other</key>
+			<string>%1$lld de niveluri pe acest site</string>
+		</dict>
+	</dict>
+	<key>%lld links from %@</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$lld linkuri de la %2$@</string>
+			<key>one</key>
+			<string>%1$lld link de la %2$@</string>
+			<key>other</key>
+			<string>%1$lld de linkuri de la %2$@</string>
+		</dict>
+	</dict>
+	<key>%lld links · level %lld</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$lld linkuri · nivelul %2$lld</string>
+			<key>one</key>
+			<string>%1$lld link · nivelul %2$lld</string>
+			<key>other</key>
+			<string>%1$lld de linkuri · nivelul %2$lld</string>
+		</dict>
+	</dict>
+	<key>%lld newer versions found, downloading</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$lld versiuni mai noi găsite, se descarcă</string>
+			<key>one</key>
+			<string>%1$lld versiune mai nouă găsită, se descarcă</string>
+			<key>other</key>
+			<string>%1$lld de versiuni mai noi găsite, se descarcă</string>
+		</dict>
+	</dict>
+	<key>%lld of %lld files</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%2$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$lld din %2$lld fișiere</string>
+			<key>one</key>
+			<string>%1$lld din %2$lld fișier</string>
+			<key>other</key>
+			<string>%1$lld din %2$lld de fișiere</string>
+		</dict>
+	</dict>
+	<key>%lld of %lld files have newer versions</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%2$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$lld din %2$lld fișiere au versiuni mai noi</string>
+			<key>one</key>
+			<string>%1$lld din %2$lld fișier are versiuni mai noi</string>
+			<key>other</key>
+			<string>%1$lld din %2$lld de fișiere au versiuni mai noi</string>
+		</dict>
+	</dict>
+	<key>%lld other downloads are still running or waiting and will stop.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$lld alte descărcări încă rulează sau așteaptă și se vor opri.</string>
+			<key>one</key>
+			<string>%1$lld altă descărcare încă rulează sau așteaptă și se va opri.</string>
+			<key>other</key>
+			<string>%1$lld de alte descărcări încă rulează sau așteaptă și se vor opri.</string>
+		</dict>
+	</dict>
+	<key>%lld pages explored</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$lld pagini explorate</string>
+			<key>one</key>
+			<string>%1$lld pagină explorată</string>
+			<key>other</key>
+			<string>%1$lld de pagini explorate</string>
+		</dict>
+	</dict>
+	<key>%lld pages not opened</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$lld pagini neexplorate</string>
+			<key>one</key>
+			<string>%1$lld pagină neexplorată</string>
+			<key>other</key>
+			<string>%1$lld de pagini neexplorate</string>
+		</dict>
+	</dict>
+	<key>%lld percent</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$lld la sută</string>
+			<key>one</key>
+			<string>%1$lld la sută</string>
+			<key>other</key>
+			<string>%1$lld la sută</string>
+		</dict>
+	</dict>
+	<key>%lld videos</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$lld videoclipuri</string>
+			<key>one</key>
+			<string>%1$lld videoclip</string>
+			<key>other</key>
+			<string>%1$lld de videoclipuri</string>
+		</dict>
+	</dict>
+	<key>Added %lld addresses to %@ without starting.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>S-au adăugat %1$lld adrese în %2$@ fără pornire.</string>
+			<key>one</key>
+			<string>S-a adăugat %1$lld adresă în %2$@ fără pornire.</string>
+			<key>other</key>
+			<string>S-au adăugat %1$lld de adrese în %2$@ fără pornire.</string>
+		</dict>
+	</dict>
+	<key>Added %lld downloads, paused</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$lld descărcări adăugate, în pauză</string>
+			<key>one</key>
+			<string>%1$lld descărcare adăugată, în pauză</string>
+			<key>other</key>
+			<string>%1$lld de descărcări adăugate, în pauză</string>
+		</dict>
+	</dict>
+	<key>Added %lld files to the list</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$lld fișiere adăugate în listă</string>
+			<key>one</key>
+			<string>%1$lld fișier adăugat în listă</string>
+			<key>other</key>
+			<string>%1$lld de fișiere adăugate în listă</string>
+		</dict>
+	</dict>
+	<key>All %lld files are up to date</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Toate cele %1$lld fișiere sunt la zi</string>
+			<key>one</key>
+			<string>Fișierul este la zi</string>
+			<key>other</key>
+			<string>Toate cele %1$lld de fișiere sunt la zi</string>
+		</dict>
+	</dict>
+	<key>At most %lld addresses at once.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Cel mult %1$lld adrese odată.</string>
+			<key>one</key>
+			<string>Cel mult %1$lld adresă odată.</string>
+			<key>other</key>
+			<string>Cel mult %1$lld de adrese odată.</string>
+		</dict>
+	</dict>
+	<key>Download %lld Videos</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Descarcă %1$lld videoclipuri</string>
+			<key>one</key>
+			<string>Descarcă %1$lld videoclip</string>
+			<key>other</key>
+			<string>Descarcă %1$lld de videoclipuri</string>
+		</dict>
+	</dict>
+	<key>Download %lld files at a time</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Descarcă %1$lld fișiere simultan</string>
+			<key>one</key>
+			<string>Descarcă %1$lld fișier simultan</string>
+			<key>other</key>
+			<string>Descarcă %1$lld de fișiere simultan</string>
+		</dict>
+	</dict>
+	<key>Download %lld videos of a playlist at a time</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Descarcă %1$lld videoclipuri dintr-o listă de redare simultan</string>
+			<key>one</key>
+			<string>Descarcă %1$lld videoclip dintr-o listă de redare simultan</string>
+			<key>other</key>
+			<string>Descarcă %1$lld de videoclipuri dintr-o listă de redare simultan</string>
+		</dict>
+	</dict>
+	<key>Every %lld hours</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>La fiecare %1$lld ore</string>
+			<key>one</key>
+			<string>La fiecare %1$lld oră</string>
+			<key>other</key>
+			<string>La fiecare %1$lld de ore</string>
+		</dict>
+	</dict>
+	<key>Every %lld minutes</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>La fiecare %1$lld minute</string>
+			<key>one</key>
+			<string>La fiecare %1$lld minut</string>
+			<key>other</key>
+			<string>La fiecare %1$lld de minute</string>
+		</dict>
+	</dict>
+	<key>Explore %lld pages at a time</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Explorează %1$lld pagini simultan</string>
+			<key>one</key>
+			<string>Explorează %1$lld pagină simultan</string>
+			<key>other</key>
+			<string>Explorează %1$lld de pagini simultan</string>
+		</dict>
+	</dict>
+	<key>In any %lld hours</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>În orice interval de %1$lld ore</string>
+			<key>one</key>
+			<string>În orice interval de %1$lld oră</string>
+			<key>other</key>
+			<string>În orice interval de %1$lld de ore</string>
+		</dict>
+	</dict>
+	<key>Its %lld downloads move to the Main queue. </key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Descărcările ei (%1$lld) se mută în coada Principală. </string>
+			<key>one</key>
+			<string>Descărcarea ei se mută în coada Principală. </string>
+			<key>other</key>
+			<string>Descărcările ei (%1$lld de descărcări) se mută în coada Principală. </string>
+		</dict>
+	</dict>
+	<key>Pause the %lld files this project is downloading; resume them from the list</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Pune în pauză cele %1$lld fișiere pe care le descarcă acest proiect; reia-le din listă</string>
+			<key>one</key>
+			<string>Pune în pauză fișierul pe care îl descarcă acest proiect; reia-l din listă</string>
+			<key>other</key>
+			<string>Pune în pauză cele %1$lld de fișiere pe care le descarcă acest proiect; reia-le din listă</string>
+		</dict>
+	</dict>
+	<key>Remove %lld downloads from the list?</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Elimini %1$lld descărcări din listă?</string>
+			<key>one</key>
+			<string>Elimini %1$lld descărcare din listă?</string>
+			<key>other</key>
+			<string>Elimini %1$lld de descărcări din listă?</string>
+		</dict>
+	</dict>
+	<key>Remove the playlist “%@” (%lld videos) from the list?</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%2$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Elimini din listă lista de redare „%1$@” (%2$lld videoclipuri)?</string>
+			<key>one</key>
+			<string>Elimini din listă lista de redare „%1$@” (%2$lld videoclip)?</string>
+			<key>other</key>
+			<string>Elimini din listă lista de redare „%1$@” (%2$lld de videoclipuri)?</string>
+		</dict>
+	</dict>
+	<key>Sent %lld addresses to %@.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>S-au trimis %1$lld adrese către %2$@.</string>
+			<key>one</key>
+			<string>S-a trimis %1$lld adresă către %2$@.</string>
+			<key>other</key>
+			<string>S-au trimis %1$lld de adrese către %2$@.</string>
+		</dict>
+	</dict>
+	<key>Sent %lld addresses to %@; downloading.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>S-au trimis %1$lld adrese către %2$@; se descarcă.</string>
+			<key>one</key>
+			<string>S-a trimis %1$lld adresă către %2$@; se descarcă.</string>
+			<key>other</key>
+			<string>S-au trimis %1$lld de adrese către %2$@; se descarcă.</string>
+		</dict>
+	</dict>
+	<key>Showing the first %lld of %lld pictures.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%2$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Se afișează primele %1$lld din %2$lld imagini.</string>
+			<key>one</key>
+			<string>Se afișează %1$lld din %2$lld imagine.</string>
+			<key>other</key>
+			<string>Se afișează primele %1$lld din %2$lld de imagini.</string>
+		</dict>
+	</dict>
+	<key>Sleep, shut down and quit wait %lld seconds, so you can cancel.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Repausul, oprirea și închiderea așteaptă %1$lld secunde, ca să poți anula.</string>
+			<key>one</key>
+			<string>Repausul, oprirea și închiderea așteaptă %1$lld secundă, ca să poți anula.</string>
+			<key>other</key>
+			<string>Repausul, oprirea și închiderea așteaptă %1$lld de secunde, ca să poți anula.</string>
+		</dict>
+	</dict>
+	<key>Start %lld Downloads</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Pornește %1$lld descărcări</string>
+			<key>one</key>
+			<string>Pornește %1$lld descărcare</string>
+			<key>other</key>
+			<string>Pornește %1$lld de descărcări</string>
+		</dict>
+	</dict>
+	<key>The Mac wakes from sleep %lld minutes before each start. It can't start a Mac that is shut down.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Mac-ul se trezește din repaus cu %1$lld minute înainte de fiecare pornire. Nu poate porni un Mac oprit.</string>
+			<key>one</key>
+			<string>Mac-ul se trezește din repaus cu %1$lld minut înainte de fiecare pornire. Nu poate porni un Mac oprit.</string>
+			<key>other</key>
+			<string>Mac-ul se trezește din repaus cu %1$lld de minute înainte de fiecare pornire. Nu poate porni un Mac oprit.</string>
+		</dict>
+	</dict>
+	<key>Try a failed download again: %lld times</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Reîncearcă o descărcare eșuată: de %1$lld ori</string>
+			<key>one</key>
+			<string>Reîncearcă o descărcare eșuată: %1$lld dată</string>
+			<key>other</key>
+			<string>Reîncearcă o descărcare eșuată: de %1$lld de ori</string>
+		</dict>
+	</dict>
+	<key>Up to %lld connections fetch different parts of the file at once.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Până la %1$lld conexiuni aduc simultan părți diferite ale fișierului.</string>
+			<key>one</key>
+			<string>Până la %1$lld conexiune aduce simultan părți diferite ale fișierului.</string>
+			<key>other</key>
+			<string>Până la %1$lld de conexiuni aduc simultan părți diferite ale fișierului.</string>
+		</dict>
+	</dict>
+	<key>Used in the last %lld hours: %@.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Folosit în ultimele %1$lld ore: %2$@.</string>
+			<key>one</key>
+			<string>Folosit în ultima oră: %2$@.</string>
+			<key>other</key>
+			<string>Folosit în ultimele %1$lld de ore: %2$@.</string>
+		</dict>
+	</dict>
+	<key>Without a limit, a failed download goes to the end of the queue and is tried again every %lld seconds until it downloads. With a limit, the queue can finish and do what's set for when it's done.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Fără limită, o descărcare eșuată ajunge la sfârșitul cozii și este reîncercată la fiecare %1$lld secunde până se descarcă. Cu limită, coada se poate termina și poate face ce este setat pentru final.</string>
+			<key>one</key>
+			<string>Fără limită, o descărcare eșuată ajunge la sfârșitul cozii și este reîncercată la fiecare %1$lld secundă până se descarcă. Cu limită, coada se poate termina și poate face ce este setat pentru final.</string>
+			<key>other</key>
+			<string>Fără limită, o descărcare eșuată ajunge la sfârșitul cozii și este reîncercată la fiecare %1$lld de secunde până se descarcă. Cu limită, coada se poate termina și poate face ce este setat pentru final.</string>
+		</dict>
+	</dict>
+	<key>You get %lld seconds to change your mind first.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Ai %1$lld secunde să te răzgândești.</string>
+			<key>one</key>
+			<string>Ai %1$lld secundă să te răzgândești.</string>
+			<key>other</key>
+			<string>Ai %1$lld de secunde să te răzgândești.</string>
+		</dict>
+	</dict>
+</dict>
+</plist>

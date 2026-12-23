@@ -1,0 +1,4 @@
+/* fr: Info.plist text. {APP_NAME} is filled in when the app is built. */
+
+"NSAppleEventsUsageDescription" = "{APP_NAME} demande à System Events d’éteindre votre Mac lorsque vous choisissez « Éteindre le Mac » pour la fin des téléchargements.";
+"Web Link" = "Lien web";

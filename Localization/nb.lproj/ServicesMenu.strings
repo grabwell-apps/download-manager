@@ -1,0 +1,3 @@
+/* nb: the Services menu item. {APP_NAME} is filled in when the app is built. */
+
+"Download with {APP_NAME}" = "Last ned med {APP_NAME}";

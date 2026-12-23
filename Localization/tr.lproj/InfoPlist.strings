@@ -1,0 +1,4 @@
+/* tr: Info.plist text. {APP_NAME} is filled in when the app is built. */
+
+"NSAppleEventsUsageDescription" = "İndirmeler bittiğinde yapılacak işlem olarak “Mac’i kapat” seçeneğini belirlediğinizde {APP_NAME}, “System Events”ten Mac’inizi kapatmasını ister.";
+"Web Link" = "Web Linki";

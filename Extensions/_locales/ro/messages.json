@@ -1,0 +1,405 @@
+{
+  "extensionDescription": {
+    "message": "Trimite linkuri și descărcări către {APP_NAME} pe Mac."
+  },
+  "menuDownloadLink": {
+    "message": "Descarcă linkul cu {APP_NAME}"
+  },
+  "menuDownloadMedia": {
+    "message": "Descarcă media cu {APP_NAME}"
+  },
+  "menuDownloadSelectedLinks": {
+    "message": "Descarcă linkurile selectate cu {APP_NAME}…"
+  },
+  "menuDownloadAllLinks": {
+    "message": "Descarcă toate linkurile cu {APP_NAME}…"
+  },
+  "menuDownloadPageVideo": {
+    "message": "Descarcă videoclipul de pe această pagină cu {APP_NAME}…"
+  },
+  "menuExploreSite": {
+    "message": "Explorează acest site cu Colectorul de site-uri din {APP_NAME}…"
+  },
+  "errorNoWebLinks": {
+    "message": "Nu s-au găsit linkuri web."
+  },
+  "errorNotWebLink": {
+    "message": "Acesta nu este un link web."
+  },
+  "errorNotWebPage": {
+    "message": "Această pagină nu este o pagină web (http sau https)."
+  },
+  "errorUnknown": {
+    "message": "Eroare necunoscută"
+  },
+  "errorNoReply": {
+    "message": "Niciun răspuns de la {APP_NAME}"
+  },
+  "badgeSent": {
+    "message": "✓"
+  },
+  "badgeError": {
+    "message": "!"
+  },
+  "popupChecking": {
+    "message": "Se verifică…"
+  },
+  "popupConnected": {
+    "message": "Conectat la $APP$",
+    "placeholders": {
+      "app": {
+        "content": "$1",
+        "example": "Grabwell"
+      }
+    }
+  },
+  "popupConnectedVersion": {
+    "message": "Conectat la $APP$ $VERSION$",
+    "placeholders": {
+      "app": {
+        "content": "$1",
+        "example": "Grabwell"
+      },
+      "version": {
+        "content": "$2",
+        "example": "0.2.0"
+      }
+    }
+  },
+  "popupCannotReach": {
+    "message": "Nu se poate contacta {APP_NAME}"
+  },
+  "popupHelpSafari": {
+    "message": "Deschide {APP_NAME} o dată, apoi încearcă din nou."
+  },
+  "popupHelpConnect": {
+    "message": "Deschide {APP_NAME}, alege Setări › Browsere și apasă Conectează. Până atunci, descărcările rămân în browser."
+  },
+  "popupTakeOver": {
+    "message": "Preia descărcările"
+  },
+  "popupTakeOverOnSite": {
+    "message": "Preia pe $SITE$",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "popupDownloadPageLinks": {
+    "message": "Descarcă linkurile de pe această pagină…"
+  },
+  "popupDownloadPageMedia": {
+    "message": "Descarcă media de pe această pagină…"
+  },
+  "popupExploreSite": {
+    "message": "Explorează acest site…"
+  },
+  "popupSkipNext": {
+    "message": "Lasă browserul să se ocupe de următoarea descărcare"
+  },
+  "popupSkipNextDone": {
+    "message": "Următoarea descărcare (în decurs de un minut) rămâne în browser"
+  },
+  "popupSettings": {
+    "message": "Setări"
+  },
+  "popupSending": {
+    "message": "Se trimite…"
+  },
+  "popupLookingForMedia": {
+    "message": "Se caută media…"
+  },
+  "optionsPageTitle": {
+    "message": "Setările extensiei {APP_NAME}"
+  },
+  "optionsHeading": {
+    "message": "Extensia de browser {APP_NAME}"
+  },
+  "optionsIntro": {
+    "message": "Trimite linkuri și descărcări din acest browser către {APP_NAME} pe Mac."
+  },
+  "optionsSectionCapture": {
+    "message": "Preluarea descărcărilor"
+  },
+  "optionsNoCaptureSafari": {
+    "message": "Safari nu permite extensiilor să preia descărcările lui. Folosește meniul clic dreapta, clic cu ⌥ pe un link sau butonul de peste playerele video pentru a trimite lucruri către {APP_NAME}."
+  },
+  "optionsCapture": {
+    "message": "Trimite către {APP_NAME} descărcările pornite de browser"
+  },
+  "optionsFileTypes": {
+    "message": "Tipuri de fișiere"
+  },
+  "optionsFileTypesNote": {
+    "message": "Extensii de fișier separate prin spații. Celelalte fișiere se descarcă în browser ca de obicei."
+  },
+  "optionsRestoreDefaultTypes": {
+    "message": "Restaurează tipurile implicite"
+  },
+  "optionsMinSize": {
+    "message": "Dimensiunea minimă pentru preluare (KB)"
+  },
+  "optionsMinSizeNote": {
+    "message": "0 preia orice dimensiune. Descărcările a căror dimensiune browserul nu o cunoaște încă sunt preluate întotdeauna."
+  },
+  "optionsExcludedSites": {
+    "message": "Site-uri și adrese ignorate"
+  },
+  "optionsExcludedSitesNote": {
+    "message": "Câte unul pe linie. example.com include și subdomeniile sale. O linie cu * este un model de adresă: https://example.org/files/* sau *.example.net/*.zip (* înseamnă orice)."
+  },
+  "optionsClearList": {
+    "message": "Golește lista"
+  },
+  "optionsCapturePrivate": {
+    "message": "Preia și descărcările din ferestrele private"
+  },
+  "optionsSendCookies": {
+    "message": "Trimite cookie-urile site-ului cu fiecare link"
+  },
+  "optionsSectionClicks": {
+    "message": "Clic pe linkuri"
+  },
+  "optionsForceKey": {
+    "message": "Ține apăsat când dai clic pe un link pentru a-l trimite către {APP_NAME}"
+  },
+  "keyOption": {
+    "message": "⌥ Option"
+  },
+  "keyOptionShift": {
+    "message": "⌥⇧ Option-Shift"
+  },
+  "keyControlOption": {
+    "message": "⌃⌥ Control-Option"
+  },
+  "keyNone": {
+    "message": "Nicio tastă"
+  },
+  "optionsForceKeyNote": {
+    "message": "Trimite linkul indiferent de tipul fișierului, chiar și unul pe care acest browser l-ar deschide ca pagină."
+  },
+  "optionsForceKeyHold": {
+    "message": "Ținerea tastei trimite și următoarea descărcare care pornește (pentru paginile de tip „descărcarea începe în câteva secunde”)"
+  },
+  "optionsForceKeySkipsPages": {
+    "message": "Tasta lasă browserului linkurile către pagini, imagini și scripturi"
+  },
+  "optionsSkipKey": {
+    "message": "Ține apăsat când dai clic pe un link pentru ca browserul să-l descarce"
+  },
+  "optionsSelectionPanel": {
+    "message": "Oferă descărcarea linkurilor din textul selectat"
+  },
+  "optionsSelectionPanelMini": {
+    "message": "Fă acel buton mic (doar o pictogramă)"
+  },
+  "optionsSelectionPanelSites": {
+    "message": "Doar pe aceste site-uri"
+  },
+  "optionsSelectionPanelSitesPlaceholder": {
+    "message": "Toate site-urile"
+  },
+  "optionsSelectionPanelSitesNote": {
+    "message": "Câte unul pe linie, ca în lista de mai sus. Gol înseamnă peste tot."
+  },
+  "optionsSectionMenu": {
+    "message": "Meniul clic dreapta"
+  },
+  "optionsMenuLink": {
+    "message": "Descarcă linkul"
+  },
+  "optionsMenuMedia": {
+    "message": "Descarcă media (imagini, video, audio)"
+  },
+  "optionsMenuSelection": {
+    "message": "Descarcă linkurile selectate"
+  },
+  "optionsMenuPage": {
+    "message": "Descarcă toate linkurile (de pe pagină)"
+  },
+  "optionsMenuPageVideo": {
+    "message": "Descarcă videoclipul de pe această pagină"
+  },
+  "optionsMenuGrab": {
+    "message": "Explorează acest site cu Colectorul de site-uri"
+  },
+  "optionsCookiesNote": {
+    "message": "Fără cookie-uri, descărcările care necesită autentificare pe site vor eșua în aplicație. Cookie-urile nu sunt trimise niciodată pentru ferestrele private."
+  },
+  "optionsSectionPlayers": {
+    "message": "Playere video și audio"
+  },
+  "optionsMediaButton": {
+    "message": "Afișează un buton de descărcare peste playerele video și audio"
+  },
+  "optionsMediaButtonMini": {
+    "message": "Fă butonul mic (doar o pictogramă)"
+  },
+  "optionsMediaButtonVideo": {
+    "message": "Peste playerele video"
+  },
+  "optionsMediaButtonAudio": {
+    "message": "Peste playerele audio"
+  },
+  "optionsMediaButtonHideDRM": {
+    "message": "Fără buton peste playerele protejate prin DRM"
+  },
+  "optionsMediaMinSeconds": {
+    "message": "Doar pentru media de cel puțin această durată (secunde)"
+  },
+  "optionsMediaMinSecondsNote": {
+    "message": "0 îl afișează pentru orice durată; peste 0, clipurile scurte, cum ar fi previzualizările și reclamele, nu primesc buton. Media a căror durată nu se cunoaște încă primesc mereu unul."
+  },
+  "optionsMediaButtonNote": {
+    "message": "Butonul oferă fișierul playerului când este un fișier web obișnuit. Playerele care transmit în bucăți și media protejate prin DRM nu pot fi descărcate astfel (butonul îți spune asta, dacă nu e dezactivat pentru ele mai sus). Te rugăm să respecți condițiile fiecărui site. Nici site-urile din lista de mai sus nu primesc buton."
+  },
+  "optionsSaved": {
+    "message": "Salvat."
+  },
+  "optionsSectionPrivacy": {
+    "message": "Ce trimite această extensie și unde"
+  },
+  "optionsPrivacyIntro": {
+    "message": "Când folosești una dintre comenzile ei sau când o descărcare este preluată, extensia transmite următoarele către {APP_NAME} pe acest Mac, prin mesageria nativă (native messaging) a browserului:"
+  },
+  "optionsPrivacyItemLink": {
+    "message": "adresa linkului, textul lui de pe pagină și numele, dimensiunea și tipul fișierului, când browserul le cunoaște;"
+  },
+  "optionsPrivacyItemPage": {
+    "message": "adresa și titlul paginii pe care se afla linkul;"
+  },
+  "optionsPrivacyItemUserAgent": {
+    "message": "șirul user-agent al browserului tău;"
+  },
+  "optionsPrivacyItemCookies": {
+    "message": "cookie-urile site-ului pentru acel link, dacă setarea de mai sus este activată."
+  },
+  "optionsPrivacyMedia": {
+    "message": "Pentru a oferi fișiere în butonul playerului, extensia notează adresele fișierelor audio și video redate de o filă. Lista rămâne în memoria browserului pentru acea filă, se golește când fila trece la altă pagină și este trimisă doar când dai clic pe buton."
+  },
+  "optionsPrivacyNothingElse": {
+    "message": "Nu trimite nimic prin rețea și nimic altcuiva. Aplicația folosește aceste date doar pentru a face cererile de descărcare, nu salvează niciodată cookie-uri în lista de descărcări (cookie-urile unei descărcări neterminate așteaptă în Brelocul macOS până când aceasta se termină, dacă nu dezactivezi asta în setările aplicației), iar adresa paginii devine câmpul „De unde” al fișierului în Finder. Extensia citește linkurile unei pagini doar când alegi o comandă „Descarcă … linkurile”."
+  },
+  "playerDownloadVideo": {
+    "message": "Descarcă videoclipul"
+  },
+  "playerDownloadAudio": {
+    "message": "Descarcă audio"
+  },
+  "playerSending": {
+    "message": "Se trimite…"
+  },
+  "playerSent": {
+    "message": "Trimis"
+  },
+  "playerNotSent": {
+    "message": "Netrimis"
+  },
+  "playerNoAnswer": {
+    "message": "Managerul de descărcări nu a răspuns."
+  },
+  "playerDRM": {
+    "message": "Media acestui player este protejată (DRM), deci nu poate fi descărcată."
+  },
+  "playerStreamsInPieces": {
+    "message": "Acest player transmite media în bucăți. Folosește „Descarcă videoclipul de pe această pagină” din meniul clic dreapta."
+  },
+  "playerNoMediaYet": {
+    "message": "Încă nu s-a găsit niciun fișier media pentru acest player. Pornește redarea, apoi încearcă din nou."
+  },
+  "playerFindOnPage": {
+    "message": "Găsește videoclipul de pe această pagină"
+  },
+  "playerDownloadCover": {
+    "message": "Descarcă imaginea de copertă"
+  },
+  "playerChooseQualityInApp": {
+    "message": "Alege calitatea în aplicație"
+  },
+  "playerChooseQualityInAppHost": {
+    "message": "Alege calitatea în aplicație · $HOST$",
+    "placeholders": {
+      "host": {
+        "content": "$1",
+        "example": "cdn.example.com"
+      }
+    }
+  },
+  "playerStreamDASH": {
+    "message": "Flux video (DASH)"
+  },
+  "playerStreamHLS": {
+    "message": "Flux video (HLS)"
+  },
+  "playerChooseInAppWithSizes": {
+    "message": "Alege în aplicație, cu dimensiuni"
+  },
+  "sizeBytes": {
+    "message": "$SIZE$ octeți",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "512"
+      }
+    }
+  },
+  "sizeKB": {
+    "message": "$SIZE$ KB",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "640.5"
+      }
+    }
+  },
+  "sizeMB": {
+    "message": "$SIZE$ MB",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "12.3"
+      }
+    }
+  },
+  "sizeGB": {
+    "message": "$SIZE$ GB",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "1.4"
+      }
+    }
+  },
+  "qualityBest": {
+    "message": "Calitate maximă"
+  },
+  "qualityHeight": {
+    "message": "$HEIGHT$p",
+    "placeholders": {
+      "height": {
+        "content": "$1",
+        "example": "720"
+      }
+    }
+  },
+  "qualityAudioOnly": {
+    "message": "Doar audio"
+  },
+  "qualityOther": {
+    "message": "Alte calități…"
+  },
+  "selectionDownloadLink": {
+    "message": "Descarcă linkul cu {APP_NAME}"
+  },
+  "selectionDownloadLinks": {
+    "message": "Descarcă linkurile cu {APP_NAME} ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  }
+}

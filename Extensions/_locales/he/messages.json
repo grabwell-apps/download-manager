@@ -1,0 +1,405 @@
+{
+  "extensionDescription": {
+    "message": "שלח קישורים והורדות אל {APP_NAME} ב-Mac שלך."
+  },
+  "menuDownloadLink": {
+    "message": "הורד קישור עם {APP_NAME}"
+  },
+  "menuDownloadMedia": {
+    "message": "הורד מדיה עם {APP_NAME}"
+  },
+  "menuDownloadSelectedLinks": {
+    "message": "הורד קישורים נבחרים עם {APP_NAME}…"
+  },
+  "menuDownloadAllLinks": {
+    "message": "הורד את כל הקישורים עם {APP_NAME}…"
+  },
+  "menuDownloadPageVideo": {
+    "message": "הורד וידאו בדף זה עם {APP_NAME}…"
+  },
+  "menuExploreSite": {
+    "message": "סרוק אתר זה עם מוריד האתרים של {APP_NAME}…"
+  },
+  "errorNoWebLinks": {
+    "message": "לא נמצאו קישורי אינטרנט."
+  },
+  "errorNotWebLink": {
+    "message": "זה אינו קישור אינטרנט."
+  },
+  "errorNotWebPage": {
+    "message": "דף זה אינו דף אינטרנט (http או https)."
+  },
+  "errorUnknown": {
+    "message": "שגיאה לא ידועה"
+  },
+  "errorNoReply": {
+    "message": "אין תשובה מ-{APP_NAME}"
+  },
+  "badgeSent": {
+    "message": "✓"
+  },
+  "badgeError": {
+    "message": "!"
+  },
+  "popupChecking": {
+    "message": "בודק…"
+  },
+  "popupConnected": {
+    "message": "מחובר ל-$APP$",
+    "placeholders": {
+      "app": {
+        "content": "$1",
+        "example": "Grabwell"
+      }
+    }
+  },
+  "popupConnectedVersion": {
+    "message": "מחובר ל-$APP$ $VERSION$",
+    "placeholders": {
+      "app": {
+        "content": "$1",
+        "example": "Grabwell"
+      },
+      "version": {
+        "content": "$2",
+        "example": "0.2.0"
+      }
+    }
+  },
+  "popupCannotReach": {
+    "message": "אין גישה ל-{APP_NAME}"
+  },
+  "popupHelpSafari": {
+    "message": "פתח את {APP_NAME} פעם אחת ונסה שוב."
+  },
+  "popupHelpConnect": {
+    "message": "פתח את {APP_NAME}, בחר הגדרות › דפדפנים ולחץ על “חבר”. עד אז ההורדות נשארות בדפדפן."
+  },
+  "popupTakeOver": {
+    "message": "השתלט על הורדות"
+  },
+  "popupTakeOverOnSite": {
+    "message": "השתלט על הורדות באתר $SITE$",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "popupDownloadPageLinks": {
+    "message": "הורד קישורים בדף זה…"
+  },
+  "popupDownloadPageMedia": {
+    "message": "הורד מדיה בדף זה…"
+  },
+  "popupExploreSite": {
+    "message": "סרוק אתר זה…"
+  },
+  "popupSkipNext": {
+    "message": "תן לדפדפן לטפל בהורדה הבאה"
+  },
+  "popupSkipNextDone": {
+    "message": "ההורדה הבאה (תוך דקה) נשארת בדפדפן"
+  },
+  "popupSettings": {
+    "message": "הגדרות"
+  },
+  "popupSending": {
+    "message": "שולח…"
+  },
+  "popupLookingForMedia": {
+    "message": "מחפש מדיה…"
+  },
+  "optionsPageTitle": {
+    "message": "הגדרות ההרחבה של {APP_NAME}"
+  },
+  "optionsHeading": {
+    "message": "הרחבת הדפדפן של {APP_NAME}"
+  },
+  "optionsIntro": {
+    "message": "שולחת קישורים והורדות מהדפדפן הזה אל {APP_NAME} ב-Mac שלך."
+  },
+  "optionsSectionCapture": {
+    "message": "השתלטות על הורדות"
+  },
+  "optionsNoCaptureSafari": {
+    "message": "Safari אינו מאפשר להרחבות להשתלט על ההורדות שלו. כדי לשלוח דברים אל {APP_NAME}, השתמש בתפריט הלחיצה הימנית, בלחיצה על קישור עם ⌥ או בלחצן שמעל נגני וידאו."
+  },
+  "optionsCapture": {
+    "message": "שלח אל {APP_NAME} הורדות שהדפדפן מתחיל"
+  },
+  "optionsFileTypes": {
+    "message": "סוגי קבצים"
+  },
+  "optionsFileTypesNote": {
+    "message": "סיומות קבצים מופרדות ברווחים. קבצים אחרים יורדים בדפדפן כרגיל."
+  },
+  "optionsRestoreDefaultTypes": {
+    "message": "שחזר את סוגי ברירת המחדל"
+  },
+  "optionsMinSize": {
+    "message": "הגודל הקטן ביותר להשתלטות (KB)"
+  },
+  "optionsMinSizeNote": {
+    "message": "הערך 0 לוקח כל גודל. הורדות שהדפדפן עדיין לא יודע את גודלן נלקחות תמיד."
+  },
+  "optionsExcludedSites": {
+    "message": "אתרים וכתובות שאין לגעת בהם"
+  },
+  "optionsExcludedSitesNote": {
+    "message": "אחד בכל שורה. הכתובת example.com כוללת גם את תת-הדומיינים שלה. שורה עם * היא תבנית כתובת: https://example.org/files/* או *.example.net/*.zip (* מייצג כל דבר)."
+  },
+  "optionsClearList": {
+    "message": "נקה את הרשימה"
+  },
+  "optionsCapturePrivate": {
+    "message": "השתלט גם על הורדות בחלונות פרטיים"
+  },
+  "optionsSendCookies": {
+    "message": "שלח את העוגיות של האתר עם כל קישור"
+  },
+  "optionsSectionClicks": {
+    "message": "לחיצה על קישורים"
+  },
+  "optionsForceKey": {
+    "message": "החזק בזמן לחיצה על קישור כדי לשלוח אותו אל {APP_NAME}"
+  },
+  "keyOption": {
+    "message": "⌥ Option"
+  },
+  "keyOptionShift": {
+    "message": "⌥⇧ Option-Shift"
+  },
+  "keyControlOption": {
+    "message": "⌃⌥ Control-Option"
+  },
+  "keyNone": {
+    "message": "ללא מקש"
+  },
+  "optionsForceKeyNote": {
+    "message": "שולח את הקישור בלי קשר לסוג הקובץ, גם כזה שהדפדפן היה פותח כדף."
+  },
+  "optionsForceKeyHold": {
+    "message": "החזקת המקש שולחת גם את ההורדה הבאה שמתחילה (לדפים של “ההורדה תתחיל בעוד כמה שניות”)"
+  },
+  "optionsForceKeySkipsPages": {
+    "message": "המקש משאיר לדפדפן קישורים לדפים, לתמונות ולסקריפטים"
+  },
+  "optionsSkipKey": {
+    "message": "החזק בזמן לחיצה על קישור כדי לתת לדפדפן להוריד אותו"
+  },
+  "optionsSelectionPanel": {
+    "message": "הצע להוריד את הקישורים בטקסט שנבחר"
+  },
+  "optionsSelectionPanelMini": {
+    "message": "הקטן את הלחצן הזה (סמל בלבד)"
+  },
+  "optionsSelectionPanelSites": {
+    "message": "רק באתרים אלה"
+  },
+  "optionsSelectionPanelSitesPlaceholder": {
+    "message": "כל האתרים"
+  },
+  "optionsSelectionPanelSitesNote": {
+    "message": "אחד בכל שורה, כמו ברשימה שלמעלה. אם השדה ריק, ההצעה מופיעה בכל מקום."
+  },
+  "optionsSectionMenu": {
+    "message": "תפריט הלחיצה הימנית"
+  },
+  "optionsMenuLink": {
+    "message": "הורד קישור"
+  },
+  "optionsMenuMedia": {
+    "message": "הורד מדיה (תמונות, וידאו, אודיו)"
+  },
+  "optionsMenuSelection": {
+    "message": "הורד קישורים נבחרים"
+  },
+  "optionsMenuPage": {
+    "message": "הורד את כל הקישורים (בדף)"
+  },
+  "optionsMenuPageVideo": {
+    "message": "הורד וידאו בדף זה"
+  },
+  "optionsMenuGrab": {
+    "message": "סרוק אתר זה עם מוריד האתרים"
+  },
+  "optionsCookiesNote": {
+    "message": "בלי עוגיות, הורדות שדורשות שתהיה מחובר לאתר ייכשלו באפליקציה. עוגיות לעולם אינן נשלחות מחלונות פרטיים."
+  },
+  "optionsSectionPlayers": {
+    "message": "נגני וידאו ואודיו"
+  },
+  "optionsMediaButton": {
+    "message": "הצג לחצן הורדה מעל נגני וידאו ואודיו"
+  },
+  "optionsMediaButtonMini": {
+    "message": "הקטן את הלחצן (סמל בלבד)"
+  },
+  "optionsMediaButtonVideo": {
+    "message": "מעל נגני וידאו"
+  },
+  "optionsMediaButtonAudio": {
+    "message": "מעל נגני אודיו"
+  },
+  "optionsMediaButtonHideDRM": {
+    "message": "ללא לחצן מעל נגנים מוגני DRM"
+  },
+  "optionsMediaMinSeconds": {
+    "message": "רק למדיה באורך זה לפחות (שניות)"
+  },
+  "optionsMediaMinSecondsNote": {
+    "message": "הערך 0 מציג אותו בכל אורך. בערך גבוה יותר, קטעים קצרים כמו קדימונים ופרסומות לא מקבלים לחצן. מדיה שאורכה עדיין לא ידוע מקבלת לחצן תמיד."
+  },
+  "optionsMediaButtonNote": {
+    "message": "הלחצן מציע את קובץ הנגן כשמדובר בקובץ אינטרנט רגיל. נגנים שמזרימים בחלקים, ומדיה מוגנת DRM, אינם ניתנים להורדה בדרך זו (הלחצן אומר זאת, אלא אם כיבית אותו עבורם למעלה). אנא כבד את התנאים של כל אתר. גם האתרים שברשימה למעלה אינם מקבלים לחצן."
+  },
+  "optionsSaved": {
+    "message": "נשמר."
+  },
+  "optionsSectionPrivacy": {
+    "message": "מה ההרחבה הזו שולחת, ולאן"
+  },
+  "optionsPrivacyIntro": {
+    "message": "כשאתה משתמש באחת מהפקודות שלה, או כשהורדה נלקחת, ההרחבה מעבירה את הפרטים האלה אל {APP_NAME} ב-Mac הזה דרך ה-native messaging של הדפדפן:"
+  },
+  "optionsPrivacyItemLink": {
+    "message": "כתובת הקישור, הטקסט שלו בדף, ושם הקובץ, גודלו וסוגו כשהדפדפן יודע אותם;"
+  },
+  "optionsPrivacyItemPage": {
+    "message": "הכתובת והכותרת של הדף שבו היה הקישור;"
+  },
+  "optionsPrivacyItemUserAgent": {
+    "message": "מחרוזת ה-user-agent של הדפדפן שלך;"
+  },
+  "optionsPrivacyItemCookies": {
+    "message": "העוגיות של האתר עבור אותו קישור, אם ההגדרה שלמעלה פעילה."
+  },
+  "optionsPrivacyMedia": {
+    "message": "כדי להציע קבצים בלחצן הנגן, ההרחבה רושמת את הכתובות של קובצי אודיו ווידאו שכרטיסייה מנגנת. הרשימה נשמרת בזיכרון הדפדפן עבור אותה כרטיסייה, נמחקת כשהכרטיסייה עוברת לדף אחר, ונשלחת רק כשאתה לוחץ על הלחצן."
+  },
+  "optionsPrivacyNothingElse": {
+    "message": "היא לא שולחת דבר דרך הרשת ולא לאף גורם אחר. האפליקציה משתמשת בפרטים אלה רק כדי לבצע את בקשות ההורדה, לעולם אינה שומרת עוגיות עם רשימת ההורדות (העוגיות של הורדה שלא הסתיימה ממתינות במחזיק המפתחות של macOS עד שהיא מסתיימת, אלא אם תכבה זאת בהגדרות האפליקציה), וכתובת הדף הופכת לשדה “מקור” של הקובץ ב-Finder. ההרחבה קוראת את הקישורים בדף רק כשאתה בוחר פקודת “הורד … קישורים”."
+  },
+  "playerDownloadVideo": {
+    "message": "הורד וידאו"
+  },
+  "playerDownloadAudio": {
+    "message": "הורד אודיו"
+  },
+  "playerSending": {
+    "message": "שולח…"
+  },
+  "playerSent": {
+    "message": "נשלח"
+  },
+  "playerNotSent": {
+    "message": "לא נשלח"
+  },
+  "playerNoAnswer": {
+    "message": "מנהל ההורדות לא ענה."
+  },
+  "playerDRM": {
+    "message": "המדיה של נגן זה מוגנת (DRM), ולכן אי אפשר להוריד אותה."
+  },
+  "playerStreamsInPieces": {
+    "message": "נגן זה מזרים את המדיה בחלקים. השתמש ב“הורד וידאו בדף זה” מתפריט הלחיצה הימנית."
+  },
+  "playerNoMediaYet": {
+    "message": "עדיין לא נמצא קובץ מדיה עבור נגן זה. התחל לנגן אותו ונסה שוב."
+  },
+  "playerFindOnPage": {
+    "message": "מצא את הווידאו בדף זה"
+  },
+  "playerDownloadCover": {
+    "message": "הורד את תמונת השער"
+  },
+  "playerChooseQualityInApp": {
+    "message": "בחר את האיכות באפליקציה"
+  },
+  "playerChooseQualityInAppHost": {
+    "message": "בחר את האיכות באפליקציה · $HOST$",
+    "placeholders": {
+      "host": {
+        "content": "$1",
+        "example": "cdn.example.com"
+      }
+    }
+  },
+  "playerStreamDASH": {
+    "message": "זרם וידאו (DASH)"
+  },
+  "playerStreamHLS": {
+    "message": "זרם וידאו (HLS)"
+  },
+  "playerChooseInAppWithSizes": {
+    "message": "בחר באפליקציה, עם גדלים"
+  },
+  "sizeBytes": {
+    "message": "$SIZE$ בתים",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "512"
+      }
+    }
+  },
+  "sizeKB": {
+    "message": "$SIZE$ KB",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "640.5"
+      }
+    }
+  },
+  "sizeMB": {
+    "message": "$SIZE$ MB",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "12.3"
+      }
+    }
+  },
+  "sizeGB": {
+    "message": "$SIZE$ GB",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "1.4"
+      }
+    }
+  },
+  "qualityBest": {
+    "message": "איכות מיטבית"
+  },
+  "qualityHeight": {
+    "message": "$HEIGHT$p",
+    "placeholders": {
+      "height": {
+        "content": "$1",
+        "example": "720"
+      }
+    }
+  },
+  "qualityAudioOnly": {
+    "message": "אודיו בלבד"
+  },
+  "qualityOther": {
+    "message": "איכויות אחרות…"
+  },
+  "selectionDownloadLink": {
+    "message": "הורד קישור עם {APP_NAME}"
+  },
+  "selectionDownloadLinks": {
+    "message": "הורד קישורים עם {APP_NAME} ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  }
+}

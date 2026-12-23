@@ -1,0 +1,3 @@
+/* fa: the Services menu item. {APP_NAME} is filled in when the app is built. */
+
+"Download with {APP_NAME}" = "دانلود با {APP_NAME}";

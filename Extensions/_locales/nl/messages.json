@@ -1,0 +1,405 @@
+{
+  "extensionDescription": {
+    "message": "Verstuur links en downloads naar {APP_NAME} op je Mac."
+  },
+  "menuDownloadLink": {
+    "message": "Download link met {APP_NAME}"
+  },
+  "menuDownloadMedia": {
+    "message": "Download media met {APP_NAME}"
+  },
+  "menuDownloadSelectedLinks": {
+    "message": "Download geselecteerde links met {APP_NAME}…"
+  },
+  "menuDownloadAllLinks": {
+    "message": "Download alle links met {APP_NAME}…"
+  },
+  "menuDownloadPageVideo": {
+    "message": "Download video op deze pagina met {APP_NAME}…"
+  },
+  "menuExploreSite": {
+    "message": "Verken deze site met de Sitedownloader van {APP_NAME}…"
+  },
+  "errorNoWebLinks": {
+    "message": "Geen weblinks gevonden."
+  },
+  "errorNotWebLink": {
+    "message": "Dat is geen weblink."
+  },
+  "errorNotWebPage": {
+    "message": "Deze pagina is geen webpagina (http of https)."
+  },
+  "errorUnknown": {
+    "message": "Onbekende fout"
+  },
+  "errorNoReply": {
+    "message": "Geen antwoord van {APP_NAME}"
+  },
+  "badgeSent": {
+    "message": "✓"
+  },
+  "badgeError": {
+    "message": "!"
+  },
+  "popupChecking": {
+    "message": "Controleren…"
+  },
+  "popupConnected": {
+    "message": "Verbonden met $APP$",
+    "placeholders": {
+      "app": {
+        "content": "$1",
+        "example": "Grabwell"
+      }
+    }
+  },
+  "popupConnectedVersion": {
+    "message": "Verbonden met $APP$ $VERSION$",
+    "placeholders": {
+      "app": {
+        "content": "$1",
+        "example": "Grabwell"
+      },
+      "version": {
+        "content": "$2",
+        "example": "0.2.0"
+      }
+    }
+  },
+  "popupCannotReach": {
+    "message": "Kan {APP_NAME} niet bereiken"
+  },
+  "popupHelpSafari": {
+    "message": "Open {APP_NAME} één keer en probeer het dan opnieuw."
+  },
+  "popupHelpConnect": {
+    "message": "Open {APP_NAME}, kies Instellingen › Browsers en klik op Verbind. Tot die tijd blijven downloads in de browser."
+  },
+  "popupTakeOver": {
+    "message": "Neem downloads over"
+  },
+  "popupTakeOverOnSite": {
+    "message": "Neem over op $SITE$",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "popupDownloadPageLinks": {
+    "message": "Download links op deze pagina…"
+  },
+  "popupDownloadPageMedia": {
+    "message": "Download media op deze pagina…"
+  },
+  "popupExploreSite": {
+    "message": "Verken deze site…"
+  },
+  "popupSkipNext": {
+    "message": "Laat de browser de volgende download afhandelen"
+  },
+  "popupSkipNextDone": {
+    "message": "Volgende download (binnen een minuut) blijft in de browser"
+  },
+  "popupSettings": {
+    "message": "Instellingen"
+  },
+  "popupSending": {
+    "message": "Versturen…"
+  },
+  "popupLookingForMedia": {
+    "message": "Media zoeken…"
+  },
+  "optionsPageTitle": {
+    "message": "Instellingen van de {APP_NAME}-extensie"
+  },
+  "optionsHeading": {
+    "message": "{APP_NAME}-browserextensie"
+  },
+  "optionsIntro": {
+    "message": "Verstuurt links en downloads uit deze browser naar {APP_NAME} op je Mac."
+  },
+  "optionsSectionCapture": {
+    "message": "Downloads overnemen"
+  },
+  "optionsNoCaptureSafari": {
+    "message": "Safari laat extensies zijn downloads niet overnemen. Gebruik het Ctrl-klikmenu, ⌥-klik op een link of de knop boven videospelers om dingen naar {APP_NAME} te versturen."
+  },
+  "optionsCapture": {
+    "message": "Verstuur downloads die de browser start naar {APP_NAME}"
+  },
+  "optionsFileTypes": {
+    "message": "Bestandstypen"
+  },
+  "optionsFileTypesNote": {
+    "message": "Extensies gescheiden door spaties. Andere bestanden worden zoals gewoonlijk in de browser gedownload."
+  },
+  "optionsRestoreDefaultTypes": {
+    "message": "Herstel standaardtypen"
+  },
+  "optionsMinSize": {
+    "message": "Kleinste grootte om over te nemen (KB)"
+  },
+  "optionsMinSizeNote": {
+    "message": "0 neemt elke grootte. Downloads waarvan de browser de grootte nog niet kent, worden altijd overgenomen."
+  },
+  "optionsExcludedSites": {
+    "message": "Sites en adressen om met rust te laten"
+  },
+  "optionsExcludedSitesNote": {
+    "message": "Eén per regel. example.com omvat ook de subdomeinen. Een regel met * is een adrespatroon: https://example.org/files/* of *.example.net/*.zip (* staat voor wat dan ook)."
+  },
+  "optionsClearList": {
+    "message": "Wis de lijst"
+  },
+  "optionsCapturePrivate": {
+    "message": "Neem ook downloads in privévensters over"
+  },
+  "optionsSendCookies": {
+    "message": "Verstuur de cookies van de site met elke link"
+  },
+  "optionsSectionClicks": {
+    "message": "Op links klikken"
+  },
+  "optionsForceKey": {
+    "message": "Houd ingedrukt bij het klikken op een link om hem naar {APP_NAME} te versturen"
+  },
+  "keyOption": {
+    "message": "⌥ Option"
+  },
+  "keyOptionShift": {
+    "message": "⌥⇧ Option-Shift"
+  },
+  "keyControlOption": {
+    "message": "⌃⌥ Control-Option"
+  },
+  "keyNone": {
+    "message": "Geen toets"
+  },
+  "optionsForceKeyNote": {
+    "message": "Verstuurt de link ongeacht het bestandstype, ook als deze browser hem als pagina zou openen."
+  },
+  "optionsForceKeyHold": {
+    "message": "De toets ingedrukt houden verstuurt ook de volgende download die start (voor pagina's met “je download start over enkele seconden”)"
+  },
+  "optionsForceKeySkipsPages": {
+    "message": "Met de toets blijven links naar pagina's, afbeeldingen en scripts bij de browser"
+  },
+  "optionsSkipKey": {
+    "message": "Houd ingedrukt bij het klikken op een link om de browser hem te laten downloaden"
+  },
+  "optionsSelectionPanel": {
+    "message": "Bied aan de links in geselecteerde tekst te downloaden"
+  },
+  "optionsSelectionPanelMini": {
+    "message": "Maak die knop klein (alleen een symbool)"
+  },
+  "optionsSelectionPanelSites": {
+    "message": "Alleen op deze sites"
+  },
+  "optionsSelectionPanelSitesPlaceholder": {
+    "message": "Elke site"
+  },
+  "optionsSelectionPanelSitesNote": {
+    "message": "Eén per regel, zoals in de lijst hierboven. Leeg biedt het overal aan."
+  },
+  "optionsSectionMenu": {
+    "message": "Ctrl-klikmenu"
+  },
+  "optionsMenuLink": {
+    "message": "Download link"
+  },
+  "optionsMenuMedia": {
+    "message": "Download media (afbeeldingen, video, audio)"
+  },
+  "optionsMenuSelection": {
+    "message": "Download geselecteerde links"
+  },
+  "optionsMenuPage": {
+    "message": "Download alle links (op de pagina)"
+  },
+  "optionsMenuPageVideo": {
+    "message": "Download video op deze pagina"
+  },
+  "optionsMenuGrab": {
+    "message": "Verken deze site met de Sitedownloader"
+  },
+  "optionsCookiesNote": {
+    "message": "Zonder cookies mislukken downloads in de app waarvoor je op de site ingelogd moet zijn. Voor privévensters worden nooit cookies verstuurd."
+  },
+  "optionsSectionPlayers": {
+    "message": "Video- en audiospelers"
+  },
+  "optionsMediaButton": {
+    "message": "Toon een downloadknop boven video- en audiospelers"
+  },
+  "optionsMediaButtonMini": {
+    "message": "Maak de knop klein (alleen een symbool)"
+  },
+  "optionsMediaButtonVideo": {
+    "message": "Boven videospelers"
+  },
+  "optionsMediaButtonAudio": {
+    "message": "Boven audiospelers"
+  },
+  "optionsMediaButtonHideDRM": {
+    "message": "Geen knop boven spelers met DRM-beveiliging"
+  },
+  "optionsMediaMinSeconds": {
+    "message": "Alleen voor media van minstens deze lengte (seconden)"
+  },
+  "optionsMediaMinSecondsNote": {
+    "message": "0 toont hem bij elke lengte. Korte clips zoals previews en reclames krijgen dan geen knop. Media waarvan de lengte nog niet bekend is, krijgen er altijd een."
+  },
+  "optionsMediaButtonNote": {
+    "message": "De knop biedt het bestand van de speler aan als het een gewoon webbestand is. Spelers die in stukken streamen en media met DRM-beveiliging kunnen zo niet worden gedownload (de knop meldt dat, tenzij hij hierboven voor ze is uitgeschakeld). Respecteer de voorwaarden van elke site. De sites in de lijst hierboven krijgen ook geen knop."
+  },
+  "optionsSaved": {
+    "message": "Bewaard."
+  },
+  "optionsSectionPrivacy": {
+    "message": "Wat deze extensie verstuurt, en waarheen"
+  },
+  "optionsPrivacyIntro": {
+    "message": "Als je een van de opdrachten gebruikt of een download wordt overgenomen, geeft de extensie het volgende via native messaging van de browser door aan {APP_NAME} op deze Mac:"
+  },
+  "optionsPrivacyItemLink": {
+    "message": "het adres van de link, de tekst op de pagina en de naam, grootte en het type van het bestand als de browser die kent;"
+  },
+  "optionsPrivacyItemPage": {
+    "message": "het adres en de titel van de pagina waarop de link stond;"
+  },
+  "optionsPrivacyItemUserAgent": {
+    "message": "de user-agent-string van je browser;"
+  },
+  "optionsPrivacyItemCookies": {
+    "message": "de cookies van de site voor die link, als de instelling hierboven aan staat."
+  },
+  "optionsPrivacyMedia": {
+    "message": "Om bestanden in de spelerknop aan te bieden, noteert de extensie de adressen van audio- en videobestanden die een tabblad afspeelt. Die lijst blijft in het geheugen van de browser voor dat tabblad, wordt gewist als het tabblad naar een andere pagina gaat en wordt alleen verstuurd als je op de knop klikt."
+  },
+  "optionsPrivacyNothingElse": {
+    "message": "De extensie verstuurt niets via het netwerk en niets naar anderen. De app gebruikt deze gegevens alleen om de downloadverzoeken te doen, bewaart nooit cookies bij de downloadlijst (de cookies van een onvoltooide download wachten in de Sleutelhanger van macOS tot de download klaar is, tenzij je dat uitzet in de instellingen van de app), en het adres van de pagina wordt het “Waar vandaan” van het bestand in de Finder. De extensie leest de links van een pagina alleen als je een opdracht “Download … links” kiest."
+  },
+  "playerDownloadVideo": {
+    "message": "Download video"
+  },
+  "playerDownloadAudio": {
+    "message": "Download audio"
+  },
+  "playerSending": {
+    "message": "Versturen…"
+  },
+  "playerSent": {
+    "message": "Verstuurd"
+  },
+  "playerNotSent": {
+    "message": "Niet verstuurd"
+  },
+  "playerNoAnswer": {
+    "message": "De downloadmanager gaf geen antwoord."
+  },
+  "playerDRM": {
+    "message": "De media van deze speler zijn beveiligd (DRM) en kunnen dus niet worden gedownload."
+  },
+  "playerStreamsInPieces": {
+    "message": "Deze speler streamt de media in stukken. Gebruik “Download video op deze pagina” in het Ctrl-klikmenu."
+  },
+  "playerNoMediaYet": {
+    "message": "Nog geen mediabestand gevonden voor deze speler. Start het afspelen en probeer het dan opnieuw."
+  },
+  "playerFindOnPage": {
+    "message": "Zoek de video op deze pagina"
+  },
+  "playerDownloadCover": {
+    "message": "Download omslagafbeelding"
+  },
+  "playerChooseQualityInApp": {
+    "message": "Kies de kwaliteit in de app"
+  },
+  "playerChooseQualityInAppHost": {
+    "message": "Kies de kwaliteit in de app · $HOST$",
+    "placeholders": {
+      "host": {
+        "content": "$1",
+        "example": "cdn.example.com"
+      }
+    }
+  },
+  "playerStreamDASH": {
+    "message": "Videostream (DASH)"
+  },
+  "playerStreamHLS": {
+    "message": "Videostream (HLS)"
+  },
+  "playerChooseInAppWithSizes": {
+    "message": "Kies in de app, met groottes"
+  },
+  "sizeBytes": {
+    "message": "$SIZE$ bytes",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "512"
+      }
+    }
+  },
+  "sizeKB": {
+    "message": "$SIZE$ KB",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "640.5"
+      }
+    }
+  },
+  "sizeMB": {
+    "message": "$SIZE$ MB",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "12.3"
+      }
+    }
+  },
+  "sizeGB": {
+    "message": "$SIZE$ GB",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "1.4"
+      }
+    }
+  },
+  "qualityBest": {
+    "message": "Beste kwaliteit"
+  },
+  "qualityHeight": {
+    "message": "$HEIGHT$p",
+    "placeholders": {
+      "height": {
+        "content": "$1",
+        "example": "720"
+      }
+    }
+  },
+  "qualityAudioOnly": {
+    "message": "Alleen audio"
+  },
+  "qualityOther": {
+    "message": "Andere kwaliteiten…"
+  },
+  "selectionDownloadLink": {
+    "message": "Download link met {APP_NAME}"
+  },
+  "selectionDownloadLinks": {
+    "message": "Download links met {APP_NAME} ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  }
+}

@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="ui.css">
+  <style>
+    body { max-width: 640px; padding: 20px 24px 40px; }
+    .field { margin: 10px 0 14px; }
+    .field > span { display: block; font-weight: 600; margin-bottom: 4px; }
+    .note { font-size: 12px; }
+    #saved { color: var(--ok); }
+    .restore { margin-top: 4px; }
+  </style>
+</head>
+<body>
+  <h1 data-i18n="optionsHeading"></h1>
+  <p class="muted" data-i18n="optionsIntro"></p>
+
+  <h2 data-i18n="optionsSectionCapture"></h2>
+  <p id="noCapture" class="muted note" data-i18n="optionsNoCaptureSafari" hidden></p>
+  <label class="switch"><span data-i18n="optionsCapture"></span><input id="capture" type="checkbox"></label>
+  <label class="field"><span data-i18n="optionsFileTypes"></span>
+    <textarea id="captureTypes" rows="3" spellcheck="false"></textarea>
+    <span class="muted note" data-i18n="optionsFileTypesNote"></span>
+    <button type="button" class="restore" data-restore="captureTypes" data-i18n="optionsRestoreDefaultTypes"></button>
+  </label>
+  <label class="field"><span data-i18n="optionsMinSize"></span>
+    <input id="minSizeKB" type="number" min="0" step="1">
+    <span class="muted note" data-i18n="optionsMinSizeNote"></span>
+  </label>
+  <label class="field"><span data-i18n="optionsExcludedSites"></span>
+    <textarea id="excludedSites" rows="4" spellcheck="false" placeholder="example.com&#10;https://example.org/files/*"></textarea>
+    <span class="muted note" data-i18n="optionsExcludedSitesNote"></span>
+    <button type="button" class="restore" data-restore="excludedSites" data-i18n="optionsClearList"></button>
+  </label>
+  <label class="switch"><span data-i18n="optionsCapturePrivate"></span><input id="capturePrivate" type="checkbox"></label>
+  <label class="switch"><span data-i18n="optionsSendCookies"></span><input id="sendCookies" type="checkbox"></label>
+  <h2 data-i18n="optionsSectionClicks"></h2>
+  <label class="field"><span data-i18n="optionsForceKey"></span>
+    <select id="forceKey">
+      <option value="alt" data-i18n="keyOption"></option>
+      <option value="alt+shift" data-i18n="keyOptionShift"></option>
+      <option value="ctrl+alt" data-i18n="keyControlOption"></option>
+      <option value="none" data-i18n="keyNone"></option>
+    </select>
+    <span class="muted note" data-i18n="optionsForceKeyNote"></span>
+  </label>
+  <label class="switch" id="forceKeyHoldField"><span data-i18n="optionsForceKeyHold"></span><input id="forceKeyHold" type="checkbox"></label>
+  <label class="switch"><span data-i18n="optionsForceKeySkipsPages"></span><input id="forceKeySkipsPages" type="checkbox"></label>
+  <label class="field" id="skipKeyField"><span data-i18n="optionsSkipKey"></span>
+    <select id="skipKey">
+      <option value="alt+shift" data-i18n="keyOptionShift"></option>
+      <option value="alt" data-i18n="keyOption"></option>
+      <option value="ctrl+alt" data-i18n="keyControlOption"></option>
+      <option value="none" data-i18n="keyNone"></option>
+    </select>
+  </label>
+  <label class="switch"><span data-i18n="optionsSelectionPanel"></span><input id="selectionPanel" type="checkbox"></label>
+  <label class="switch"><span data-i18n="optionsSelectionPanelMini"></span><input id="selectionPanelMini" type="checkbox"></label>
+  <label class="field"><span data-i18n="optionsSelectionPanelSites"></span>
+    <textarea id="selectionPanelSites" rows="3" spellcheck="false" data-i18n-placeholder="optionsSelectionPanelSitesPlaceholder"></textarea>
+    <span class="muted note" data-i18n="optionsSelectionPanelSitesNote"></span>
+  </label>
+  <h2 data-i18n="optionsSectionMenu"></h2>
+  <label class="switch"><span data-i18n="optionsMenuLink"></span><input id="menuLink" type="checkbox"></label>
+  <label class="switch"><span data-i18n="optionsMenuMedia"></span><input id="menuMedia" type="checkbox"></label>
+  <label class="switch"><span data-i18n="optionsMenuSelection"></span><input id="menuSelection" type="checkbox"></label>
+  <label class="switch"><span data-i18n="optionsMenuPage"></span><input id="menuPage" type="checkbox"></label>
+  <label class="switch"><span data-i18n="optionsMenuPageVideo"></span><input id="menuPageVideo" type="checkbox"></label>
+  <label class="switch"><span data-i18n="optionsMenuGrab"></span><input id="menuGrab" type="checkbox"></label>
+  <p class="muted note" data-i18n="optionsCookiesNote"></p>
+  <h2 data-i18n="optionsSectionPlayers"></h2>
+  <label class="switch"><span data-i18n="optionsMediaButton"></span><input id="mediaButton" type="checkbox"></label>
+  <label class="switch"><span data-i18n="optionsMediaButtonMini"></span><input id="mediaButtonMini" type="checkbox"></label>
+  <label class="switch"><span data-i18n="optionsMediaButtonVideo"></span><input id="mediaButtonVideo" type="checkbox"></label>
+  <label class="switch"><span data-i18n="optionsMediaButtonAudio"></span><input id="mediaButtonAudio" type="checkbox"></label>
+  <label class="switch"><span data-i18n="optionsMediaButtonHideDRM"></span><input id="mediaButtonHideDRM" type="checkbox"></label>
+  <label class="field"><span data-i18n="optionsMediaMinSeconds"></span>
+    <input id="mediaMinSeconds" type="number" min="0" step="1">
+    <span class="muted note" data-i18n="optionsMediaMinSecondsNote"></span>
+  </label>
+  <p class="muted note" data-i18n="optionsMediaButtonNote"></p>
+  <p id="saved" data-i18n="optionsSaved" hidden></p>
+
+  <h2 data-i18n="optionsSectionPrivacy"></h2>
+  <p data-i18n="optionsPrivacyIntro"></p>
+  <ul>
+    <li data-i18n="optionsPrivacyItemLink"></li>
+    <li data-i18n="optionsPrivacyItemPage"></li>
+    <li data-i18n="optionsPrivacyItemUserAgent"></li>
+    <li data-i18n="optionsPrivacyItemCookies"></li>
+  </ul>
+  <p data-i18n="optionsPrivacyMedia"></p>
+  <p data-i18n="optionsPrivacyNothingElse"></p>
+
+  <script src="brand.js"></script>
+  <script src="i18n.js"></script>
+  <script src="common.js"></script>
+  <script src="options.js"></script>
+</body>
+</html>

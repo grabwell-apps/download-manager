@@ -1,0 +1,405 @@
+{
+  "extensionDescription": {
+    "message": "Kirim tautan dan unduhan ke {APP_NAME} di Mac Anda."
+  },
+  "menuDownloadLink": {
+    "message": "Unduh Tautan dengan {APP_NAME}"
+  },
+  "menuDownloadMedia": {
+    "message": "Unduh Media dengan {APP_NAME}"
+  },
+  "menuDownloadSelectedLinks": {
+    "message": "Unduh Tautan yang Dipilih dengan {APP_NAME}…"
+  },
+  "menuDownloadAllLinks": {
+    "message": "Unduh Semua Tautan dengan {APP_NAME}…"
+  },
+  "menuDownloadPageVideo": {
+    "message": "Unduh Video di Halaman Ini dengan {APP_NAME}…"
+  },
+  "menuExploreSite": {
+    "message": "Jelajahi Situs Ini dengan Pengambil Situs {APP_NAME}…"
+  },
+  "errorNoWebLinks": {
+    "message": "Tidak ditemukan tautan web."
+  },
+  "errorNotWebLink": {
+    "message": "Itu bukan tautan web."
+  },
+  "errorNotWebPage": {
+    "message": "Halaman ini bukan halaman web (http atau https)."
+  },
+  "errorUnknown": {
+    "message": "Kesalahan tidak dikenal"
+  },
+  "errorNoReply": {
+    "message": "Tidak ada balasan dari {APP_NAME}"
+  },
+  "badgeSent": {
+    "message": "✓"
+  },
+  "badgeError": {
+    "message": "!"
+  },
+  "popupChecking": {
+    "message": "Memeriksa…"
+  },
+  "popupConnected": {
+    "message": "Terhubung ke $APP$",
+    "placeholders": {
+      "app": {
+        "content": "$1",
+        "example": "Grabwell"
+      }
+    }
+  },
+  "popupConnectedVersion": {
+    "message": "Terhubung ke $APP$ $VERSION$",
+    "placeholders": {
+      "app": {
+        "content": "$1",
+        "example": "Grabwell"
+      },
+      "version": {
+        "content": "$2",
+        "example": "0.2.0"
+      }
+    }
+  },
+  "popupCannotReach": {
+    "message": "Tidak dapat menghubungi {APP_NAME}"
+  },
+  "popupHelpSafari": {
+    "message": "Buka {APP_NAME} sekali, lalu coba lagi."
+  },
+  "popupHelpConnect": {
+    "message": "Buka {APP_NAME}, pilih Pengaturan › Browser, lalu klik Hubungkan. Sampai saat itu, unduhan tetap di browser."
+  },
+  "popupTakeOver": {
+    "message": "Ambil alih unduhan"
+  },
+  "popupTakeOverOnSite": {
+    "message": "Ambil alih di $SITE$",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "popupDownloadPageLinks": {
+    "message": "Unduh tautan di halaman ini…"
+  },
+  "popupDownloadPageMedia": {
+    "message": "Unduh media di halaman ini…"
+  },
+  "popupExploreSite": {
+    "message": "Jelajahi situs ini…"
+  },
+  "popupSkipNext": {
+    "message": "Biarkan browser menangani unduhan berikutnya"
+  },
+  "popupSkipNextDone": {
+    "message": "Unduhan berikutnya (dalam satu menit) tetap di browser"
+  },
+  "popupSettings": {
+    "message": "Pengaturan"
+  },
+  "popupSending": {
+    "message": "Mengirim…"
+  },
+  "popupLookingForMedia": {
+    "message": "Mencari media…"
+  },
+  "optionsPageTitle": {
+    "message": "Pengaturan ekstensi {APP_NAME}"
+  },
+  "optionsHeading": {
+    "message": "Ekstensi browser {APP_NAME}"
+  },
+  "optionsIntro": {
+    "message": "Mengirim tautan dan unduhan dari browser ini ke {APP_NAME} di Mac Anda."
+  },
+  "optionsSectionCapture": {
+    "message": "Mengambil alih unduhan"
+  },
+  "optionsNoCaptureSafari": {
+    "message": "Safari tidak mengizinkan ekstensi mengambil alih unduhannya. Gunakan menu klik kanan, ⌥-klik tautan, atau tombol di atas pemutar video untuk mengirim ke {APP_NAME}."
+  },
+  "optionsCapture": {
+    "message": "Kirim unduhan yang dimulai browser ke {APP_NAME}"
+  },
+  "optionsFileTypes": {
+    "message": "Jenis file"
+  },
+  "optionsFileTypesNote": {
+    "message": "Ekstensi nama file dipisahkan spasi. File lain diunduh di browser seperti biasa."
+  },
+  "optionsRestoreDefaultTypes": {
+    "message": "Pulihkan Jenis Bawaan"
+  },
+  "optionsMinSize": {
+    "message": "Ukuran terkecil yang diambil alih (KB)"
+  },
+  "optionsMinSizeNote": {
+    "message": "0 berarti semua ukuran. Unduhan yang ukurannya belum diketahui browser selalu diambil alih."
+  },
+  "optionsExcludedSites": {
+    "message": "Situs dan alamat yang dibiarkan"
+  },
+  "optionsExcludedSitesNote": {
+    "message": "Satu per baris. example.com juga mencakup subdomainnya. Baris dengan * adalah pola alamat: https://example.org/files/* atau *.example.net/*.zip (* berarti apa saja)."
+  },
+  "optionsClearList": {
+    "message": "Kosongkan Daftar"
+  },
+  "optionsCapturePrivate": {
+    "message": "Ambil alih juga unduhan di jendela pribadi"
+  },
+  "optionsSendCookies": {
+    "message": "Kirim cookie situs bersama setiap tautan"
+  },
+  "optionsSectionClicks": {
+    "message": "Mengklik tautan"
+  },
+  "optionsForceKey": {
+    "message": "Tahan saat mengklik tautan untuk mengirimnya ke {APP_NAME}"
+  },
+  "keyOption": {
+    "message": "⌥ Option"
+  },
+  "keyOptionShift": {
+    "message": "⌥⇧ Option-Shift"
+  },
+  "keyControlOption": {
+    "message": "⌃⌥ Control-Option"
+  },
+  "keyNone": {
+    "message": "Tanpa tombol"
+  },
+  "optionsForceKeyNote": {
+    "message": "Mengirim tautan apa pun jenis filenya, bahkan yang akan dibuka browser ini sebagai halaman."
+  },
+  "optionsForceKeyHold": {
+    "message": "Menahan tombol juga mengirim unduhan berikutnya yang dimulai (untuk halaman “unduhan Anda akan dimulai dalam beberapa detik”)"
+  },
+  "optionsForceKeySkipsPages": {
+    "message": "Tombol ini membiarkan tautan ke halaman, gambar, dan skrip ditangani browser"
+  },
+  "optionsSkipKey": {
+    "message": "Tahan saat mengklik tautan agar browser yang mengunduhnya"
+  },
+  "optionsSelectionPanel": {
+    "message": "Tawarkan untuk mengunduh tautan dalam teks yang dipilih"
+  },
+  "optionsSelectionPanelMini": {
+    "message": "Perkecil tombol itu (hanya ikon)"
+  },
+  "optionsSelectionPanelSites": {
+    "message": "Hanya di situs ini"
+  },
+  "optionsSelectionPanelSitesPlaceholder": {
+    "message": "Semua situs"
+  },
+  "optionsSelectionPanelSitesNote": {
+    "message": "Satu per baris, seperti daftar di atas. Jika kosong, ditawarkan di mana saja."
+  },
+  "optionsSectionMenu": {
+    "message": "Menu klik kanan"
+  },
+  "optionsMenuLink": {
+    "message": "Unduh Tautan"
+  },
+  "optionsMenuMedia": {
+    "message": "Unduh Media (gambar, video, audio)"
+  },
+  "optionsMenuSelection": {
+    "message": "Unduh Tautan yang Dipilih"
+  },
+  "optionsMenuPage": {
+    "message": "Unduh Semua Tautan (di halaman)"
+  },
+  "optionsMenuPageVideo": {
+    "message": "Unduh Video di Halaman Ini"
+  },
+  "optionsMenuGrab": {
+    "message": "Jelajahi Situs Ini dengan Pengambil Situs"
+  },
+  "optionsCookiesNote": {
+    "message": "Tanpa cookie, unduhan yang mengharuskan Anda masuk ke situs akan gagal di aplikasi. Cookie tidak pernah dikirim untuk jendela pribadi."
+  },
+  "optionsSectionPlayers": {
+    "message": "Pemutar video dan audio"
+  },
+  "optionsMediaButton": {
+    "message": "Tampilkan tombol unduh di atas pemutar video dan audio"
+  },
+  "optionsMediaButtonMini": {
+    "message": "Perkecil tombol (hanya ikon)"
+  },
+  "optionsMediaButtonVideo": {
+    "message": "Di atas pemutar video"
+  },
+  "optionsMediaButtonAudio": {
+    "message": "Di atas pemutar audio"
+  },
+  "optionsMediaButtonHideDRM": {
+    "message": "Tanpa tombol di atas pemutar yang dilindungi DRM"
+  },
+  "optionsMediaMinSeconds": {
+    "message": "Hanya untuk media dengan durasi minimal (detik)"
+  },
+  "optionsMediaMinSecondsNote": {
+    "message": "0 menampilkannya untuk durasi berapa pun. Dengan nilai lain, klip pendek seperti pratinjau dan iklan tidak mendapat tombol. Media yang durasinya belum diketahui selalu mendapat tombol."
+  },
+  "optionsMediaButtonNote": {
+    "message": "Tombol menawarkan file pemutar jika berupa file web biasa. Pemutar yang melakukan streaming per potongan, dan media yang dilindungi DRM, tidak dapat diunduh dengan cara ini (tombol akan memberi tahu, kecuali dimatikan untuknya di atas). Harap patuhi ketentuan setiap situs. Situs dalam daftar di atas juga tidak mendapat tombol."
+  },
+  "optionsSaved": {
+    "message": "Tersimpan."
+  },
+  "optionsSectionPrivacy": {
+    "message": "Apa yang dikirim ekstensi ini, dan ke mana"
+  },
+  "optionsPrivacyIntro": {
+    "message": "Saat Anda menggunakan salah satu perintahnya, atau saat unduhan diambil alih, ekstensi meneruskan hal berikut ke {APP_NAME} di Mac ini melalui native messaging browser:"
+  },
+  "optionsPrivacyItemLink": {
+    "message": "alamat tautan, teksnya di halaman, serta nama, ukuran, dan jenis file jika diketahui browser;"
+  },
+  "optionsPrivacyItemPage": {
+    "message": "alamat dan judul halaman tempat tautan berada;"
+  },
+  "optionsPrivacyItemUserAgent": {
+    "message": "string user-agent browser Anda;"
+  },
+  "optionsPrivacyItemCookies": {
+    "message": "cookie situs untuk tautan tersebut, jika pengaturan di atas aktif."
+  },
+  "optionsPrivacyMedia": {
+    "message": "Untuk menawarkan file di tombol pemutar, ekstensi mencatat alamat file audio dan video yang diputar tab. Daftar itu tetap di memori browser untuk tab tersebut, dihapus saat tab berpindah ke halaman lain, dan hanya dikirim saat Anda mengklik tombol."
+  },
+  "optionsPrivacyNothingElse": {
+    "message": "Ekstensi tidak mengirim apa pun melalui jaringan maupun kepada orang lain. Aplikasi hanya menggunakan data ini untuk membuat permintaan unduhan, tidak pernah menyimpan cookie bersama daftar unduhan (cookie unduhan yang belum selesai menunggu di Rantai Kunci macOS sampai unduhan selesai, kecuali Anda mematikannya di pengaturan aplikasi), dan alamat halaman menjadi “Asal” file di Finder. Ekstensi hanya membaca tautan halaman saat Anda memilih perintah “Unduh … Tautan”."
+  },
+  "playerDownloadVideo": {
+    "message": "Unduh video"
+  },
+  "playerDownloadAudio": {
+    "message": "Unduh audio"
+  },
+  "playerSending": {
+    "message": "Mengirim…"
+  },
+  "playerSent": {
+    "message": "Terkirim"
+  },
+  "playerNotSent": {
+    "message": "Tidak terkirim"
+  },
+  "playerNoAnswer": {
+    "message": "Pengelola unduhan tidak menjawab."
+  },
+  "playerDRM": {
+    "message": "Media pemutar ini dilindungi (DRM), jadi tidak dapat diunduh."
+  },
+  "playerStreamsInPieces": {
+    "message": "Pemutar ini melakukan streaming media per potongan. Gunakan “Unduh Video di Halaman Ini” dari menu klik kanan."
+  },
+  "playerNoMediaYet": {
+    "message": "Belum ditemukan file media untuk pemutar ini. Mulai putar, lalu coba lagi."
+  },
+  "playerFindOnPage": {
+    "message": "Temukan video di halaman ini"
+  },
+  "playerDownloadCover": {
+    "message": "Unduh gambar sampul"
+  },
+  "playerChooseQualityInApp": {
+    "message": "Pilih kualitas di aplikasi"
+  },
+  "playerChooseQualityInAppHost": {
+    "message": "Pilih kualitas di aplikasi · $HOST$",
+    "placeholders": {
+      "host": {
+        "content": "$1",
+        "example": "cdn.example.com"
+      }
+    }
+  },
+  "playerStreamDASH": {
+    "message": "Aliran video (DASH)"
+  },
+  "playerStreamHLS": {
+    "message": "Aliran video (HLS)"
+  },
+  "playerChooseInAppWithSizes": {
+    "message": "Pilih di aplikasi, dengan ukuran"
+  },
+  "sizeBytes": {
+    "message": "$SIZE$ byte",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "512"
+      }
+    }
+  },
+  "sizeKB": {
+    "message": "$SIZE$ KB",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "640.5"
+      }
+    }
+  },
+  "sizeMB": {
+    "message": "$SIZE$ MB",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "12.3"
+      }
+    }
+  },
+  "sizeGB": {
+    "message": "$SIZE$ GB",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "1.4"
+      }
+    }
+  },
+  "qualityBest": {
+    "message": "Kualitas terbaik"
+  },
+  "qualityHeight": {
+    "message": "$HEIGHT$p",
+    "placeholders": {
+      "height": {
+        "content": "$1",
+        "example": "720"
+      }
+    }
+  },
+  "qualityAudioOnly": {
+    "message": "Hanya audio"
+  },
+  "qualityOther": {
+    "message": "Kualitas lain…"
+  },
+  "selectionDownloadLink": {
+    "message": "Unduh tautan dengan {APP_NAME}"
+  },
+  "selectionDownloadLinks": {
+    "message": "Unduh tautan dengan {APP_NAME} ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  }
+}

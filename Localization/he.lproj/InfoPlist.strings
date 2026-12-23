@@ -1,0 +1,4 @@
+/* he: Info.plist text. {APP_NAME} is filled in when the app is built. */
+
+"NSAppleEventsUsageDescription" = "{APP_NAME} מבקשת מ-System Events לכבות את ה-Mac שלך כשבוחרים “כבה את ה-Mac” לסיום ההורדות.";
+"Web Link" = "קישור אינטרנט";

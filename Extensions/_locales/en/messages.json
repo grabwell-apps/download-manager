@@ -1,0 +1,485 @@
+{
+  "extensionDescription": {
+    "message": "Send links and downloads to {APP_NAME} on your Mac.",
+    "description": "The extension's one-line description in the browser's list of extensions and in extension stores. {APP_NAME} is the app's name, filled in when the extension is built: keep it as it is."
+  },
+  "menuDownloadLink": {
+    "message": "Download Link with {APP_NAME}",
+    "description": "Right-click menu command on a link: sends that link to the app. Title case as in the browser's own menus. {APP_NAME} is the app's name, filled in when the extension is built: keep it as it is."
+  },
+  "menuDownloadMedia": {
+    "message": "Download Media with {APP_NAME}",
+    "description": "Right-click menu command on a picture, video or audio player: sends its file to the app. {APP_NAME} is the app's name, filled in when the extension is built."
+  },
+  "menuDownloadSelectedLinks": {
+    "message": "Download Selected Links with {APP_NAME}…",
+    "description": "Right-click menu command on selected text: sends the links inside the selection to the app, which then lists them. {APP_NAME} is the app's name, filled in when the extension is built."
+  },
+  "menuDownloadAllLinks": {
+    "message": "Download All Links with {APP_NAME}…",
+    "description": "Right-click menu command on a page: sends every link on the page to the app, which then lists them. {APP_NAME} is the app's name, filled in when the extension is built."
+  },
+  "menuDownloadPageVideo": {
+    "message": "Download Video on This Page with {APP_NAME}…",
+    "description": "Right-click menu command on a page or video: the app finds the video on the page (e.g. a video site) and asks for a quality. {APP_NAME} is the app's name, filled in when the extension is built."
+  },
+  "menuExploreSite": {
+    "message": "Explore This Site with {APP_NAME}'s Site Grabber…",
+    "description": "Right-click menu command on a page: opens the app's Site Grabber (the tool that explores a web site and downloads the files it finds) on the current page's address. 'Site Grabber' is the name of that tool in the app: use the same words as the app's own translation. {APP_NAME} is the app's name, filled in when the extension is built: keep it as it is."
+  },
+  "errorNoWebLinks": {
+    "message": "No web links found.",
+    "description": "Error shown in the toolbar popup after a 'Download … Links' command or the selection button found no http, https or ftp links."
+  },
+  "errorNotWebLink": {
+    "message": "That isn't a web link.",
+    "description": "Error shown in the toolbar popup (and under the player button) when the link or file to send isn't an http, https or ftp address."
+  },
+  "errorNotWebPage": {
+    "message": "This page isn't a web page (http or https).",
+    "description": "Error shown in the toolbar popup when 'Explore this site' was chosen on a page whose address isn't http or https (e.g. a browser settings page)."
+  },
+  "errorUnknown": {
+    "message": "Unknown error",
+    "description": "Error shown in the toolbar popup when sending to the app failed without a reason."
+  },
+  "errorNoReply": {
+    "message": "No reply from {APP_NAME}",
+    "description": "Error shown in the toolbar popup and under the player button when the app was reached but sent no answer. {APP_NAME} is the app's name, filled in when the extension is built."
+  },
+  "badgeSent": {
+    "message": "✓",
+    "description": "Mark shown for a few seconds on the extension's toolbar button after something was sent to the app. A symbol, not a word: change it only if this mark means something else in your language."
+  },
+  "badgeError": {
+    "message": "!",
+    "description": "Mark shown on the extension's toolbar button after sending failed (the popup then shows the error). A symbol, not a word: change it only if this mark means something else in your language."
+  },
+  "popupChecking": {
+    "message": "Checking…",
+    "description": "Toolbar popup, connection status line, while the extension asks whether the app is reachable."
+  },
+  "popupConnected": {
+    "message": "Connected to $APP$",
+    "description": "Toolbar popup, connection status line, when the app answered but didn't say its version.",
+    "placeholders": {
+      "app": { "content": "$1", "example": "Grabwell" }
+    }
+  },
+  "popupConnectedVersion": {
+    "message": "Connected to $APP$ $VERSION$",
+    "description": "Toolbar popup, connection status line, when the app answered: its name and version number.",
+    "placeholders": {
+      "app": { "content": "$1", "example": "Grabwell" },
+      "version": { "content": "$2", "example": "0.2.0" }
+    }
+  },
+  "popupCannotReach": {
+    "message": "Can't reach {APP_NAME}",
+    "description": "Toolbar popup, connection status line, when the app doesn't answer (not installed, not connected, or not running). {APP_NAME} is the app's name, filled in when the extension is built."
+  },
+  "popupHelpSafari": {
+    "message": "Open {APP_NAME} once, then try again.",
+    "description": "Toolbar popup in Safari, under 'Can't reach …': what to do. {APP_NAME} is the app's name, filled in when the extension is built."
+  },
+  "popupHelpConnect": {
+    "message": "Open {APP_NAME}, choose Settings › Browsers, and click Connect. Downloads stay in the browser until then.",
+    "description": "Toolbar popup in Chrome, Edge, Firefox and others, under 'Can't reach …': what to do. 'Settings', 'Browsers' and 'Connect' are the app's own window, tab and button: use the app's translation of them. {APP_NAME} is the app's name, filled in when the extension is built."
+  },
+  "popupTakeOver": {
+    "message": "Take over downloads",
+    "description": "Toolbar popup, switch: send downloads the browser starts to the app instead."
+  },
+  "popupTakeOverOnSite": {
+    "message": "Take over on $SITE$",
+    "description": "Toolbar popup, switch for the current site only: off leaves this site's downloads in the browser.",
+    "placeholders": {
+      "site": { "content": "$1", "example": "example.com" }
+    }
+  },
+  "popupDownloadPageLinks": {
+    "message": "Download links on this page…",
+    "description": "Toolbar popup, button: sends every link on the current page to the app, which then lists them."
+  },
+  "popupDownloadPageMedia": {
+    "message": "Download media on this page…",
+    "description": "Toolbar popup, button: sends the video and audio files the current page played or links to, to the app."
+  },
+  "popupExploreSite": {
+    "message": "Explore this site…",
+    "description": "Toolbar popup, button: opens the app's Site Grabber (which explores a web site and downloads the files it finds) on the current page's address. Same command as menuExploreSite."
+  },
+  "popupSkipNext": {
+    "message": "Let the browser handle the next download",
+    "description": "Toolbar popup, button: the next download that starts (within a minute) stays in the browser instead of going to the app."
+  },
+  "popupSkipNextDone": {
+    "message": "Next download (within a minute) stays in the browser",
+    "description": "Toolbar popup: the 'Let the browser handle the next download' button's text after it was clicked (it is then dimmed)."
+  },
+  "popupSettings": {
+    "message": "Settings",
+    "description": "Toolbar popup, button: opens the extension's settings page."
+  },
+  "popupSending": {
+    "message": "Sending…",
+    "description": "Toolbar popup: the text of the 'Download links on this page…' or 'Explore this site…' button while the request is being sent to the app."
+  },
+  "popupLookingForMedia": {
+    "message": "Looking for media…",
+    "description": "Toolbar popup: the 'Download media on this page…' button's text while the page is searched for video and audio."
+  },
+  "optionsPageTitle": {
+    "message": "{APP_NAME} extension settings",
+    "description": "Browser tab title of the extension's settings page. {APP_NAME} is the app's name, filled in when the extension is built."
+  },
+  "optionsHeading": {
+    "message": "{APP_NAME} browser extension",
+    "description": "Settings page, main heading. {APP_NAME} is the app's name, filled in when the extension is built."
+  },
+  "optionsIntro": {
+    "message": "Sends links and downloads from this browser to {APP_NAME} on your Mac.",
+    "description": "Settings page, line under the main heading: what the extension does. {APP_NAME} is the app's name, filled in when the extension is built."
+  },
+  "optionsSectionCapture": {
+    "message": "Taking over downloads",
+    "description": "Settings page, section heading: settings for handing downloads the browser starts to the app."
+  },
+  "optionsNoCaptureSafari": {
+    "message": "Safari doesn't let extensions take over its downloads. Use the right-click menu, ⌥-click a link, or the button over video players to send things to {APP_NAME}.",
+    "description": "Settings page in Safari only, under 'Taking over downloads'. ⌥ is the Option key symbol. {APP_NAME} is the app's name, filled in when the extension is built."
+  },
+  "optionsCapture": {
+    "message": "Send downloads the browser starts to {APP_NAME}",
+    "description": "Settings page, switch: hand downloads the browser starts to the app. {APP_NAME} is the app's name, filled in when the extension is built."
+  },
+  "optionsFileTypes": {
+    "message": "File types",
+    "description": "Settings page, label of the box listing the file extensions (zip, dmg, mp4, …) whose downloads go to the app."
+  },
+  "optionsFileTypesNote": {
+    "message": "Extensions separated by spaces. Other files download in the browser as usual.",
+    "description": "Settings page, note under 'File types'. 'Extensions' means file name extensions such as zip or pdf, not browser extensions."
+  },
+  "optionsRestoreDefaultTypes": {
+    "message": "Restore Default Types",
+    "description": "Settings page, button under 'File types': puts back the original list of file types."
+  },
+  "optionsMinSize": {
+    "message": "Smallest size to take over (KB)",
+    "description": "Settings page, label of a number field: downloads smaller than this many kilobytes stay in the browser."
+  },
+  "optionsMinSizeNote": {
+    "message": "0 takes every size. Downloads whose size the browser doesn't know yet are always taken over.",
+    "description": "Settings page, note under 'Smallest size to take over (KB)'."
+  },
+  "optionsExcludedSites": {
+    "message": "Sites and addresses to leave alone",
+    "description": "Settings page, label of the box listing sites and address patterns whose downloads stay in the browser."
+  },
+  "optionsExcludedSitesNote": {
+    "message": "One per line. example.com also covers its subdomains. A line with * is an address pattern: https://example.org/files/* or *.example.net/*.zip (* stands for anything).",
+    "description": "Settings page, note under 'Sites and addresses to leave alone'. Keep the example addresses and the * character as they are."
+  },
+  "optionsClearList": {
+    "message": "Clear the List",
+    "description": "Settings page, button under 'Sites and addresses to leave alone': empties that list."
+  },
+  "optionsCapturePrivate": {
+    "message": "Also take over downloads in private windows",
+    "description": "Settings page, switch: downloads in private (incognito) windows also go to the app."
+  },
+  "optionsSendCookies": {
+    "message": "Send the site's cookies with each link",
+    "description": "Settings page, switch: the app gets the site's cookies so downloads that need a sign-in work."
+  },
+  "optionsSectionClicks": {
+    "message": "Clicking links",
+    "description": "Settings page, section heading: keys held while clicking a link, and the button next to selected links."
+  },
+  "optionsForceKey": {
+    "message": "Hold while clicking a link to send it to {APP_NAME}",
+    "description": "Settings page, label of a menu of modifier keys (⌥ Option, …). {APP_NAME} is the app's name, filled in when the extension is built."
+  },
+  "keyOption": {
+    "message": "⌥ Option",
+    "description": "Settings page, choice in the two key menus: the Option key. Keep the symbol; use the key's name as printed on Mac keyboards in your language."
+  },
+  "keyOptionShift": {
+    "message": "⌥⇧ Option-Shift",
+    "description": "Settings page, choice in the two key menus: Option and Shift together. Keep the symbols; use the keys' names as on Mac keyboards in your language."
+  },
+  "keyControlOption": {
+    "message": "⌃⌥ Control-Option",
+    "description": "Settings page, choice in the two key menus: Control and Option together. Keep the symbols; use the keys' names as on Mac keyboards in your language."
+  },
+  "keyNone": {
+    "message": "No key",
+    "description": "Settings page, choice in the two key menus: the feature is off."
+  },
+  "optionsForceKeyNote": {
+    "message": "Sends the link whatever its file type, even one this browser would open as a page.",
+    "description": "Settings page, note under 'Hold while clicking a link to send it to …'."
+  },
+  "optionsForceKeyHold": {
+    "message": "Holding the key also sends the next download that starts (for “your download starts in a few seconds” pages)",
+    "description": "Settings page, switch: while the key above is held down, the next download the browser starts goes to the app, for pages that start a download after a delay."
+  },
+  "optionsForceKeySkipsPages": {
+    "message": "The key leaves links to pages, pictures and scripts to the browser",
+    "description": "Settings page, switch: clicking with the key above on a link to a web page, picture or script opens it normally instead of sending it."
+  },
+  "optionsSkipKey": {
+    "message": "Hold while clicking a link to let the browser download it",
+    "description": "Settings page, label of a menu of modifier keys: clicking a link with these keys held downloads it in the browser, not in the app."
+  },
+  "optionsSelectionPanel": {
+    "message": "Offer to download the links in selected text",
+    "description": "Settings page, switch: show a button next to selected text that contains links."
+  },
+  "optionsSelectionPanelMini": {
+    "message": "Make that button small (an icon only)",
+    "description": "Settings page, switch: the button next to selected links shows only an icon."
+  },
+  "optionsSelectionPanelSites": {
+    "message": "Only on these sites",
+    "description": "Settings page, label of a box: the sites where the button next to selected links appears."
+  },
+  "optionsSelectionPanelSitesPlaceholder": {
+    "message": "Every site",
+    "description": "Settings page, grey hint inside the empty 'Only on these sites' box."
+  },
+  "optionsSelectionPanelSitesNote": {
+    "message": "One per line, like the list above. Empty offers it everywhere.",
+    "description": "Settings page, note under 'Only on these sites'."
+  },
+  "optionsSectionMenu": {
+    "message": "Right-click menu",
+    "description": "Settings page, section heading: which commands the browser's right-click menu shows."
+  },
+  "optionsMenuLink": {
+    "message": "Download Link",
+    "description": "Settings page, switch for the right-click command 'Download Link with …' (use the same words as menuDownloadLink)."
+  },
+  "optionsMenuMedia": {
+    "message": "Download Media (images, video, audio)",
+    "description": "Settings page, switch for the right-click command 'Download Media with …' (same words as menuDownloadMedia)."
+  },
+  "optionsMenuSelection": {
+    "message": "Download Selected Links",
+    "description": "Settings page, switch for the right-click command 'Download Selected Links with …' (same words as menuDownloadSelectedLinks)."
+  },
+  "optionsMenuPage": {
+    "message": "Download All Links (on the page)",
+    "description": "Settings page, switch for the right-click command 'Download All Links with …' (same words as menuDownloadAllLinks)."
+  },
+  "optionsMenuPageVideo": {
+    "message": "Download Video on This Page",
+    "description": "Settings page, switch for the right-click command 'Download Video on This Page with …' (same words as menuDownloadPageVideo)."
+  },
+  "optionsMenuGrab": {
+    "message": "Explore This Site with Site Grabber",
+    "description": "Settings page, switch for the right-click command 'Explore This Site with …'s Site Grabber…' (same words as menuExploreSite)."
+  },
+  "optionsCookiesNote": {
+    "message": "Without cookies, downloads that need you to be signed in to the site will fail in the app. Cookies are never sent for private windows.",
+    "description": "Settings page, note about the 'Send the site's cookies with each link' switch."
+  },
+  "optionsSectionPlayers": {
+    "message": "Video and audio players",
+    "description": "Settings page, section heading: the download button shown over video and audio players on web pages."
+  },
+  "optionsMediaButton": {
+    "message": "Show a download button over video and audio players",
+    "description": "Settings page, switch."
+  },
+  "optionsMediaButtonMini": {
+    "message": "Make the button small (an icon only)",
+    "description": "Settings page, switch: the button over players shows only an icon."
+  },
+  "optionsMediaButtonVideo": {
+    "message": "Over video players",
+    "description": "Settings page, switch: show the download button over video players."
+  },
+  "optionsMediaButtonAudio": {
+    "message": "Over audio players",
+    "description": "Settings page, switch: show the download button over audio players."
+  },
+  "optionsMediaButtonHideDRM": {
+    "message": "No button over DRM-protected players",
+    "description": "Settings page, switch: hide the button over copy-protected players instead of showing one that explains it can't download."
+  },
+  "optionsMediaMinSeconds": {
+    "message": "Only for media at least this long (seconds)",
+    "description": "Settings page, label of a number field: shorter videos and audio get no button."
+  },
+  "optionsMediaMinSecondsNote": {
+    "message": "0 shows it for any length. Short clips such as previews and adverts then get no button. Media whose length isn't known yet always get one.",
+    "description": "Settings page, note under 'Only for media at least this long (seconds)'."
+  },
+  "optionsMediaButtonNote": {
+    "message": "The button offers the player's file when it is an ordinary web file. Players that stream in pieces, and DRM-protected media, can't be downloaded this way (the button says so, unless it is switched off for them above). Please respect each site's terms. The sites listed above get no button either.",
+    "description": "Settings page, note at the end of the 'Video and audio players' section."
+  },
+  "optionsSaved": {
+    "message": "Saved.",
+    "description": "Settings page, shown for a moment after a change was saved."
+  },
+  "optionsSectionPrivacy": {
+    "message": "What this extension sends, and where",
+    "description": "Settings page, section heading: privacy information."
+  },
+  "optionsPrivacyIntro": {
+    "message": "When you use one of its commands, or a download is taken over, the extension passes these to {APP_NAME} on this Mac through the browser's native messaging:",
+    "description": "Settings page, privacy section: introduces the bulleted list that follows (optionsPrivacyItem… messages). {APP_NAME} is the app's name, filled in when the extension is built."
+  },
+  "optionsPrivacyItemLink": {
+    "message": "the link's address, its text on the page, and the file's name, size and type when the browser knows them;",
+    "description": "Settings page, privacy section: first item of the bulleted list after optionsPrivacyIntro. Lower case and ending with ';' because it continues that sentence; follow your language's style for such lists."
+  },
+  "optionsPrivacyItemPage": {
+    "message": "the address and title of the page the link was on;",
+    "description": "Settings page, privacy section: second item of the bulleted list after optionsPrivacyIntro."
+  },
+  "optionsPrivacyItemUserAgent": {
+    "message": "your browser's user-agent string;",
+    "description": "Settings page, privacy section: third item of the bulleted list after optionsPrivacyIntro. 'User-agent string' is the browser's technical self-description sent to web sites."
+  },
+  "optionsPrivacyItemCookies": {
+    "message": "the site's cookies for that link, if the setting above is on.",
+    "description": "Settings page, privacy section: last item of the bulleted list after optionsPrivacyIntro. 'The setting above' is 'Send the site's cookies with each link'."
+  },
+  "optionsPrivacyMedia": {
+    "message": "To offer files in the player button, the extension notes the addresses of audio and video files a tab plays. That list stays in the browser's memory for that tab, is cleared when the tab moves to another page, and is only sent when you click the button.",
+    "description": "Settings page, privacy section: paragraph about the download button over players."
+  },
+  "optionsPrivacyNothingElse": {
+    "message": "It sends nothing over the network and nothing to anyone else. The app uses these only to make the download requests, never saves cookies with the download list (an unfinished download's cookies wait in the macOS Keychain until it finishes, unless you turn that off in the app's settings), and the page address becomes the file's \"Where from\" in Finder. The extension reads a page's links only when you choose a \"Download … Links\" command.",
+    "description": "Settings page, privacy section: last paragraph. \"Where from\" is the field of that name in the Finder's Get Info window: use the Finder's own translation. \"Download … Links\" stands for the right-click commands that send links."
+  },
+  "playerDownloadVideo": {
+    "message": "Download video",
+    "description": "Button drawn over a video player on web pages (also its tooltip)."
+  },
+  "playerDownloadAudio": {
+    "message": "Download audio",
+    "description": "Button drawn over an audio player on web pages (also its tooltip)."
+  },
+  "playerSending": {
+    "message": "Sending…",
+    "description": "Text of the button over a player while the file is being sent to the app."
+  },
+  "playerSent": {
+    "message": "Sent",
+    "description": "Text of the button over a player for two seconds after the app accepted the file."
+  },
+  "playerNotSent": {
+    "message": "Not sent",
+    "description": "Text of the button over a player when sending failed; the reason appears in the box below it."
+  },
+  "playerNoAnswer": {
+    "message": "The download manager didn't answer.",
+    "description": "Box under the button over a player, when sending failed without a reason."
+  },
+  "playerDRM": {
+    "message": "This player's media is protected (DRM), so it can't be downloaded.",
+    "description": "Box under the button over a player, when the player's media is copy-protected."
+  },
+  "playerStreamsInPieces": {
+    "message": "This player streams the media in pieces. Use “Download Video on This Page” from the right-click menu.",
+    "description": "Box under the button over a player, when no whole file can be offered. The quoted command is the right-click menu item (use the same words as optionsMenuPageVideo)."
+  },
+  "playerNoMediaYet": {
+    "message": "No media file found for this player yet. Start playing it, then try again.",
+    "description": "Box under the button over a player, when the page hasn't loaded a media file yet."
+  },
+  "playerFindOnPage": {
+    "message": "Find the video on this page",
+    "description": "Menu row under the button over a player: let the app find the video on the page (e.g. on a video site)."
+  },
+  "playerDownloadCover": {
+    "message": "Download the cover image",
+    "description": "Menu row under the button over a video player: sends the video's cover picture (the still image shown before it plays) to the app as a download. The row's second line is the server the picture comes from."
+  },
+  "playerChooseQualityInApp": {
+    "message": "Choose the quality in the app",
+    "description": "Second line of the 'Find the video on this page' row in the menu under the button over a player."
+  },
+  "playerChooseQualityInAppHost": {
+    "message": "Choose the quality in the app · $HOST$",
+    "description": "Second line of a 'Video stream' row in the menu under the button over a player, followed by the server the stream comes from.",
+    "placeholders": {
+      "host": { "content": "$1", "example": "cdn.example.com" }
+    }
+  },
+  "playerStreamDASH": {
+    "message": "Video stream (DASH)",
+    "description": "Menu row under the button over a player: a video stream in the DASH format. Keep 'DASH'."
+  },
+  "playerStreamHLS": {
+    "message": "Video stream (HLS)",
+    "description": "Menu row under the button over a player: a video stream in the HLS format. Keep 'HLS'."
+  },
+  "playerChooseInAppWithSizes": {
+    "message": "Choose in the app, with sizes",
+    "description": "Second line of the 'Other qualities…' row in the quality menu under the button over a player."
+  },
+  "sizeBytes": {
+    "message": "$SIZE$ bytes",
+    "description": "A file size under 1 KB, in a menu row under the button over a player. Always several bytes in practice (a media file is never 1 byte).",
+    "placeholders": {
+      "size": { "content": "$1", "example": "512" }
+    }
+  },
+  "sizeKB": {
+    "message": "$SIZE$ KB",
+    "description": "A file size in kilobytes, in a menu row under the button over a player.",
+    "placeholders": {
+      "size": { "content": "$1", "example": "640.5" }
+    }
+  },
+  "sizeMB": {
+    "message": "$SIZE$ MB",
+    "description": "A file size in megabytes, in a menu row under the button over a player.",
+    "placeholders": {
+      "size": { "content": "$1", "example": "12.3" }
+    }
+  },
+  "sizeGB": {
+    "message": "$SIZE$ GB",
+    "description": "A file size in gigabytes, in a menu row under the button over a player.",
+    "placeholders": {
+      "size": { "content": "$1", "example": "1.4" }
+    }
+  },
+  "qualityBest": {
+    "message": "Best quality",
+    "description": "Quality menu under the button over a player: the best quality available."
+  },
+  "qualityHeight": {
+    "message": "$HEIGHT$p",
+    "description": "Quality menu under the button over a player: a video height in pixels, written the usual way for video quality (720p, 1080p).",
+    "placeholders": {
+      "height": { "content": "$1", "example": "720" }
+    }
+  },
+  "qualityAudioOnly": {
+    "message": "Audio only",
+    "description": "Quality menu under the button over a player: only the sound track."
+  },
+  "qualityOther": {
+    "message": "Other qualities…",
+    "description": "Quality menu under the button over a player, last row: choose among all qualities in the app."
+  },
+  "selectionDownloadLink": {
+    "message": "Download link with {APP_NAME}",
+    "description": "Button drawn on web pages next to selected text that contains exactly one link (also its tooltip). {APP_NAME} is the app's name, filled in when the extension is built."
+  },
+  "selectionDownloadLinks": {
+    "message": "Download links with {APP_NAME} ($COUNT$)",
+    "description": "Button drawn on web pages next to selected text that contains two or more links (also its tooltip); the number in brackets is how many. {APP_NAME} is the app's name, filled in when the extension is built.",
+    "placeholders": {
+      "count": { "content": "$1", "example": "3" }
+    }
+  }
+}

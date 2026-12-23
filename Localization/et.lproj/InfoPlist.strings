@@ -1,0 +1,4 @@
+/* et: Info.plist text. {APP_NAME} is filled in when the app is built. */
+
+"NSAppleEventsUsageDescription" = "{APP_NAME} palub rakenduselt System Events sinu Maci välja lülitada, kui valid allalaadimiste lõppemisel valiku „Lülita Mac välja“.";
+"Web Link" = "Veebilink";

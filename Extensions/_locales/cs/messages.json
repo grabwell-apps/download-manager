@@ -1,0 +1,405 @@
+{
+  "extensionDescription": {
+    "message": "Posílejte odkazy a stahování do aplikace {APP_NAME} na Macu."
+  },
+  "menuDownloadLink": {
+    "message": "Stáhnout odkaz pomocí {APP_NAME}"
+  },
+  "menuDownloadMedia": {
+    "message": "Stáhnout média pomocí {APP_NAME}"
+  },
+  "menuDownloadSelectedLinks": {
+    "message": "Stáhnout vybrané odkazy pomocí {APP_NAME}…"
+  },
+  "menuDownloadAllLinks": {
+    "message": "Stáhnout všechny odkazy pomocí {APP_NAME}…"
+  },
+  "menuDownloadPageVideo": {
+    "message": "Stáhnout video na této stránce pomocí {APP_NAME}…"
+  },
+  "menuExploreSite": {
+    "message": "Prohledat tento web Stahovačem webů aplikace {APP_NAME}…"
+  },
+  "errorNoWebLinks": {
+    "message": "Nebyly nalezeny žádné webové odkazy."
+  },
+  "errorNotWebLink": {
+    "message": "To není webový odkaz."
+  },
+  "errorNotWebPage": {
+    "message": "Tato stránka není webová stránka (http nebo https)."
+  },
+  "errorUnknown": {
+    "message": "Neznámá chyba"
+  },
+  "errorNoReply": {
+    "message": "Žádná odpověď od aplikace {APP_NAME}"
+  },
+  "badgeSent": {
+    "message": "✓"
+  },
+  "badgeError": {
+    "message": "!"
+  },
+  "popupChecking": {
+    "message": "Kontrola…"
+  },
+  "popupConnected": {
+    "message": "Připojeno k $APP$",
+    "placeholders": {
+      "app": {
+        "content": "$1",
+        "example": "Grabwell"
+      }
+    }
+  },
+  "popupConnectedVersion": {
+    "message": "Připojeno k $APP$ $VERSION$",
+    "placeholders": {
+      "app": {
+        "content": "$1",
+        "example": "Grabwell"
+      },
+      "version": {
+        "content": "$2",
+        "example": "0.2.0"
+      }
+    }
+  },
+  "popupCannotReach": {
+    "message": "Aplikace {APP_NAME} není dostupná"
+  },
+  "popupHelpSafari": {
+    "message": "Jednou otevřete {APP_NAME} a zkuste to znovu."
+  },
+  "popupHelpConnect": {
+    "message": "Otevřete {APP_NAME}, zvolte Nastavení › Prohlížeče a klikněte na Připojit. Do té doby zůstávají stahování v prohlížeči."
+  },
+  "popupTakeOver": {
+    "message": "Přebírat stahování"
+  },
+  "popupTakeOverOnSite": {
+    "message": "Přebírat na $SITE$",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "popupDownloadPageLinks": {
+    "message": "Stáhnout odkazy na této stránce…"
+  },
+  "popupDownloadPageMedia": {
+    "message": "Stáhnout média na této stránce…"
+  },
+  "popupExploreSite": {
+    "message": "Prohledat tento web…"
+  },
+  "popupSkipNext": {
+    "message": "Nechat další stahování prohlížeči"
+  },
+  "popupSkipNextDone": {
+    "message": "Další stahování (do minuty) zůstane v prohlížeči"
+  },
+  "popupSettings": {
+    "message": "Nastavení"
+  },
+  "popupSending": {
+    "message": "Odesílání…"
+  },
+  "popupLookingForMedia": {
+    "message": "Hledání médií…"
+  },
+  "optionsPageTitle": {
+    "message": "Nastavení rozšíření {APP_NAME}"
+  },
+  "optionsHeading": {
+    "message": "Rozšíření prohlížeče {APP_NAME}"
+  },
+  "optionsIntro": {
+    "message": "Posílá odkazy a stahování z tohoto prohlížeče do aplikace {APP_NAME} na vašem Macu."
+  },
+  "optionsSectionCapture": {
+    "message": "Přebírání stahování"
+  },
+  "optionsNoCaptureSafari": {
+    "message": "Safari rozšířením neumožňuje přebírat jeho stahování. K posílání do {APP_NAME} použijte kontextovou nabídku, ⌥-klik na odkaz nebo tlačítko nad přehrávači videa."
+  },
+  "optionsCapture": {
+    "message": "Posílat stahování spuštěná prohlížečem do aplikace {APP_NAME}"
+  },
+  "optionsFileTypes": {
+    "message": "Typy souborů"
+  },
+  "optionsFileTypesNote": {
+    "message": "Přípony oddělené mezerami. Ostatní soubory se stahují v prohlížeči jako obvykle."
+  },
+  "optionsRestoreDefaultTypes": {
+    "message": "Obnovit výchozí typy"
+  },
+  "optionsMinSize": {
+    "message": "Nejmenší velikost k převzetí (KB)"
+  },
+  "optionsMinSizeNote": {
+    "message": "0 přebírá jakoukoli velikost. Stahování, jejichž velikost prohlížeč ještě nezná, se přebírají vždy."
+  },
+  "optionsExcludedSites": {
+    "message": "Weby a adresy, kterých si nevšímat"
+  },
+  "optionsExcludedSitesNote": {
+    "message": "Jeden na řádek. example.com zahrnuje i své subdomény. Řádek s * je vzor adresy: https://example.org/files/* nebo *.example.net/*.zip (* zastupuje cokoli)."
+  },
+  "optionsClearList": {
+    "message": "Vymazat seznam"
+  },
+  "optionsCapturePrivate": {
+    "message": "Přebírat stahování i v soukromých oknech"
+  },
+  "optionsSendCookies": {
+    "message": "Posílat s každým odkazem cookies webu"
+  },
+  "optionsSectionClicks": {
+    "message": "Klikání na odkazy"
+  },
+  "optionsForceKey": {
+    "message": "Podržením při kliknutí na odkaz ho pošlete do {APP_NAME}"
+  },
+  "keyOption": {
+    "message": "⌥ Option"
+  },
+  "keyOptionShift": {
+    "message": "⌥⇧ Option-Shift"
+  },
+  "keyControlOption": {
+    "message": "⌃⌥ Control-Option"
+  },
+  "keyNone": {
+    "message": "Žádná klávesa"
+  },
+  "optionsForceKeyNote": {
+    "message": "Pošle odkaz bez ohledu na typ souboru, i takový, který by tento prohlížeč otevřel jako stránku."
+  },
+  "optionsForceKeyHold": {
+    "message": "Podržení klávesy pošle i další stahování, které se spustí (pro stránky typu „stahování začne za několik sekund“)"
+  },
+  "optionsForceKeySkipsPages": {
+    "message": "Klávesa nechá odkazy na stránky, obrázky a skripty prohlížeči"
+  },
+  "optionsSkipKey": {
+    "message": "Podržením při kliknutí na odkaz ho stáhne prohlížeč"
+  },
+  "optionsSelectionPanel": {
+    "message": "Nabízet stažení odkazů ve vybraném textu"
+  },
+  "optionsSelectionPanelMini": {
+    "message": "Zmenšit toto tlačítko (jen ikona)"
+  },
+  "optionsSelectionPanelSites": {
+    "message": "Jen na těchto webech"
+  },
+  "optionsSelectionPanelSitesPlaceholder": {
+    "message": "Všechny weby"
+  },
+  "optionsSelectionPanelSitesNote": {
+    "message": "Jeden na řádek, jako v seznamu výše. Prázdné znamená všude."
+  },
+  "optionsSectionMenu": {
+    "message": "Kontextová nabídka"
+  },
+  "optionsMenuLink": {
+    "message": "Stáhnout odkaz"
+  },
+  "optionsMenuMedia": {
+    "message": "Stáhnout média (obrázky, video, zvuk)"
+  },
+  "optionsMenuSelection": {
+    "message": "Stáhnout vybrané odkazy"
+  },
+  "optionsMenuPage": {
+    "message": "Stáhnout všechny odkazy (na stránce)"
+  },
+  "optionsMenuPageVideo": {
+    "message": "Stáhnout video na této stránce"
+  },
+  "optionsMenuGrab": {
+    "message": "Prohledat tento web Stahovačem webů"
+  },
+  "optionsCookiesNote": {
+    "message": "Bez cookies selžou v aplikaci stahování, která vyžadují přihlášení na webu. Pro soukromá okna se cookies nikdy neposílají."
+  },
+  "optionsSectionPlayers": {
+    "message": "Přehrávače videa a zvuku"
+  },
+  "optionsMediaButton": {
+    "message": "Zobrazovat tlačítko stažení nad přehrávači videa a zvuku"
+  },
+  "optionsMediaButtonMini": {
+    "message": "Zmenšit tlačítko (jen ikona)"
+  },
+  "optionsMediaButtonVideo": {
+    "message": "Nad přehrávači videa"
+  },
+  "optionsMediaButtonAudio": {
+    "message": "Nad přehrávači zvuku"
+  },
+  "optionsMediaButtonHideDRM": {
+    "message": "Žádné tlačítko nad přehrávači chráněnými DRM"
+  },
+  "optionsMediaMinSeconds": {
+    "message": "Jen pro média alespoň této délky (sekundy)"
+  },
+  "optionsMediaMinSecondsNote": {
+    "message": "0 ho zobrazí pro jakoukoli délku; při vyšší hodnotě krátké klipy, jako jsou upoutávky a reklamy, tlačítko nedostanou. Média, jejichž délka ještě není známa, ho dostanou vždy."
+  },
+  "optionsMediaButtonNote": {
+    "message": "Tlačítko nabízí soubor přehrávače, pokud jde o běžný webový soubor. Přehrávače, které streamují po částech, a média chráněná DRM takto stáhnout nelze (tlačítko to oznámí, pokud pro ně není výše vypnuté). Respektujte prosím podmínky každého webu. Weby uvedené výše tlačítko také nedostanou."
+  },
+  "optionsSaved": {
+    "message": "Uloženo."
+  },
+  "optionsSectionPrivacy": {
+    "message": "Co toto rozšíření posílá a kam"
+  },
+  "optionsPrivacyIntro": {
+    "message": "Když použijete některý z jeho příkazů nebo se převezme stahování, rozšíření předá aplikaci {APP_NAME} na tomto Macu přes nativní zasílání zpráv prohlížeče (native messaging):"
+  },
+  "optionsPrivacyItemLink": {
+    "message": "adresu odkazu, jeho text na stránce a název, velikost a typ souboru, pokud je prohlížeč zná;"
+  },
+  "optionsPrivacyItemPage": {
+    "message": "adresu a název stránky, na které odkaz byl;"
+  },
+  "optionsPrivacyItemUserAgent": {
+    "message": "řetězec user-agent vašeho prohlížeče;"
+  },
+  "optionsPrivacyItemCookies": {
+    "message": "cookies webu pro tento odkaz, pokud je výše uvedené nastavení zapnuté."
+  },
+  "optionsPrivacyMedia": {
+    "message": "Aby mohlo nabízet soubory v tlačítku přehrávače, rozšíření si zapisuje adresy zvukových a video souborů, které panel přehrává. Tento seznam zůstává v paměti prohlížeče pro daný panel, vymaže se, když panel přejde na jinou stránku, a odešle se jen po kliknutí na tlačítko."
+  },
+  "optionsPrivacyNothingElse": {
+    "message": "Rozšíření nic neposílá přes síť ani nikomu dalšímu. Aplikace tyto údaje používá jen k odeslání požadavků na stažení, nikdy neukládá cookies se seznamem stahování (cookies nedokončeného stahování čekají v Klíčence systému macOS, dokud se stahování nedokončí, pokud to nevypnete v nastavení aplikace) a adresa stránky se ve Finderu stane údajem „Odkud“ souboru. Rozšíření čte odkazy stránky jen tehdy, když zvolíte příkaz „Stáhnout … odkazy“."
+  },
+  "playerDownloadVideo": {
+    "message": "Stáhnout video"
+  },
+  "playerDownloadAudio": {
+    "message": "Stáhnout zvuk"
+  },
+  "playerSending": {
+    "message": "Odesílání…"
+  },
+  "playerSent": {
+    "message": "Odesláno"
+  },
+  "playerNotSent": {
+    "message": "Neodesláno"
+  },
+  "playerNoAnswer": {
+    "message": "Správce stahování neodpověděl."
+  },
+  "playerDRM": {
+    "message": "Média tohoto přehrávače jsou chráněná (DRM), takže je nelze stáhnout."
+  },
+  "playerStreamsInPieces": {
+    "message": "Tento přehrávač streamuje média po částech. Použijte „Stáhnout video na této stránce“ z kontextové nabídky."
+  },
+  "playerNoMediaYet": {
+    "message": "Pro tento přehrávač zatím nebyl nalezen žádný mediální soubor. Spusťte přehrávání a zkuste to znovu."
+  },
+  "playerFindOnPage": {
+    "message": "Najít video na této stránce"
+  },
+  "playerDownloadCover": {
+    "message": "Stáhnout titulní obrázek"
+  },
+  "playerChooseQualityInApp": {
+    "message": "Zvolit kvalitu v aplikaci"
+  },
+  "playerChooseQualityInAppHost": {
+    "message": "Zvolit kvalitu v aplikaci · $HOST$",
+    "placeholders": {
+      "host": {
+        "content": "$1",
+        "example": "cdn.example.com"
+      }
+    }
+  },
+  "playerStreamDASH": {
+    "message": "Video stream (DASH)"
+  },
+  "playerStreamHLS": {
+    "message": "Video stream (HLS)"
+  },
+  "playerChooseInAppWithSizes": {
+    "message": "Zvolit v aplikaci, s velikostmi"
+  },
+  "sizeBytes": {
+    "message": "$SIZE$ bajtů",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "512"
+      }
+    }
+  },
+  "sizeKB": {
+    "message": "$SIZE$ KB",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "640.5"
+      }
+    }
+  },
+  "sizeMB": {
+    "message": "$SIZE$ MB",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "12.3"
+      }
+    }
+  },
+  "sizeGB": {
+    "message": "$SIZE$ GB",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "1.4"
+      }
+    }
+  },
+  "qualityBest": {
+    "message": "Nejlepší kvalita"
+  },
+  "qualityHeight": {
+    "message": "$HEIGHT$p",
+    "placeholders": {
+      "height": {
+        "content": "$1",
+        "example": "720"
+      }
+    }
+  },
+  "qualityAudioOnly": {
+    "message": "Jen zvuk"
+  },
+  "qualityOther": {
+    "message": "Další kvality…"
+  },
+  "selectionDownloadLink": {
+    "message": "Stáhnout odkaz pomocí {APP_NAME}"
+  },
+  "selectionDownloadLinks": {
+    "message": "Stáhnout odkazy pomocí {APP_NAME} ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  }
+}

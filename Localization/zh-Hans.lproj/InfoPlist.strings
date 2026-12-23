@@ -1,0 +1,4 @@
+/* zh-Hans: Info.plist text. {APP_NAME} is filled in when the app is built. */
+
+"NSAppleEventsUsageDescription" = "当你为下载完成时选取“关闭 Mac”时，{APP_NAME} 会请求“System Events”关闭你的 Mac。";
+"Web Link" = "网页链接";

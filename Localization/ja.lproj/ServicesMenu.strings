@@ -1,0 +1,3 @@
+/* ja: the Services menu item. {APP_NAME} is filled in when the app is built. */
+
+"Download with {APP_NAME}" = "{APP_NAME}でダウンロード";

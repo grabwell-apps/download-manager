@@ -1,0 +1,405 @@
+{
+  "extensionDescription": {
+    "message": "پیوندها و دانلودها را به {APP_NAME} روی Mac خود بفرستید."
+  },
+  "menuDownloadLink": {
+    "message": "دانلود پیوند با {APP_NAME}"
+  },
+  "menuDownloadMedia": {
+    "message": "دانلود رسانه با {APP_NAME}"
+  },
+  "menuDownloadSelectedLinks": {
+    "message": "دانلود پیوندهای انتخاب‌شده با {APP_NAME}…"
+  },
+  "menuDownloadAllLinks": {
+    "message": "دانلود همهٔ پیوندها با {APP_NAME}…"
+  },
+  "menuDownloadPageVideo": {
+    "message": "دانلود ویدیوی این صفحه با {APP_NAME}…"
+  },
+  "menuExploreSite": {
+    "message": "کاوش این سایت با سایت‌گیر {APP_NAME}…"
+  },
+  "errorNoWebLinks": {
+    "message": "هیچ پیوند وبی پیدا نشد."
+  },
+  "errorNotWebLink": {
+    "message": "این یک پیوند وب نیست."
+  },
+  "errorNotWebPage": {
+    "message": "این صفحه یک صفحهٔ وب نیست (http یا https)."
+  },
+  "errorUnknown": {
+    "message": "خطای ناشناخته"
+  },
+  "errorNoReply": {
+    "message": "پاسخی از {APP_NAME} نیامد"
+  },
+  "badgeSent": {
+    "message": "✓"
+  },
+  "badgeError": {
+    "message": "!"
+  },
+  "popupChecking": {
+    "message": "در حال بررسی…"
+  },
+  "popupConnected": {
+    "message": "متصل به $APP$",
+    "placeholders": {
+      "app": {
+        "content": "$1",
+        "example": "Grabwell"
+      }
+    }
+  },
+  "popupConnectedVersion": {
+    "message": "متصل به $APP$ $VERSION$",
+    "placeholders": {
+      "app": {
+        "content": "$1",
+        "example": "Grabwell"
+      },
+      "version": {
+        "content": "$2",
+        "example": "0.2.0"
+      }
+    }
+  },
+  "popupCannotReach": {
+    "message": "دسترسی به {APP_NAME} ممکن نیست"
+  },
+  "popupHelpSafari": {
+    "message": "یک‌بار {APP_NAME} را باز کنید و دوباره امتحان کنید."
+  },
+  "popupHelpConnect": {
+    "message": "{APP_NAME} را باز کنید، تنظیمات › مرورگرها را برگزینید و روی «اتصال» کلیک کنید. تا آن زمان دانلودها در مرورگر می‌مانند."
+  },
+  "popupTakeOver": {
+    "message": "تحویل گرفتن دانلودها"
+  },
+  "popupTakeOverOnSite": {
+    "message": "تحویل گرفتن دانلودها در $SITE$",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "popupDownloadPageLinks": {
+    "message": "دانلود پیوندهای این صفحه…"
+  },
+  "popupDownloadPageMedia": {
+    "message": "دانلود رسانه‌های این صفحه…"
+  },
+  "popupExploreSite": {
+    "message": "کاوش این سایت…"
+  },
+  "popupSkipNext": {
+    "message": "سپردن دانلود بعدی به مرورگر"
+  },
+  "popupSkipNextDone": {
+    "message": "دانلود بعدی (تا یک دقیقه) در مرورگر می‌ماند"
+  },
+  "popupSettings": {
+    "message": "تنظیمات"
+  },
+  "popupSending": {
+    "message": "در حال ارسال…"
+  },
+  "popupLookingForMedia": {
+    "message": "در حال جستجوی رسانه…"
+  },
+  "optionsPageTitle": {
+    "message": "تنظیمات افزونهٔ {APP_NAME}"
+  },
+  "optionsHeading": {
+    "message": "افزونهٔ مرورگر {APP_NAME}"
+  },
+  "optionsIntro": {
+    "message": "پیوندها و دانلودها را از این مرورگر به {APP_NAME} روی Mac شما می‌فرستد."
+  },
+  "optionsSectionCapture": {
+    "message": "تحویل گرفتن دانلودها"
+  },
+  "optionsNoCaptureSafari": {
+    "message": "Safari به افزونه‌ها اجازهٔ تحویل گرفتن دانلودهایش را نمی‌دهد. برای فرستادن موارد به {APP_NAME} از منوی راست‌کلیک، ⌥-کلیک روی پیوند یا دکمهٔ روی پخش‌کننده‌های ویدیو استفاده کنید."
+  },
+  "optionsCapture": {
+    "message": "فرستادن دانلودهایی که مرورگر شروع می‌کند به {APP_NAME}"
+  },
+  "optionsFileTypes": {
+    "message": "نوع فایل‌ها"
+  },
+  "optionsFileTypesNote": {
+    "message": "پسوندهای فایل، جداشده با فاصله. فایل‌های دیگر طبق معمول در مرورگر دانلود می‌شوند."
+  },
+  "optionsRestoreDefaultTypes": {
+    "message": "بازگرداندن نوع‌های پیش‌فرض"
+  },
+  "optionsMinSize": {
+    "message": "کوچک‌ترین اندازه برای تحویل گرفتن (KB)"
+  },
+  "optionsMinSizeNote": {
+    "message": "مقدار ۰ همهٔ اندازه‌ها را تحویل می‌گیرد. دانلودهایی که مرورگر هنوز اندازه‌شان را نمی‌داند همیشه تحویل گرفته می‌شوند."
+  },
+  "optionsExcludedSites": {
+    "message": "سایت‌ها و نشانی‌هایی که دست‌نخورده می‌مانند"
+  },
+  "optionsExcludedSitesNote": {
+    "message": "در هر خط یک مورد. example.com زیردامنه‌هایش را هم شامل می‌شود. خطی که * دارد الگوی نشانی است: https://example.org/files/* یا *.example.net/*.zip (* یعنی هر چیزی)."
+  },
+  "optionsClearList": {
+    "message": "پاک کردن فهرست"
+  },
+  "optionsCapturePrivate": {
+    "message": "تحویل گرفتن دانلودها در پنجره‌های خصوصی هم"
+  },
+  "optionsSendCookies": {
+    "message": "ارسال کوکی‌های سایت همراه هر پیوند"
+  },
+  "optionsSectionClicks": {
+    "message": "کلیک روی پیوندها"
+  },
+  "optionsForceKey": {
+    "message": "نگه داشتن هنگام کلیک روی پیوند برای فرستادن آن به {APP_NAME}"
+  },
+  "keyOption": {
+    "message": "⌥ Option"
+  },
+  "keyOptionShift": {
+    "message": "⌥⇧ Option-Shift"
+  },
+  "keyControlOption": {
+    "message": "⌃⌥ Control-Option"
+  },
+  "keyNone": {
+    "message": "بدون کلید"
+  },
+  "optionsForceKeyNote": {
+    "message": "پیوند را صرف‌نظر از نوع فایلش می‌فرستد، حتی اگر این مرورگر آن را به‌صورت صفحه باز کند."
+  },
+  "optionsForceKeyHold": {
+    "message": "نگه داشتن کلید، دانلود بعدی‌ای را هم که شروع می‌شود می‌فرستد (برای صفحه‌های «دانلود شما تا چند ثانیهٔ دیگر شروع می‌شود»)"
+  },
+  "optionsForceKeySkipsPages": {
+    "message": "کلید، پیوندهای صفحه‌ها، تصویرها و اسکریپت‌ها را به مرورگر می‌سپارد"
+  },
+  "optionsSkipKey": {
+    "message": "نگه داشتن هنگام کلیک روی پیوند تا مرورگر آن را دانلود کند"
+  },
+  "optionsSelectionPanel": {
+    "message": "پیشنهاد دانلود پیوندهای متن انتخاب‌شده"
+  },
+  "optionsSelectionPanelMini": {
+    "message": "کوچک کردن آن دکمه (فقط نماد)"
+  },
+  "optionsSelectionPanelSites": {
+    "message": "فقط در این سایت‌ها"
+  },
+  "optionsSelectionPanelSitesPlaceholder": {
+    "message": "همهٔ سایت‌ها"
+  },
+  "optionsSelectionPanelSitesNote": {
+    "message": "در هر خط یک مورد، مانند فهرست بالا. اگر خالی باشد، همه‌جا پیشنهاد می‌شود."
+  },
+  "optionsSectionMenu": {
+    "message": "منوی راست‌کلیک"
+  },
+  "optionsMenuLink": {
+    "message": "دانلود پیوند"
+  },
+  "optionsMenuMedia": {
+    "message": "دانلود رسانه (تصویر، ویدیو، صدا)"
+  },
+  "optionsMenuSelection": {
+    "message": "دانلود پیوندهای انتخاب‌شده"
+  },
+  "optionsMenuPage": {
+    "message": "دانلود همهٔ پیوندها (در صفحه)"
+  },
+  "optionsMenuPageVideo": {
+    "message": "دانلود ویدیوی این صفحه"
+  },
+  "optionsMenuGrab": {
+    "message": "کاوش این سایت با سایت‌گیر"
+  },
+  "optionsCookiesNote": {
+    "message": "بدون کوکی، دانلودهایی که لازم است در سایت وارد شده باشید در برنامه ناموفق می‌شوند. کوکی‌ها هرگز برای پنجره‌های خصوصی فرستاده نمی‌شوند."
+  },
+  "optionsSectionPlayers": {
+    "message": "پخش‌کننده‌های ویدیو و صدا"
+  },
+  "optionsMediaButton": {
+    "message": "نمایش دکمهٔ دانلود روی پخش‌کننده‌های ویدیو و صدا"
+  },
+  "optionsMediaButtonMini": {
+    "message": "کوچک کردن دکمه (فقط نماد)"
+  },
+  "optionsMediaButtonVideo": {
+    "message": "روی پخش‌کننده‌های ویدیو"
+  },
+  "optionsMediaButtonAudio": {
+    "message": "روی پخش‌کننده‌های صدا"
+  },
+  "optionsMediaButtonHideDRM": {
+    "message": "بدون دکمه روی پخش‌کننده‌های محافظت‌شده با DRM"
+  },
+  "optionsMediaMinSeconds": {
+    "message": "فقط برای رسانه‌ای با دست‌کم این مدت (ثانیه)"
+  },
+  "optionsMediaMinSecondsNote": {
+    "message": "مقدار ۰ آن را برای هر مدتی نشان می‌دهد. با مقدار بیشتر، کلیپ‌های کوتاه مانند پیش‌نمایش‌ها و تبلیغ‌ها دکمه نمی‌گیرند. رسانه‌ای که مدتش هنوز معلوم نیست همیشه دکمه می‌گیرد."
+  },
+  "optionsMediaButtonNote": {
+    "message": "وقتی فایل پخش‌کننده یک فایل وب معمولی باشد، دکمه آن را پیشنهاد می‌کند. پخش‌کننده‌هایی که تکه‌تکه پخش می‌کنند و رسانه‌های محافظت‌شده با DRM را نمی‌توان این‌گونه دانلود کرد (دکمه این را می‌گوید، مگر اینکه در بالا برای آن‌ها خاموش شده باشد). لطفاً شرایط هر سایت را رعایت کنید. سایت‌های فهرست‌شده در بالا هم دکمه نمی‌گیرند."
+  },
+  "optionsSaved": {
+    "message": "ذخیره شد."
+  },
+  "optionsSectionPrivacy": {
+    "message": "این افزونه چه چیزی و به کجا می‌فرستد"
+  },
+  "optionsPrivacyIntro": {
+    "message": "وقتی از یکی از فرمان‌هایش استفاده می‌کنید یا دانلودی تحویل گرفته می‌شود، افزونه این موارد را از طریق پیام‌رسانی بومی (native messaging) مرورگر به {APP_NAME} روی همین Mac می‌دهد:"
+  },
+  "optionsPrivacyItemLink": {
+    "message": "نشانی پیوند، متن آن در صفحه، و نام، اندازه و نوع فایل وقتی مرورگر آن‌ها را بداند؛"
+  },
+  "optionsPrivacyItemPage": {
+    "message": "نشانی و عنوان صفحه‌ای که پیوند در آن بود؛"
+  },
+  "optionsPrivacyItemUserAgent": {
+    "message": "رشتهٔ user-agent مرورگر شما؛"
+  },
+  "optionsPrivacyItemCookies": {
+    "message": "کوکی‌های سایت برای آن پیوند، اگر تنظیم بالا روشن باشد."
+  },
+  "optionsPrivacyMedia": {
+    "message": "برای پیشنهاد فایل در دکمهٔ پخش‌کننده، افزونه نشانی فایل‌های صوتی و ویدیویی را که یک زبانه پخش می‌کند یادداشت می‌کند. این فهرست برای همان زبانه در حافظهٔ مرورگر می‌ماند، وقتی زبانه به صفحهٔ دیگری برود پاک می‌شود و فقط وقتی روی دکمه کلیک کنید فرستاده می‌شود."
+  },
+  "optionsPrivacyNothingElse": {
+    "message": "هیچ چیزی از طریق شبکه و برای هیچ‌کس دیگری نمی‌فرستد. برنامه این‌ها را فقط برای انجام درخواست‌های دانلود به کار می‌برد، هرگز کوکی‌ها را همراه فهرست دانلود ذخیره نمی‌کند (کوکی‌های دانلود ناتمام تا پایان آن در Keychain سیستم macOS می‌مانند، مگر اینکه این را در تنظیمات برنامه خاموش کنید) و نشانی صفحه در Finder به فیلد «Where from» فایل تبدیل می‌شود. افزونه پیوندهای صفحه را فقط وقتی می‌خواند که یکی از فرمان‌های «دانلود … پیوندها» را برگزینید."
+  },
+  "playerDownloadVideo": {
+    "message": "دانلود ویدیو"
+  },
+  "playerDownloadAudio": {
+    "message": "دانلود صدا"
+  },
+  "playerSending": {
+    "message": "در حال ارسال…"
+  },
+  "playerSent": {
+    "message": "ارسال شد"
+  },
+  "playerNotSent": {
+    "message": "ارسال نشد"
+  },
+  "playerNoAnswer": {
+    "message": "مدیر دانلود پاسخ نداد."
+  },
+  "playerDRM": {
+    "message": "رسانهٔ این پخش‌کننده محافظت‌شده (DRM) است و نمی‌توان آن را دانلود کرد."
+  },
+  "playerStreamsInPieces": {
+    "message": "این پخش‌کننده رسانه را تکه‌تکه پخش می‌کند. از «دانلود ویدیوی این صفحه» در منوی راست‌کلیک استفاده کنید."
+  },
+  "playerNoMediaYet": {
+    "message": "هنوز فایل رسانه‌ای برای این پخش‌کننده پیدا نشده است. پخش آن را شروع کنید و دوباره امتحان کنید."
+  },
+  "playerFindOnPage": {
+    "message": "یافتن ویدیو در این صفحه"
+  },
+  "playerDownloadCover": {
+    "message": "دانلود تصویر جلد"
+  },
+  "playerChooseQualityInApp": {
+    "message": "انتخاب کیفیت در برنامه"
+  },
+  "playerChooseQualityInAppHost": {
+    "message": "انتخاب کیفیت در برنامه · $HOST$",
+    "placeholders": {
+      "host": {
+        "content": "$1",
+        "example": "cdn.example.com"
+      }
+    }
+  },
+  "playerStreamDASH": {
+    "message": "پخش ویدیو (DASH)"
+  },
+  "playerStreamHLS": {
+    "message": "پخش ویدیو (HLS)"
+  },
+  "playerChooseInAppWithSizes": {
+    "message": "انتخاب در برنامه، همراه با اندازه‌ها"
+  },
+  "sizeBytes": {
+    "message": "$SIZE$ بایت",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "512"
+      }
+    }
+  },
+  "sizeKB": {
+    "message": "$SIZE$ KB",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "640.5"
+      }
+    }
+  },
+  "sizeMB": {
+    "message": "$SIZE$ MB",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "12.3"
+      }
+    }
+  },
+  "sizeGB": {
+    "message": "$SIZE$ GB",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "1.4"
+      }
+    }
+  },
+  "qualityBest": {
+    "message": "بهترین کیفیت"
+  },
+  "qualityHeight": {
+    "message": "$HEIGHT$p",
+    "placeholders": {
+      "height": {
+        "content": "$1",
+        "example": "720"
+      }
+    }
+  },
+  "qualityAudioOnly": {
+    "message": "فقط صدا"
+  },
+  "qualityOther": {
+    "message": "کیفیت‌های دیگر…"
+  },
+  "selectionDownloadLink": {
+    "message": "دانلود پیوند با {APP_NAME}"
+  },
+  "selectionDownloadLinks": {
+    "message": "دانلود پیوندها با {APP_NAME} ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  }
+}

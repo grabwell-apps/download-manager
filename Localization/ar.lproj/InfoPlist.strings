@@ -1,0 +1,4 @@
+/* ar: Info.plist text. {APP_NAME} is filled in when the app is built. */
+
+"NSAppleEventsUsageDescription" = "يطلب {APP_NAME} من System Events إيقاف تشغيل الـ Mac عند اختيارك «إيقاف تشغيل الـ Mac» لوقت انتهاء التنزيلات.";
+"Web Link" = "رابط ويب";

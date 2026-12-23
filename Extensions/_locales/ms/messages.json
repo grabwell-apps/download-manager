@@ -1,0 +1,405 @@
+{
+  "extensionDescription": {
+    "message": "Hantar pautan dan muat turun kepada {APP_NAME} pada Mac anda."
+  },
+  "menuDownloadLink": {
+    "message": "Muat Turun Pautan dengan {APP_NAME}"
+  },
+  "menuDownloadMedia": {
+    "message": "Muat Turun Media dengan {APP_NAME}"
+  },
+  "menuDownloadSelectedLinks": {
+    "message": "Muat Turun Pautan Terpilih dengan {APP_NAME}…"
+  },
+  "menuDownloadAllLinks": {
+    "message": "Muat Turun Semua Pautan dengan {APP_NAME}…"
+  },
+  "menuDownloadPageVideo": {
+    "message": "Muat Turun Video pada Halaman Ini dengan {APP_NAME}…"
+  },
+  "menuExploreSite": {
+    "message": "Jelajah Tapak Ini dengan Pengumpul Tapak {APP_NAME}…"
+  },
+  "errorNoWebLinks": {
+    "message": "Tiada pautan web ditemui."
+  },
+  "errorNotWebLink": {
+    "message": "Itu bukan pautan web."
+  },
+  "errorNotWebPage": {
+    "message": "Halaman ini bukan halaman web (http atau https)."
+  },
+  "errorUnknown": {
+    "message": "Ralat tidak diketahui"
+  },
+  "errorNoReply": {
+    "message": "Tiada jawapan daripada {APP_NAME}"
+  },
+  "badgeSent": {
+    "message": "✓"
+  },
+  "badgeError": {
+    "message": "!"
+  },
+  "popupChecking": {
+    "message": "Menyemak…"
+  },
+  "popupConnected": {
+    "message": "Disambungkan kepada $APP$",
+    "placeholders": {
+      "app": {
+        "content": "$1",
+        "example": "Grabwell"
+      }
+    }
+  },
+  "popupConnectedVersion": {
+    "message": "Disambungkan kepada $APP$ $VERSION$",
+    "placeholders": {
+      "app": {
+        "content": "$1",
+        "example": "Grabwell"
+      },
+      "version": {
+        "content": "$2",
+        "example": "0.2.0"
+      }
+    }
+  },
+  "popupCannotReach": {
+    "message": "Tidak dapat menghubungi {APP_NAME}"
+  },
+  "popupHelpSafari": {
+    "message": "Buka {APP_NAME} sekali, kemudian cuba lagi."
+  },
+  "popupHelpConnect": {
+    "message": "Buka {APP_NAME}, pilih Tetapan › Pelayar, dan klik Sambung. Sehingga itu, muat turun kekal dalam pelayar."
+  },
+  "popupTakeOver": {
+    "message": "Ambil alih muat turun"
+  },
+  "popupTakeOverOnSite": {
+    "message": "Ambil alih pada $SITE$",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "popupDownloadPageLinks": {
+    "message": "Muat turun pautan pada halaman ini…"
+  },
+  "popupDownloadPageMedia": {
+    "message": "Muat turun media pada halaman ini…"
+  },
+  "popupExploreSite": {
+    "message": "Jelajah tapak ini…"
+  },
+  "popupSkipNext": {
+    "message": "Biarkan pelayar mengendalikan muat turun seterusnya"
+  },
+  "popupSkipNextDone": {
+    "message": "Muat turun seterusnya (dalam masa seminit) kekal dalam pelayar"
+  },
+  "popupSettings": {
+    "message": "Tetapan"
+  },
+  "popupSending": {
+    "message": "Menghantar…"
+  },
+  "popupLookingForMedia": {
+    "message": "Mencari media…"
+  },
+  "optionsPageTitle": {
+    "message": "Tetapan ekstensi {APP_NAME}"
+  },
+  "optionsHeading": {
+    "message": "Ekstensi pelayar {APP_NAME}"
+  },
+  "optionsIntro": {
+    "message": "Menghantar pautan dan muat turun daripada pelayar ini kepada {APP_NAME} pada Mac anda."
+  },
+  "optionsSectionCapture": {
+    "message": "Mengambil alih muat turun"
+  },
+  "optionsNoCaptureSafari": {
+    "message": "Safari tidak membenarkan ekstensi mengambil alih muat turunnya. Gunakan menu klik kanan, ⌥-klik pautan, atau butang di atas pemain video untuk menghantar sesuatu kepada {APP_NAME}."
+  },
+  "optionsCapture": {
+    "message": "Hantar muat turun yang dimulakan oleh pelayar kepada {APP_NAME}"
+  },
+  "optionsFileTypes": {
+    "message": "Jenis fail"
+  },
+  "optionsFileTypesNote": {
+    "message": "Sambungan nama fail dipisahkan dengan ruang. Fail lain dimuat turun dalam pelayar seperti biasa."
+  },
+  "optionsRestoreDefaultTypes": {
+    "message": "Pulihkan Jenis Lalai"
+  },
+  "optionsMinSize": {
+    "message": "Saiz terkecil untuk diambil alih (KB)"
+  },
+  "optionsMinSizeNote": {
+    "message": "0 mengambil semua saiz. Muat turun yang saiznya belum diketahui oleh pelayar sentiasa diambil alih."
+  },
+  "optionsExcludedSites": {
+    "message": "Tapak dan alamat yang dibiarkan"
+  },
+  "optionsExcludedSitesNote": {
+    "message": "Satu bagi setiap baris. example.com juga merangkumi subdomainnya. Baris dengan * ialah corak alamat: https://example.org/files/* atau *.example.net/*.zip (* bermaksud apa-apa sahaja)."
+  },
+  "optionsClearList": {
+    "message": "Kosongkan Senarai"
+  },
+  "optionsCapturePrivate": {
+    "message": "Ambil alih juga muat turun dalam tetingkap peribadi"
+  },
+  "optionsSendCookies": {
+    "message": "Hantar kuki tapak bersama setiap pautan"
+  },
+  "optionsSectionClicks": {
+    "message": "Mengklik pautan"
+  },
+  "optionsForceKey": {
+    "message": "Tahan semasa mengklik pautan untuk menghantarnya kepada {APP_NAME}"
+  },
+  "keyOption": {
+    "message": "⌥ Option"
+  },
+  "keyOptionShift": {
+    "message": "⌥⇧ Option-Shift"
+  },
+  "keyControlOption": {
+    "message": "⌃⌥ Control-Option"
+  },
+  "keyNone": {
+    "message": "Tiada kekunci"
+  },
+  "optionsForceKeyNote": {
+    "message": "Menghantar pautan tanpa mengira jenis failnya, malah yang akan dibuka oleh pelayar ini sebagai halaman."
+  },
+  "optionsForceKeyHold": {
+    "message": "Menahan kekunci juga menghantar muat turun seterusnya yang bermula (untuk halaman “muat turun anda akan bermula dalam beberapa saat”)"
+  },
+  "optionsForceKeySkipsPages": {
+    "message": "Kekunci ini membiarkan pautan ke halaman, gambar dan skrip kepada pelayar"
+  },
+  "optionsSkipKey": {
+    "message": "Tahan semasa mengklik pautan untuk membiarkan pelayar memuat turunnya"
+  },
+  "optionsSelectionPanel": {
+    "message": "Tawarkan untuk memuat turun pautan dalam teks yang dipilih"
+  },
+  "optionsSelectionPanelMini": {
+    "message": "Kecilkan butang itu (ikon sahaja)"
+  },
+  "optionsSelectionPanelSites": {
+    "message": "Hanya pada tapak ini"
+  },
+  "optionsSelectionPanelSitesPlaceholder": {
+    "message": "Semua tapak"
+  },
+  "optionsSelectionPanelSitesNote": {
+    "message": "Satu bagi setiap baris, seperti senarai di atas. Jika kosong, ia ditawarkan di mana-mana."
+  },
+  "optionsSectionMenu": {
+    "message": "Menu klik kanan"
+  },
+  "optionsMenuLink": {
+    "message": "Muat Turun Pautan"
+  },
+  "optionsMenuMedia": {
+    "message": "Muat Turun Media (imej, video, audio)"
+  },
+  "optionsMenuSelection": {
+    "message": "Muat Turun Pautan Terpilih"
+  },
+  "optionsMenuPage": {
+    "message": "Muat Turun Semua Pautan (pada halaman)"
+  },
+  "optionsMenuPageVideo": {
+    "message": "Muat Turun Video pada Halaman Ini"
+  },
+  "optionsMenuGrab": {
+    "message": "Jelajah Tapak Ini dengan Pengumpul Tapak"
+  },
+  "optionsCookiesNote": {
+    "message": "Tanpa kuki, muat turun yang memerlukan anda log masuk ke tapak akan gagal dalam aplikasi. Kuki tidak pernah dihantar untuk tetingkap peribadi."
+  },
+  "optionsSectionPlayers": {
+    "message": "Pemain video dan audio"
+  },
+  "optionsMediaButton": {
+    "message": "Tunjukkan butang muat turun di atas pemain video dan audio"
+  },
+  "optionsMediaButtonMini": {
+    "message": "Kecilkan butang (ikon sahaja)"
+  },
+  "optionsMediaButtonVideo": {
+    "message": "Di atas pemain video"
+  },
+  "optionsMediaButtonAudio": {
+    "message": "Di atas pemain audio"
+  },
+  "optionsMediaButtonHideDRM": {
+    "message": "Tiada butang di atas pemain yang dilindungi DRM"
+  },
+  "optionsMediaMinSeconds": {
+    "message": "Hanya untuk media sekurang-kurangnya sepanjang ini (saat)"
+  },
+  "optionsMediaMinSecondsNote": {
+    "message": "0 menunjukkannya untuk sebarang panjang. Dengan nilai lain, klip pendek seperti pratonton dan iklan tidak mendapat butang. Media yang panjangnya belum diketahui sentiasa mendapat butang."
+  },
+  "optionsMediaButtonNote": {
+    "message": "Butang menawarkan fail pemain apabila ia fail web biasa. Pemain yang menstrim secara berkeping-keping, dan media yang dilindungi DRM, tidak boleh dimuat turun dengan cara ini (butang akan memberitahu begitu, melainkan ia dimatikan untuknya di atas). Sila hormati terma setiap tapak. Tapak yang disenaraikan di atas juga tidak mendapat butang."
+  },
+  "optionsSaved": {
+    "message": "Disimpan."
+  },
+  "optionsSectionPrivacy": {
+    "message": "Apa yang dihantar oleh ekstensi ini, dan ke mana"
+  },
+  "optionsPrivacyIntro": {
+    "message": "Apabila anda menggunakan salah satu perintahnya, atau muat turun diambil alih, ekstensi menghantar perkara berikut kepada {APP_NAME} pada Mac ini melalui native messaging pelayar:"
+  },
+  "optionsPrivacyItemLink": {
+    "message": "alamat pautan, teksnya pada halaman, serta nama, saiz dan jenis fail apabila pelayar mengetahuinya;"
+  },
+  "optionsPrivacyItemPage": {
+    "message": "alamat dan tajuk halaman tempat pautan itu berada;"
+  },
+  "optionsPrivacyItemUserAgent": {
+    "message": "rentetan user-agent pelayar anda;"
+  },
+  "optionsPrivacyItemCookies": {
+    "message": "kuki tapak untuk pautan itu, jika tetapan di atas dihidupkan."
+  },
+  "optionsPrivacyMedia": {
+    "message": "Untuk menawarkan fail dalam butang pemain, ekstensi mencatat alamat fail audio dan video yang dimainkan oleh tab. Senarai itu kekal dalam memori pelayar untuk tab tersebut, dikosongkan apabila tab beralih ke halaman lain, dan hanya dihantar apabila anda mengklik butang."
+  },
+  "optionsPrivacyNothingElse": {
+    "message": "Ia tidak menghantar apa-apa melalui rangkaian dan tidak kepada sesiapa pun. Apl menggunakan data ini hanya untuk membuat permintaan muat turun, tidak pernah menyimpan kuki bersama senarai muat turun (kuki muat turun yang belum selesai menunggu dalam Rantai Kunci macOS sehingga muat turun selesai, melainkan anda mematikannya dalam tetapan apl), dan alamat halaman menjadi “Dari mana” fail dalam Finder. Ekstensi membaca pautan halaman hanya apabila anda memilih perintah “Muat Turun … Pautan”."
+  },
+  "playerDownloadVideo": {
+    "message": "Muat turun video"
+  },
+  "playerDownloadAudio": {
+    "message": "Muat turun audio"
+  },
+  "playerSending": {
+    "message": "Menghantar…"
+  },
+  "playerSent": {
+    "message": "Dihantar"
+  },
+  "playerNotSent": {
+    "message": "Tidak dihantar"
+  },
+  "playerNoAnswer": {
+    "message": "Pengurus muat turun tidak menjawab."
+  },
+  "playerDRM": {
+    "message": "Media pemain ini dilindungi (DRM), jadi ia tidak boleh dimuat turun."
+  },
+  "playerStreamsInPieces": {
+    "message": "Pemain ini menstrim media secara berkeping-keping. Gunakan “Muat Turun Video pada Halaman Ini” daripada menu klik kanan."
+  },
+  "playerNoMediaYet": {
+    "message": "Belum ada fail media ditemui untuk pemain ini. Mula mainkannya, kemudian cuba lagi."
+  },
+  "playerFindOnPage": {
+    "message": "Cari video pada halaman ini"
+  },
+  "playerDownloadCover": {
+    "message": "Muat turun imej kulit"
+  },
+  "playerChooseQualityInApp": {
+    "message": "Pilih kualiti dalam aplikasi"
+  },
+  "playerChooseQualityInAppHost": {
+    "message": "Pilih kualiti dalam aplikasi · $HOST$",
+    "placeholders": {
+      "host": {
+        "content": "$1",
+        "example": "cdn.example.com"
+      }
+    }
+  },
+  "playerStreamDASH": {
+    "message": "Strim video (DASH)"
+  },
+  "playerStreamHLS": {
+    "message": "Strim video (HLS)"
+  },
+  "playerChooseInAppWithSizes": {
+    "message": "Pilih dalam aplikasi, dengan saiz"
+  },
+  "sizeBytes": {
+    "message": "$SIZE$ bait",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "512"
+      }
+    }
+  },
+  "sizeKB": {
+    "message": "$SIZE$ KB",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "640.5"
+      }
+    }
+  },
+  "sizeMB": {
+    "message": "$SIZE$ MB",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "12.3"
+      }
+    }
+  },
+  "sizeGB": {
+    "message": "$SIZE$ GB",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "1.4"
+      }
+    }
+  },
+  "qualityBest": {
+    "message": "Kualiti terbaik"
+  },
+  "qualityHeight": {
+    "message": "$HEIGHT$p",
+    "placeholders": {
+      "height": {
+        "content": "$1",
+        "example": "720"
+      }
+    }
+  },
+  "qualityAudioOnly": {
+    "message": "Audio sahaja"
+  },
+  "qualityOther": {
+    "message": "Kualiti lain…"
+  },
+  "selectionDownloadLink": {
+    "message": "Muat turun pautan dengan {APP_NAME}"
+  },
+  "selectionDownloadLinks": {
+    "message": "Muat turun pautan dengan {APP_NAME} ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  }
+}

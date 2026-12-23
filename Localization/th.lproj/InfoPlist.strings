@@ -1,0 +1,4 @@
+/* th: Info.plist text. {APP_NAME} is filled in when the app is built. */
+
+"NSAppleEventsUsageDescription" = "{APP_NAME} ขอให้ System Events ปิดเครื่อง Mac ของคุณเมื่อคุณเลือก “ปิดเครื่อง Mac” สำหรับเมื่อดาวน์โหลดเสร็จ";
+"Web Link" = "ลิงก์เว็บ";

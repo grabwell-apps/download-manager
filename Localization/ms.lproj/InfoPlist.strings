@@ -1,0 +1,4 @@
+/* ms: Info.plist text. {APP_NAME} is filled in when the app is built. */
+
+"NSAppleEventsUsageDescription" = "{APP_NAME} meminta System Events untuk mematikan Mac anda apabila anda memilih “Matikan Mac” untuk ketika muat turun selesai.";
+"Web Link" = "Pautan Web";

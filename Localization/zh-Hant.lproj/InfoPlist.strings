@@ -1,0 +1,4 @@
+/* zh-Hant: Info.plist text. {APP_NAME} is filled in when the app is built. */
+
+"NSAppleEventsUsageDescription" = "當你為下載完成時選擇「將 Mac 關機」時，{APP_NAME} 會要求「System Events」將你的 Mac 關機。";
+"Web Link" = "網頁連結";

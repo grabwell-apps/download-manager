@@ -1,0 +1,405 @@
+{
+  "extensionDescription": {
+    "message": "Send links og downloads til {APP_NAME} på din Mac."
+  },
+  "menuDownloadLink": {
+    "message": "Download link med {APP_NAME}"
+  },
+  "menuDownloadMedia": {
+    "message": "Download medie med {APP_NAME}"
+  },
+  "menuDownloadSelectedLinks": {
+    "message": "Download markerede links med {APP_NAME} …"
+  },
+  "menuDownloadAllLinks": {
+    "message": "Download alle links med {APP_NAME} …"
+  },
+  "menuDownloadPageVideo": {
+    "message": "Download video på denne side med {APP_NAME} …"
+  },
+  "menuExploreSite": {
+    "message": "Udforsk dette websted med webstedshenteren i {APP_NAME} …"
+  },
+  "errorNoWebLinks": {
+    "message": "Der blev ikke fundet nogen weblinks."
+  },
+  "errorNotWebLink": {
+    "message": "Det er ikke et weblink."
+  },
+  "errorNotWebPage": {
+    "message": "Denne side er ikke en webside (http eller https)."
+  },
+  "errorUnknown": {
+    "message": "Ukendt fejl"
+  },
+  "errorNoReply": {
+    "message": "Intet svar fra {APP_NAME}"
+  },
+  "badgeSent": {
+    "message": "✓"
+  },
+  "badgeError": {
+    "message": "!"
+  },
+  "popupChecking": {
+    "message": "Kontrollerer …"
+  },
+  "popupConnected": {
+    "message": "Tilsluttet $APP$",
+    "placeholders": {
+      "app": {
+        "content": "$1",
+        "example": "Grabwell"
+      }
+    }
+  },
+  "popupConnectedVersion": {
+    "message": "Tilsluttet $APP$ $VERSION$",
+    "placeholders": {
+      "app": {
+        "content": "$1",
+        "example": "Grabwell"
+      },
+      "version": {
+        "content": "$2",
+        "example": "0.2.0"
+      }
+    }
+  },
+  "popupCannotReach": {
+    "message": "Kan ikke nå {APP_NAME}"
+  },
+  "popupHelpSafari": {
+    "message": "Åbn {APP_NAME} én gang, og prøv så igen."
+  },
+  "popupHelpConnect": {
+    "message": "Åbn {APP_NAME}, vælg Indstillinger › Browsere, og klik på Tilslut. Indtil da bliver downloads i browseren."
+  },
+  "popupTakeOver": {
+    "message": "Overtag downloads"
+  },
+  "popupTakeOverOnSite": {
+    "message": "Overtag på $SITE$",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "popupDownloadPageLinks": {
+    "message": "Download links på denne side …"
+  },
+  "popupDownloadPageMedia": {
+    "message": "Download medier på denne side …"
+  },
+  "popupExploreSite": {
+    "message": "Udforsk dette websted …"
+  },
+  "popupSkipNext": {
+    "message": "Lad browseren klare den næste download"
+  },
+  "popupSkipNextDone": {
+    "message": "Næste download (inden for et minut) bliver i browseren"
+  },
+  "popupSettings": {
+    "message": "Indstillinger"
+  },
+  "popupSending": {
+    "message": "Sender …"
+  },
+  "popupLookingForMedia": {
+    "message": "Leder efter medier …"
+  },
+  "optionsPageTitle": {
+    "message": "Indstillinger for {APP_NAME}-udvidelsen"
+  },
+  "optionsHeading": {
+    "message": "{APP_NAME}-browserudvidelse"
+  },
+  "optionsIntro": {
+    "message": "Sender links og downloads fra denne browser til {APP_NAME} på din Mac."
+  },
+  "optionsSectionCapture": {
+    "message": "Overtagelse af downloads"
+  },
+  "optionsNoCaptureSafari": {
+    "message": "Safari lader ikke udvidelser overtage sine downloads. Brug Ctrl-klik-menuen, ⌥-klik på et link eller knappen over videoafspillere for at sende ting til {APP_NAME}."
+  },
+  "optionsCapture": {
+    "message": "Send downloads, som browseren starter, til {APP_NAME}"
+  },
+  "optionsFileTypes": {
+    "message": "Filtyper"
+  },
+  "optionsFileTypesNote": {
+    "message": "Filtypenavne adskilt af mellemrum. Andre filer downloades i browseren som sædvanligt."
+  },
+  "optionsRestoreDefaultTypes": {
+    "message": "Gendan standardtyper"
+  },
+  "optionsMinSize": {
+    "message": "Mindste størrelse, der overtages (KB)"
+  },
+  "optionsMinSizeNote": {
+    "message": "0 tager alle størrelser. Downloads, hvis størrelse browseren endnu ikke kender, overtages altid."
+  },
+  "optionsExcludedSites": {
+    "message": "Websteder og adresser, der skal lades i fred"
+  },
+  "optionsExcludedSitesNote": {
+    "message": "Én pr. linje. example.com dækker også sine underdomæner. En linje med * er et adressemønster: https://example.org/files/* eller *.example.net/*.zip (* står for hvad som helst)."
+  },
+  "optionsClearList": {
+    "message": "Ryd listen"
+  },
+  "optionsCapturePrivate": {
+    "message": "Overtag også downloads i private vinduer"
+  },
+  "optionsSendCookies": {
+    "message": "Send webstedets cookies med hvert link"
+  },
+  "optionsSectionClicks": {
+    "message": "Klik på links"
+  },
+  "optionsForceKey": {
+    "message": "Hold nede, når du klikker på et link, for at sende det til {APP_NAME}"
+  },
+  "keyOption": {
+    "message": "⌥ Alternativ"
+  },
+  "keyOptionShift": {
+    "message": "⌥⇧ Alternativ-Skift"
+  },
+  "keyControlOption": {
+    "message": "⌃⌥ Ctrl-Alternativ"
+  },
+  "keyNone": {
+    "message": "Ingen tast"
+  },
+  "optionsForceKeyNote": {
+    "message": "Sender linket uanset filtype, også et, som browseren ville åbne som en side."
+  },
+  "optionsForceKeyHold": {
+    "message": "Når tasten holdes nede, sendes også den næste download, der starter (til sider med „din download starter om få sekunder“)"
+  },
+  "optionsForceKeySkipsPages": {
+    "message": "Tasten overlader links til sider, billeder og scripts til browseren"
+  },
+  "optionsSkipKey": {
+    "message": "Hold nede, når du klikker på et link, for at lade browseren downloade det"
+  },
+  "optionsSelectionPanel": {
+    "message": "Tilbyd at downloade links i markeret tekst"
+  },
+  "optionsSelectionPanelMini": {
+    "message": "Gør knappen lille (kun et symbol)"
+  },
+  "optionsSelectionPanelSites": {
+    "message": "Kun på disse websteder"
+  },
+  "optionsSelectionPanelSitesPlaceholder": {
+    "message": "Alle websteder"
+  },
+  "optionsSelectionPanelSitesNote": {
+    "message": "Én pr. linje, som listen ovenfor. Tom tilbyder den overalt."
+  },
+  "optionsSectionMenu": {
+    "message": "Ctrl-klik-menu"
+  },
+  "optionsMenuLink": {
+    "message": "Download link"
+  },
+  "optionsMenuMedia": {
+    "message": "Download medie (billeder, video, lyd)"
+  },
+  "optionsMenuSelection": {
+    "message": "Download markerede links"
+  },
+  "optionsMenuPage": {
+    "message": "Download alle links (på siden)"
+  },
+  "optionsMenuPageVideo": {
+    "message": "Download video på denne side"
+  },
+  "optionsMenuGrab": {
+    "message": "Udforsk dette websted med webstedshenteren"
+  },
+  "optionsCookiesNote": {
+    "message": "Uden cookies mislykkes downloads i appen, der kræver, at du er logget ind på webstedet. Cookies sendes aldrig fra private vinduer."
+  },
+  "optionsSectionPlayers": {
+    "message": "Video- og lydafspillere"
+  },
+  "optionsMediaButton": {
+    "message": "Vis en downloadknap over video- og lydafspillere"
+  },
+  "optionsMediaButtonMini": {
+    "message": "Gør knappen lille (kun et symbol)"
+  },
+  "optionsMediaButtonVideo": {
+    "message": "Over videoafspillere"
+  },
+  "optionsMediaButtonAudio": {
+    "message": "Over lydafspillere"
+  },
+  "optionsMediaButtonHideDRM": {
+    "message": "Ingen knap over DRM-beskyttede afspillere"
+  },
+  "optionsMediaMinSeconds": {
+    "message": "Kun til medier, der er mindst så lange (sekunder)"
+  },
+  "optionsMediaMinSecondsNote": {
+    "message": "0 viser den for enhver længde. Korte klip som forhåndsvisninger og reklamer får så ingen knap. Medier, hvis længde endnu ikke kendes, får altid en."
+  },
+  "optionsMediaButtonNote": {
+    "message": "Knappen tilbyder afspillerens fil, når den er en almindelig webfil. Afspillere, der streamer i stykker, og DRM-beskyttede medier kan ikke downloades på denne måde (knappen siger det, medmindre den er slået fra for dem ovenfor). Respekter hvert websteds vilkår. Webstederne på listen ovenfor får heller ingen knap."
+  },
+  "optionsSaved": {
+    "message": "Gemt."
+  },
+  "optionsSectionPrivacy": {
+    "message": "Hvad udvidelsen sender, og hvorhen"
+  },
+  "optionsPrivacyIntro": {
+    "message": "Når du bruger en af dens kommandoer, eller en download overtages, giver udvidelsen følgende videre til {APP_NAME} på denne Mac via browserens native messaging:"
+  },
+  "optionsPrivacyItemLink": {
+    "message": "linkets adresse, dets tekst på siden og filens navn, størrelse og type, når browseren kender dem;"
+  },
+  "optionsPrivacyItemPage": {
+    "message": "adressen og titlen på den side, linket var på;"
+  },
+  "optionsPrivacyItemUserAgent": {
+    "message": "din browsers user agent-streng;"
+  },
+  "optionsPrivacyItemCookies": {
+    "message": "webstedets cookies til det link, hvis indstillingen ovenfor er slået til."
+  },
+  "optionsPrivacyMedia": {
+    "message": "For at kunne tilbyde filer i afspillerknappen noterer udvidelsen adresserne på lyd- og videofiler, som en fane afspiller. Listen bliver i browserens hukommelse for den fane, ryddes, når fanen skifter til en anden side, og sendes kun, når du klikker på knappen."
+  },
+  "optionsPrivacyNothingElse": {
+    "message": "Udvidelsen sender intet over netværket og intet til andre. Appen bruger kun disse oplysninger til at foretage downloadanmodningerne, gemmer aldrig cookies sammen med downloadlisten (cookies til en ufærdig download venter i Nøglering på macOS, til den er færdig, medmindre du slår det fra i appens indstillinger), og sidens adresse bliver filens „Hvorfra“ i Finder. Udvidelsen læser kun en sides links, når du vælger en „Download … links“-kommando."
+  },
+  "playerDownloadVideo": {
+    "message": "Download video"
+  },
+  "playerDownloadAudio": {
+    "message": "Download lyd"
+  },
+  "playerSending": {
+    "message": "Sender …"
+  },
+  "playerSent": {
+    "message": "Sendt"
+  },
+  "playerNotSent": {
+    "message": "Ikke sendt"
+  },
+  "playerNoAnswer": {
+    "message": "Downloadmanageren svarede ikke."
+  },
+  "playerDRM": {
+    "message": "Afspillerens medie er beskyttet (DRM), så det kan ikke downloades."
+  },
+  "playerStreamsInPieces": {
+    "message": "Denne afspiller streamer mediet i stykker. Brug „Download video på denne side“ i Ctrl-klik-menuen."
+  },
+  "playerNoMediaYet": {
+    "message": "Der er endnu ikke fundet nogen mediefil til denne afspiller. Start afspilningen, og prøv så igen."
+  },
+  "playerFindOnPage": {
+    "message": "Find videoen på denne side"
+  },
+  "playerDownloadCover": {
+    "message": "Download coverbillede"
+  },
+  "playerChooseQualityInApp": {
+    "message": "Vælg kvaliteten i appen"
+  },
+  "playerChooseQualityInAppHost": {
+    "message": "Vælg kvaliteten i appen · $HOST$",
+    "placeholders": {
+      "host": {
+        "content": "$1",
+        "example": "cdn.example.com"
+      }
+    }
+  },
+  "playerStreamDASH": {
+    "message": "Videostream (DASH)"
+  },
+  "playerStreamHLS": {
+    "message": "Videostream (HLS)"
+  },
+  "playerChooseInAppWithSizes": {
+    "message": "Vælg i appen, med størrelser"
+  },
+  "sizeBytes": {
+    "message": "$SIZE$ byte",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "512"
+      }
+    }
+  },
+  "sizeKB": {
+    "message": "$SIZE$ KB",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "640.5"
+      }
+    }
+  },
+  "sizeMB": {
+    "message": "$SIZE$ MB",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "12.3"
+      }
+    }
+  },
+  "sizeGB": {
+    "message": "$SIZE$ GB",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "1.4"
+      }
+    }
+  },
+  "qualityBest": {
+    "message": "Bedste kvalitet"
+  },
+  "qualityHeight": {
+    "message": "$HEIGHT$p",
+    "placeholders": {
+      "height": {
+        "content": "$1",
+        "example": "720"
+      }
+    }
+  },
+  "qualityAudioOnly": {
+    "message": "Kun lyd"
+  },
+  "qualityOther": {
+    "message": "Andre kvaliteter …"
+  },
+  "selectionDownloadLink": {
+    "message": "Download link med {APP_NAME}"
+  },
+  "selectionDownloadLinks": {
+    "message": "Download links med {APP_NAME} ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  }
+}

@@ -1,0 +1,405 @@
+{
+  "extensionDescription": {
+    "message": "Skicka länkar och nedladdningar till {APP_NAME} på din Mac."
+  },
+  "menuDownloadLink": {
+    "message": "Ladda ned länk med {APP_NAME}"
+  },
+  "menuDownloadMedia": {
+    "message": "Ladda ned media med {APP_NAME}"
+  },
+  "menuDownloadSelectedLinks": {
+    "message": "Ladda ned markerade länkar med {APP_NAME}…"
+  },
+  "menuDownloadAllLinks": {
+    "message": "Ladda ned alla länkar med {APP_NAME}…"
+  },
+  "menuDownloadPageVideo": {
+    "message": "Ladda ned video på den här sidan med {APP_NAME}…"
+  },
+  "menuExploreSite": {
+    "message": "Utforska den här webbplatsen med webbplatshämtaren i {APP_NAME}…"
+  },
+  "errorNoWebLinks": {
+    "message": "Inga webblänkar hittades."
+  },
+  "errorNotWebLink": {
+    "message": "Det är inte en webblänk."
+  },
+  "errorNotWebPage": {
+    "message": "Den här sidan är inte en webbsida (http eller https)."
+  },
+  "errorUnknown": {
+    "message": "Okänt fel"
+  },
+  "errorNoReply": {
+    "message": "Inget svar från {APP_NAME}"
+  },
+  "badgeSent": {
+    "message": "✓"
+  },
+  "badgeError": {
+    "message": "!"
+  },
+  "popupChecking": {
+    "message": "Kontrollerar…"
+  },
+  "popupConnected": {
+    "message": "Ansluten till $APP$",
+    "placeholders": {
+      "app": {
+        "content": "$1",
+        "example": "Grabwell"
+      }
+    }
+  },
+  "popupConnectedVersion": {
+    "message": "Ansluten till $APP$ $VERSION$",
+    "placeholders": {
+      "app": {
+        "content": "$1",
+        "example": "Grabwell"
+      },
+      "version": {
+        "content": "$2",
+        "example": "0.2.0"
+      }
+    }
+  },
+  "popupCannotReach": {
+    "message": "Kan inte nå {APP_NAME}"
+  },
+  "popupHelpSafari": {
+    "message": "Öppna {APP_NAME} en gång och försök sedan igen."
+  },
+  "popupHelpConnect": {
+    "message": "Öppna {APP_NAME}, välj Inställningar › Webbläsare och klicka på Anslut. Till dess stannar nedladdningarna i webbläsaren."
+  },
+  "popupTakeOver": {
+    "message": "Ta över nedladdningar"
+  },
+  "popupTakeOverOnSite": {
+    "message": "Ta över på $SITE$",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "popupDownloadPageLinks": {
+    "message": "Ladda ned länkar på den här sidan…"
+  },
+  "popupDownloadPageMedia": {
+    "message": "Ladda ned media på den här sidan…"
+  },
+  "popupExploreSite": {
+    "message": "Utforska den här webbplatsen…"
+  },
+  "popupSkipNext": {
+    "message": "Låt webbläsaren sköta nästa nedladdning"
+  },
+  "popupSkipNextDone": {
+    "message": "Nästa nedladdning (inom en minut) stannar i webbläsaren"
+  },
+  "popupSettings": {
+    "message": "Inställningar"
+  },
+  "popupSending": {
+    "message": "Skickar…"
+  },
+  "popupLookingForMedia": {
+    "message": "Letar efter media…"
+  },
+  "optionsPageTitle": {
+    "message": "Inställningar för {APP_NAME}-tillägget"
+  },
+  "optionsHeading": {
+    "message": "Webbläsartillägg för {APP_NAME}"
+  },
+  "optionsIntro": {
+    "message": "Skickar länkar och nedladdningar från den här webbläsaren till {APP_NAME} på din Mac."
+  },
+  "optionsSectionCapture": {
+    "message": "Ta över nedladdningar"
+  },
+  "optionsNoCaptureSafari": {
+    "message": "Safari låter inte tillägg ta över dess nedladdningar. Använd högerklicksmenyn, ⌥-klicka på en länk eller använd knappen över videospelare för att skicka saker till {APP_NAME}."
+  },
+  "optionsCapture": {
+    "message": "Skicka nedladdningar som webbläsaren startar till {APP_NAME}"
+  },
+  "optionsFileTypes": {
+    "message": "Filtyper"
+  },
+  "optionsFileTypesNote": {
+    "message": "Filändelser åtskilda med mellanslag. Andra filer laddas ned i webbläsaren som vanligt."
+  },
+  "optionsRestoreDefaultTypes": {
+    "message": "Återställ standardtyper"
+  },
+  "optionsMinSize": {
+    "message": "Minsta storlek att ta över (kB)"
+  },
+  "optionsMinSizeNote": {
+    "message": "0 tar alla storlekar. Nedladdningar vars storlek webbläsaren inte känner till än tas alltid över."
+  },
+  "optionsExcludedSites": {
+    "message": "Webbplatser och adresser att lämna i fred"
+  },
+  "optionsExcludedSitesNote": {
+    "message": "En per rad. example.com omfattar även sina underdomäner. En rad med * är ett adressmönster: https://example.org/files/* eller *.example.net/*.zip (* står för vad som helst)."
+  },
+  "optionsClearList": {
+    "message": "Töm listan"
+  },
+  "optionsCapturePrivate": {
+    "message": "Ta även över nedladdningar i privata fönster"
+  },
+  "optionsSendCookies": {
+    "message": "Skicka webbplatsens cookies med varje länk"
+  },
+  "optionsSectionClicks": {
+    "message": "Klicka på länkar"
+  },
+  "optionsForceKey": {
+    "message": "Håll ned när du klickar på en länk för att skicka den till {APP_NAME}"
+  },
+  "keyOption": {
+    "message": "⌥ Alternativ"
+  },
+  "keyOptionShift": {
+    "message": "⌥⇧ Alternativ-Skift"
+  },
+  "keyControlOption": {
+    "message": "⌃⌥ Kontroll-Alternativ"
+  },
+  "keyNone": {
+    "message": "Ingen tangent"
+  },
+  "optionsForceKeyNote": {
+    "message": "Skickar länken oavsett filtyp, även en som webbläsaren skulle öppna som en sida."
+  },
+  "optionsForceKeyHold": {
+    "message": "När tangenten hålls ned skickas även nästa nedladdning som startar (för sidor där ”nedladdningen startar om några sekunder”)"
+  },
+  "optionsForceKeySkipsPages": {
+    "message": "Tangenten lämnar länkar till sidor, bilder och skript åt webbläsaren"
+  },
+  "optionsSkipKey": {
+    "message": "Håll ned när du klickar på en länk för att låta webbläsaren ladda ned den"
+  },
+  "optionsSelectionPanel": {
+    "message": "Erbjud att ladda ned länkarna i markerad text"
+  },
+  "optionsSelectionPanelMini": {
+    "message": "Gör knappen liten (bara en symbol)"
+  },
+  "optionsSelectionPanelSites": {
+    "message": "Bara på dessa webbplatser"
+  },
+  "optionsSelectionPanelSitesPlaceholder": {
+    "message": "Alla webbplatser"
+  },
+  "optionsSelectionPanelSitesNote": {
+    "message": "En per rad, som i listan ovan. Tom erbjuder den överallt."
+  },
+  "optionsSectionMenu": {
+    "message": "Högerklicksmeny"
+  },
+  "optionsMenuLink": {
+    "message": "Ladda ned länk"
+  },
+  "optionsMenuMedia": {
+    "message": "Ladda ned media (bilder, video, ljud)"
+  },
+  "optionsMenuSelection": {
+    "message": "Ladda ned markerade länkar"
+  },
+  "optionsMenuPage": {
+    "message": "Ladda ned alla länkar (på sidan)"
+  },
+  "optionsMenuPageVideo": {
+    "message": "Ladda ned video på den här sidan"
+  },
+  "optionsMenuGrab": {
+    "message": "Utforska den här webbplatsen med webbplatshämtaren"
+  },
+  "optionsCookiesNote": {
+    "message": "Utan cookies misslyckas nedladdningar i appen som kräver att du är inloggad på webbplatsen. Cookies skickas aldrig från privata fönster."
+  },
+  "optionsSectionPlayers": {
+    "message": "Video- och ljudspelare"
+  },
+  "optionsMediaButton": {
+    "message": "Visa en nedladdningsknapp över video- och ljudspelare"
+  },
+  "optionsMediaButtonMini": {
+    "message": "Gör knappen liten (bara en symbol)"
+  },
+  "optionsMediaButtonVideo": {
+    "message": "Över videospelare"
+  },
+  "optionsMediaButtonAudio": {
+    "message": "Över ljudspelare"
+  },
+  "optionsMediaButtonHideDRM": {
+    "message": "Ingen knapp över DRM-skyddade spelare"
+  },
+  "optionsMediaMinSeconds": {
+    "message": "Bara för media som är minst så här långa (sekunder)"
+  },
+  "optionsMediaMinSecondsNote": {
+    "message": "0 visar den för alla längder. Korta klipp som förhandsvisningar och reklam får då ingen knapp. Media vars längd ännu inte är känd får alltid en."
+  },
+  "optionsMediaButtonNote": {
+    "message": "Knappen erbjuder spelarens fil när den är en vanlig webbfil. Spelare som strömmar i delar och DRM-skyddade media kan inte laddas ned på det här sättet (knappen säger det, om den inte är avstängd för dem ovan). Respektera varje webbplats villkor. Webbplatserna i listan ovan får inte heller någon knapp."
+  },
+  "optionsSaved": {
+    "message": "Sparat."
+  },
+  "optionsSectionPrivacy": {
+    "message": "Vad det här tillägget skickar, och vart"
+  },
+  "optionsPrivacyIntro": {
+    "message": "När du använder ett av dess kommandon, eller när en nedladdning tas över, skickar tillägget följande till {APP_NAME} på den här Macen via webbläsarens inbyggda meddelandefunktion (native messaging):"
+  },
+  "optionsPrivacyItemLink": {
+    "message": "länkens adress, dess text på sidan och filens namn, storlek och typ när webbläsaren känner till dem;"
+  },
+  "optionsPrivacyItemPage": {
+    "message": "adressen och titeln för sidan som länken fanns på;"
+  },
+  "optionsPrivacyItemUserAgent": {
+    "message": "webbläsarens user agent-sträng;"
+  },
+  "optionsPrivacyItemCookies": {
+    "message": "webbplatsens cookies för den länken, om inställningen ovan är på."
+  },
+  "optionsPrivacyMedia": {
+    "message": "För att kunna erbjuda filer i spelarknappen noterar tillägget adresserna till ljud- och videofiler som en flik spelar. Listan stannar i webbläsarens minne för den fliken, töms när fliken går till en annan sida och skickas bara när du klickar på knappen."
+  },
+  "optionsPrivacyNothingElse": {
+    "message": "Tillägget skickar ingenting över nätverket och ingenting till någon annan. Appen använder uppgifterna bara för att göra nedladdningsförfrågningarna, sparar aldrig cookies med nedladdningslistan (cookies för en ofullständig nedladdning väntar i macOS-nyckelringen tills den är klar, om du inte stänger av det i appens inställningar), och sidans adress blir filens ”Varifrån” i Finder. Tillägget läser en sidas länkar bara när du väljer ett ”Ladda ned … länkar”-kommando."
+  },
+  "playerDownloadVideo": {
+    "message": "Ladda ned video"
+  },
+  "playerDownloadAudio": {
+    "message": "Ladda ned ljud"
+  },
+  "playerSending": {
+    "message": "Skickar…"
+  },
+  "playerSent": {
+    "message": "Skickat"
+  },
+  "playerNotSent": {
+    "message": "Inte skickat"
+  },
+  "playerNoAnswer": {
+    "message": "Nedladdningshanteraren svarade inte."
+  },
+  "playerDRM": {
+    "message": "Spelarens media är skyddat (DRM) och kan därför inte laddas ned."
+  },
+  "playerStreamsInPieces": {
+    "message": "Den här spelaren strömmar mediet i delar. Använd ”Ladda ned video på den här sidan” i högerklicksmenyn."
+  },
+  "playerNoMediaYet": {
+    "message": "Ingen mediefil hittades för den här spelaren än. Börja spela upp den och försök sedan igen."
+  },
+  "playerFindOnPage": {
+    "message": "Hitta videon på den här sidan"
+  },
+  "playerDownloadCover": {
+    "message": "Ladda ned omslagsbild"
+  },
+  "playerChooseQualityInApp": {
+    "message": "Välj kvalitet i appen"
+  },
+  "playerChooseQualityInAppHost": {
+    "message": "Välj kvalitet i appen · $HOST$",
+    "placeholders": {
+      "host": {
+        "content": "$1",
+        "example": "cdn.example.com"
+      }
+    }
+  },
+  "playerStreamDASH": {
+    "message": "Videoström (DASH)"
+  },
+  "playerStreamHLS": {
+    "message": "Videoström (HLS)"
+  },
+  "playerChooseInAppWithSizes": {
+    "message": "Välj i appen, med storlekar"
+  },
+  "sizeBytes": {
+    "message": "$SIZE$ byte",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "512"
+      }
+    }
+  },
+  "sizeKB": {
+    "message": "$SIZE$ kB",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "640.5"
+      }
+    }
+  },
+  "sizeMB": {
+    "message": "$SIZE$ MB",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "12.3"
+      }
+    }
+  },
+  "sizeGB": {
+    "message": "$SIZE$ GB",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "1.4"
+      }
+    }
+  },
+  "qualityBest": {
+    "message": "Bästa kvalitet"
+  },
+  "qualityHeight": {
+    "message": "$HEIGHT$p",
+    "placeholders": {
+      "height": {
+        "content": "$1",
+        "example": "720"
+      }
+    }
+  },
+  "qualityAudioOnly": {
+    "message": "Bara ljud"
+  },
+  "qualityOther": {
+    "message": "Andra kvaliteter…"
+  },
+  "selectionDownloadLink": {
+    "message": "Ladda ned länk med {APP_NAME}"
+  },
+  "selectionDownloadLinks": {
+    "message": "Ladda ned länkar med {APP_NAME} ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  }
+}

@@ -1,0 +1,4 @@
+/* ko: Info.plist text. {APP_NAME} is filled in when the app is built. */
+
+"NSAppleEventsUsageDescription" = "{APP_NAME}은(는) 다운로드가 끝났을 때의 동작으로 “Mac 시스템 종료”을(를) 선택하면 System Events에 Mac을 종료하도록 요청합니다.";
+"Web Link" = "웹 링크";

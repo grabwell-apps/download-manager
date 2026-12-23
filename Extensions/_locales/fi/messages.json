@@ -1,0 +1,405 @@
+{
+  "extensionDescription": {
+    "message": "Lähetä linkkejä ja latauksia Macisi sovellukseen {APP_NAME}."
+  },
+  "menuDownloadLink": {
+    "message": "Lataa linkki sovelluksella {APP_NAME}"
+  },
+  "menuDownloadMedia": {
+    "message": "Lataa media sovelluksella {APP_NAME}"
+  },
+  "menuDownloadSelectedLinks": {
+    "message": "Lataa valitut linkit sovelluksella {APP_NAME}…"
+  },
+  "menuDownloadAllLinks": {
+    "message": "Lataa kaikki linkit sovelluksella {APP_NAME}…"
+  },
+  "menuDownloadPageVideo": {
+    "message": "Lataa video tältä sivulta sovelluksella {APP_NAME}…"
+  },
+  "menuExploreSite": {
+    "message": "Tutki tätä sivustoa sovelluksen {APP_NAME} sivustolataajalla…"
+  },
+  "errorNoWebLinks": {
+    "message": "Verkkolinkkejä ei löytynyt."
+  },
+  "errorNotWebLink": {
+    "message": "Se ei ole verkkolinkki."
+  },
+  "errorNotWebPage": {
+    "message": "Tämä sivu ei ole verkkosivu (http tai https)."
+  },
+  "errorUnknown": {
+    "message": "Tuntematon virhe"
+  },
+  "errorNoReply": {
+    "message": "Ei vastausta sovellukselta {APP_NAME}"
+  },
+  "badgeSent": {
+    "message": "✓"
+  },
+  "badgeError": {
+    "message": "!"
+  },
+  "popupChecking": {
+    "message": "Tarkistetaan…"
+  },
+  "popupConnected": {
+    "message": "Yhdistetty: $APP$",
+    "placeholders": {
+      "app": {
+        "content": "$1",
+        "example": "Grabwell"
+      }
+    }
+  },
+  "popupConnectedVersion": {
+    "message": "Yhdistetty: $APP$ $VERSION$",
+    "placeholders": {
+      "app": {
+        "content": "$1",
+        "example": "Grabwell"
+      },
+      "version": {
+        "content": "$2",
+        "example": "0.2.0"
+      }
+    }
+  },
+  "popupCannotReach": {
+    "message": "Sovellukseen {APP_NAME} ei saada yhteyttä"
+  },
+  "popupHelpSafari": {
+    "message": "Avaa sovellus {APP_NAME} kerran ja yritä sitten uudelleen."
+  },
+  "popupHelpConnect": {
+    "message": "Avaa sovellus {APP_NAME}, valitse Asetukset › Selaimet ja napsauta Yhdistä. Siihen asti lataukset pysyvät selaimessa."
+  },
+  "popupTakeOver": {
+    "message": "Ota lataukset haltuun"
+  },
+  "popupTakeOverOnSite": {
+    "message": "Ota haltuun sivustolla $SITE$",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "popupDownloadPageLinks": {
+    "message": "Lataa tämän sivun linkit…"
+  },
+  "popupDownloadPageMedia": {
+    "message": "Lataa tämän sivun media…"
+  },
+  "popupExploreSite": {
+    "message": "Tutki tätä sivustoa…"
+  },
+  "popupSkipNext": {
+    "message": "Anna selaimen hoitaa seuraava lataus"
+  },
+  "popupSkipNextDone": {
+    "message": "Seuraava lataus (minuutin sisällä) jää selaimeen"
+  },
+  "popupSettings": {
+    "message": "Asetukset"
+  },
+  "popupSending": {
+    "message": "Lähetetään…"
+  },
+  "popupLookingForMedia": {
+    "message": "Etsitään mediaa…"
+  },
+  "optionsPageTitle": {
+    "message": "{APP_NAME}-laajennuksen asetukset"
+  },
+  "optionsHeading": {
+    "message": "{APP_NAME}-selainlaajennus"
+  },
+  "optionsIntro": {
+    "message": "Lähettää linkkejä ja latauksia tästä selaimesta Macisi sovellukseen {APP_NAME}."
+  },
+  "optionsSectionCapture": {
+    "message": "Latausten haltuunotto"
+  },
+  "optionsNoCaptureSafari": {
+    "message": "Safari ei anna laajennusten ottaa latauksiaan haltuun. Lähetä asioita sovellukseen {APP_NAME} oikean painikkeen valikolla, ⌥-napsauttamalla linkkiä tai videosoitinten päällä olevalla painikkeella."
+  },
+  "optionsCapture": {
+    "message": "Lähetä selaimen aloittamat lataukset sovellukseen {APP_NAME}"
+  },
+  "optionsFileTypes": {
+    "message": "Tiedostotyypit"
+  },
+  "optionsFileTypesNote": {
+    "message": "Tiedostopäätteet välilyönneillä erotettuina. Muut tiedostot latautuvat selaimessa tavalliseen tapaan."
+  },
+  "optionsRestoreDefaultTypes": {
+    "message": "Palauta oletustyypit"
+  },
+  "optionsMinSize": {
+    "message": "Pienin haltuun otettava koko (KB)"
+  },
+  "optionsMinSizeNote": {
+    "message": "0 ottaa kaikki koot. Lataukset, joiden kokoa selain ei vielä tiedä, otetaan aina haltuun."
+  },
+  "optionsExcludedSites": {
+    "message": "Sivustot ja osoitteet, joihin ei kosketa"
+  },
+  "optionsExcludedSitesNote": {
+    "message": "Yksi per rivi. example.com kattaa myös aliverkkotunnuksensa. Rivi, jossa on *, on osoitekuvio: https://example.org/files/* tai *.example.net/*.zip (* tarkoittaa mitä tahansa)."
+  },
+  "optionsClearList": {
+    "message": "Tyhjennä lista"
+  },
+  "optionsCapturePrivate": {
+    "message": "Ota lataukset haltuun myös yksityisissä ikkunoissa"
+  },
+  "optionsSendCookies": {
+    "message": "Lähetä sivuston evästeet jokaisen linkin mukana"
+  },
+  "optionsSectionClicks": {
+    "message": "Linkkien napsauttaminen"
+  },
+  "optionsForceKey": {
+    "message": "Pidä painettuna linkkiä napsauttaessasi, niin linkki lähetetään sovellukseen {APP_NAME}"
+  },
+  "keyOption": {
+    "message": "⌥ Optio"
+  },
+  "keyOptionShift": {
+    "message": "⌥⇧ Optio-Vaihto"
+  },
+  "keyControlOption": {
+    "message": "⌃⌥ Control-Optio"
+  },
+  "keyNone": {
+    "message": "Ei näppäintä"
+  },
+  "optionsForceKeyNote": {
+    "message": "Lähettää linkin tiedostotyypistä riippumatta, myös sellaisen, jonka selain avaisi sivuna."
+  },
+  "optionsForceKeyHold": {
+    "message": "Näppäimen pitäminen painettuna lähettää myös seuraavan alkavan latauksen (sivuille, joilla ”lataus alkaa muutaman sekunnin kuluttua”)"
+  },
+  "optionsForceKeySkipsPages": {
+    "message": "Näppäin jättää linkit sivuihin, kuviin ja skripteihin selaimelle"
+  },
+  "optionsSkipKey": {
+    "message": "Pidä painettuna linkkiä napsauttaessasi, niin selain lataa sen"
+  },
+  "optionsSelectionPanel": {
+    "message": "Tarjoa valitun tekstin linkkien lataamista"
+  },
+  "optionsSelectionPanelMini": {
+    "message": "Pienennä painike (vain kuvake)"
+  },
+  "optionsSelectionPanelSites": {
+    "message": "Vain näillä sivustoilla"
+  },
+  "optionsSelectionPanelSitesPlaceholder": {
+    "message": "Kaikki sivustot"
+  },
+  "optionsSelectionPanelSitesNote": {
+    "message": "Yksi per rivi, kuten yllä olevassa listassa. Tyhjänä painiketta tarjotaan kaikkialla."
+  },
+  "optionsSectionMenu": {
+    "message": "Oikean painikkeen valikko"
+  },
+  "optionsMenuLink": {
+    "message": "Lataa linkki"
+  },
+  "optionsMenuMedia": {
+    "message": "Lataa media (kuvat, video, ääni)"
+  },
+  "optionsMenuSelection": {
+    "message": "Lataa valitut linkit"
+  },
+  "optionsMenuPage": {
+    "message": "Lataa kaikki linkit (sivulta)"
+  },
+  "optionsMenuPageVideo": {
+    "message": "Lataa video tältä sivulta"
+  },
+  "optionsMenuGrab": {
+    "message": "Tutki tätä sivustoa sivustolataajalla"
+  },
+  "optionsCookiesNote": {
+    "message": "Ilman evästeitä lataukset, jotka vaativat sivustolle kirjautumista, epäonnistuvat sovelluksessa. Yksityisistä ikkunoista evästeitä ei lähetetä koskaan."
+  },
+  "optionsSectionPlayers": {
+    "message": "Video- ja äänisoittimet"
+  },
+  "optionsMediaButton": {
+    "message": "Näytä latauspainike video- ja äänisoitinten päällä"
+  },
+  "optionsMediaButtonMini": {
+    "message": "Pienennä painike (vain kuvake)"
+  },
+  "optionsMediaButtonVideo": {
+    "message": "Videosoitinten päällä"
+  },
+  "optionsMediaButtonAudio": {
+    "message": "Äänisoitinten päällä"
+  },
+  "optionsMediaButtonHideDRM": {
+    "message": "Ei painiketta DRM-suojattujen soitinten päällä"
+  },
+  "optionsMediaMinSeconds": {
+    "message": "Vain vähintään näin pitkälle medialle (sekunteina)"
+  },
+  "optionsMediaMinSecondsNote": {
+    "message": "0 näyttää sen kaiken pituisille. Lyhyet leikkeet, kuten esikatselut ja mainokset, eivät silloin saa painiketta. Media, jonka pituutta ei vielä tiedetä, saa sen aina."
+  },
+  "optionsMediaButtonNote": {
+    "message": "Painike tarjoaa soittimen tiedostoa, kun se on tavallinen verkkotiedosto. Paloina suoratoistavia soittimia ja DRM-suojattua mediaa ei voi ladata tällä tavalla (painike kertoo sen, ellei sitä ole kytketty niiltä pois yllä). Kunnioita kunkin sivuston käyttöehtoja. Yllä luetellut sivustot eivät myöskään saa painiketta."
+  },
+  "optionsSaved": {
+    "message": "Tallennettu."
+  },
+  "optionsSectionPrivacy": {
+    "message": "Mitä tämä laajennus lähettää ja minne"
+  },
+  "optionsPrivacyIntro": {
+    "message": "Kun käytät jotakin sen komennoista tai lataus otetaan haltuun, laajennus välittää nämä tämän Macin sovellukselle {APP_NAME} selaimen natiiviviestinnän (native messaging) kautta:"
+  },
+  "optionsPrivacyItemLink": {
+    "message": "linkin osoite, sen teksti sivulla sekä tiedoston nimi, koko ja tyyppi, kun selain tietää ne;"
+  },
+  "optionsPrivacyItemPage": {
+    "message": "sen sivun osoite ja otsikko, jolla linkki oli;"
+  },
+  "optionsPrivacyItemUserAgent": {
+    "message": "selaimesi user agent -merkkijono;"
+  },
+  "optionsPrivacyItemCookies": {
+    "message": "sivuston evästeet kyseiselle linkille, jos yllä oleva asetus on päällä."
+  },
+  "optionsPrivacyMedia": {
+    "message": "Jotta soitinpainike voi tarjota tiedostoja, laajennus pitää kirjaa välilehden toistamien ääni- ja videotiedostojen osoitteista. Lista pysyy selaimen muistissa kyseiselle välilehdelle, tyhjennetään, kun välilehti siirtyy toiselle sivulle, ja lähetetään vain, kun napsautat painiketta."
+  },
+  "optionsPrivacyNothingElse": {
+    "message": "Laajennus ei lähetä mitään verkon kautta eikä kenellekään muulle. Sovellus käyttää näitä vain latauspyyntöjen tekemiseen, ei koskaan tallenna evästeitä latauslistan mukana (keskeneräisen latauksen evästeet odottavat macOSin Avainnipussa, kunnes lataus valmistuu, ellet laita tätä pois päältä sovelluksen asetuksista), ja sivun osoitteesta tulee tiedoston ”Mistä”-tieto Finderissa. Laajennus lukee sivun linkit vain, kun valitset ”Lataa … linkit” -komennon."
+  },
+  "playerDownloadVideo": {
+    "message": "Lataa video"
+  },
+  "playerDownloadAudio": {
+    "message": "Lataa ääni"
+  },
+  "playerSending": {
+    "message": "Lähetetään…"
+  },
+  "playerSent": {
+    "message": "Lähetetty"
+  },
+  "playerNotSent": {
+    "message": "Ei lähetetty"
+  },
+  "playerNoAnswer": {
+    "message": "Lataustenhallinta ei vastannut."
+  },
+  "playerDRM": {
+    "message": "Tämän soittimen media on suojattu (DRM), joten sitä ei voi ladata."
+  },
+  "playerStreamsInPieces": {
+    "message": "Tämä soitin suoratoistaa median paloina. Käytä oikean painikkeen valikon kohtaa ”Lataa video tältä sivulta”."
+  },
+  "playerNoMediaYet": {
+    "message": "Tälle soittimelle ei ole vielä löytynyt mediatiedostoa. Aloita toisto ja yritä sitten uudelleen."
+  },
+  "playerFindOnPage": {
+    "message": "Etsi video tältä sivulta"
+  },
+  "playerDownloadCover": {
+    "message": "Lataa kansikuva"
+  },
+  "playerChooseQualityInApp": {
+    "message": "Valitse laatu sovelluksessa"
+  },
+  "playerChooseQualityInAppHost": {
+    "message": "Valitse laatu sovelluksessa · $HOST$",
+    "placeholders": {
+      "host": {
+        "content": "$1",
+        "example": "cdn.example.com"
+      }
+    }
+  },
+  "playerStreamDASH": {
+    "message": "Videosuoratoisto (DASH)"
+  },
+  "playerStreamHLS": {
+    "message": "Videosuoratoisto (HLS)"
+  },
+  "playerChooseInAppWithSizes": {
+    "message": "Valitse sovelluksessa, kokojen kanssa"
+  },
+  "sizeBytes": {
+    "message": "$SIZE$ tavua",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "512"
+      }
+    }
+  },
+  "sizeKB": {
+    "message": "$SIZE$ KB",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "640.5"
+      }
+    }
+  },
+  "sizeMB": {
+    "message": "$SIZE$ MB",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "12.3"
+      }
+    }
+  },
+  "sizeGB": {
+    "message": "$SIZE$ GB",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "1.4"
+      }
+    }
+  },
+  "qualityBest": {
+    "message": "Paras laatu"
+  },
+  "qualityHeight": {
+    "message": "$HEIGHT$p",
+    "placeholders": {
+      "height": {
+        "content": "$1",
+        "example": "720"
+      }
+    }
+  },
+  "qualityAudioOnly": {
+    "message": "Vain ääni"
+  },
+  "qualityOther": {
+    "message": "Muut laadut…"
+  },
+  "selectionDownloadLink": {
+    "message": "Lataa linkki sovelluksella {APP_NAME}"
+  },
+  "selectionDownloadLinks": {
+    "message": "Lataa linkit sovelluksella {APP_NAME} ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  }
+}

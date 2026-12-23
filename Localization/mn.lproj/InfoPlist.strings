@@ -1,0 +1,4 @@
+/* mn: Info.plist text. {APP_NAME} is filled in when the app is built. */
+
+"NSAppleEventsUsageDescription" = "Татаж авалт дуусахад та “Mac-ийг унтраах”-ыг сонговол {APP_NAME} таны Mac-ийг унтраахыг System Events-ээс хүснэ.";
+"Web Link" = "Вэб холбоос";

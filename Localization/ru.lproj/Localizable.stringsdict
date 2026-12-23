@@ -1,0 +1,1046 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>%@ downloaded in the last %lld hours (allowance: %lld MB).</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%2$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>За последние %2$lld часа загружено %1$@ (лимит: %3$lld МБ).</string>
+			<key>many</key>
+			<string>За последние %2$lld часов загружено %1$@ (лимит: %3$lld МБ).</string>
+			<key>one</key>
+			<string>За последний %2$lld час загружено %1$@ (лимит: %3$lld МБ).</string>
+			<key>other</key>
+			<string>За последние %2$lld часа загружено %1$@ (лимит: %3$lld МБ).</string>
+		</dict>
+	</dict>
+	<key>%@: %lld of %lld videos</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%3$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$@: %2$lld из %3$lld видео</string>
+			<key>many</key>
+			<string>%1$@: %2$lld из %3$lld видео</string>
+			<key>one</key>
+			<string>%1$@: %2$lld из %3$lld видео</string>
+			<key>other</key>
+			<string>%1$@: %2$lld из %3$lld видео</string>
+		</dict>
+	</dict>
+	<key>%lld Downloads Selected</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Выбрано %1$lld загрузки</string>
+			<key>many</key>
+			<string>Выбрано %1$lld загрузок</string>
+			<key>one</key>
+			<string>Выбрана %1$lld загрузка</string>
+			<key>other</key>
+			<string>Выбрано %1$lld загрузки</string>
+		</dict>
+	</dict>
+	<key>%lld connections</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$lld соединения</string>
+			<key>many</key>
+			<string>%1$lld соединений</string>
+			<key>one</key>
+			<string>%1$lld соединение</string>
+			<key>other</key>
+			<string>%1$lld соединения</string>
+		</dict>
+	</dict>
+	<key>%lld downloads</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$lld загрузки</string>
+			<key>many</key>
+			<string>%1$lld загрузок</string>
+			<key>one</key>
+			<string>%1$lld загрузка</string>
+			<key>other</key>
+			<string>%1$lld загрузки</string>
+		</dict>
+	</dict>
+	<key>%lld downloads aren't finished. What they downloaded so far is deleted.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Не завершены %1$lld загрузки. Уже загруженное удаляется.</string>
+			<key>many</key>
+			<string>Не завершено %1$lld загрузок. Уже загруженное удаляется.</string>
+			<key>one</key>
+			<string>Не завершена %1$lld загрузка. Уже загруженное удаляется.</string>
+			<key>other</key>
+			<string>Не завершено %1$lld загрузки. Уже загруженное удаляется.</string>
+		</dict>
+	</dict>
+	<key>%lld downloads failed.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Не удались %1$lld загрузки.</string>
+			<key>many</key>
+			<string>Не удалось %1$lld загрузок.</string>
+			<key>one</key>
+			<string>Не удалась %1$lld загрузка.</string>
+			<key>other</key>
+			<string>Не удалось %1$lld загрузки.</string>
+		</dict>
+	</dict>
+	<key>%lld duplicates hidden</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Скрыто %1$lld дубликата</string>
+			<key>many</key>
+			<string>Скрыто %1$lld дубликатов</string>
+			<key>one</key>
+			<string>Скрыт %1$lld дубликат</string>
+			<key>other</key>
+			<string>Скрыто %1$lld дубликата</string>
+		</dict>
+	</dict>
+	<key>%lld files</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$lld файла</string>
+			<key>many</key>
+			<string>%1$lld файлов</string>
+			<key>one</key>
+			<string>%1$lld файл</string>
+			<key>other</key>
+			<string>%1$lld файла</string>
+		</dict>
+	</dict>
+	<key>%lld files found</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Найдено %1$lld файла</string>
+			<key>many</key>
+			<string>Найдено %1$lld файлов</string>
+			<key>one</key>
+			<string>Найден %1$lld файл</string>
+			<key>other</key>
+			<string>Найдено %1$lld файла</string>
+		</dict>
+	</dict>
+	<key>%lld files, %@ unpacked</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$lld файла, распаковано %2$@</string>
+			<key>many</key>
+			<string>%1$lld файлов, распаковано %2$@</string>
+			<key>one</key>
+			<string>%1$lld файл, распаковано %2$@</string>
+			<key>other</key>
+			<string>%1$lld файла, распаковано %2$@</string>
+		</dict>
+	</dict>
+	<key>%lld files: %@ … %@</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$lld файла: %2$@ … %3$@</string>
+			<key>many</key>
+			<string>%1$lld файлов: %2$@ … %3$@</string>
+			<key>one</key>
+			<string>%1$lld файл: %2$@ … %3$@</string>
+			<key>other</key>
+			<string>%1$lld файла: %2$@ … %3$@</string>
+		</dict>
+	</dict>
+	<key>%lld leftover parts</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$lld оставшиеся части</string>
+			<key>many</key>
+			<string>%1$lld оставшихся частей</string>
+			<key>one</key>
+			<string>%1$lld оставшаяся часть</string>
+			<key>other</key>
+			<string>%1$lld оставшейся части</string>
+		</dict>
+	</dict>
+	<key>%lld levels on other sites</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$lld уровня на других сайтах</string>
+			<key>many</key>
+			<string>%1$lld уровней на других сайтах</string>
+			<key>one</key>
+			<string>%1$lld уровень на других сайтах</string>
+			<key>other</key>
+			<string>%1$lld уровня на других сайтах</string>
+		</dict>
+	</dict>
+	<key>%lld levels on this site</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$lld уровня на этом сайте</string>
+			<key>many</key>
+			<string>%1$lld уровней на этом сайте</string>
+			<key>one</key>
+			<string>%1$lld уровень на этом сайте</string>
+			<key>other</key>
+			<string>%1$lld уровня на этом сайте</string>
+		</dict>
+	</dict>
+	<key>%lld links from %@</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$lld ссылки с %2$@</string>
+			<key>many</key>
+			<string>%1$lld ссылок с %2$@</string>
+			<key>one</key>
+			<string>%1$lld ссылка с %2$@</string>
+			<key>other</key>
+			<string>%1$lld ссылки с %2$@</string>
+		</dict>
+	</dict>
+	<key>%lld links · level %lld</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$lld ссылки · уровень %2$lld</string>
+			<key>many</key>
+			<string>%1$lld ссылок · уровень %2$lld</string>
+			<key>one</key>
+			<string>%1$lld ссылка · уровень %2$lld</string>
+			<key>other</key>
+			<string>%1$lld ссылки · уровень %2$lld</string>
+		</dict>
+	</dict>
+	<key>%lld newer versions found, downloading</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Найдены %1$lld более новые версии, загрузка</string>
+			<key>many</key>
+			<string>Найдено %1$lld более новых версий, загрузка</string>
+			<key>one</key>
+			<string>Найдена %1$lld более новая версия, загрузка</string>
+			<key>other</key>
+			<string>Найдено %1$lld более новой версии, загрузка</string>
+		</dict>
+	</dict>
+	<key>%lld of %lld files</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%2$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$lld из %2$lld файлов</string>
+			<key>many</key>
+			<string>%1$lld из %2$lld файлов</string>
+			<key>one</key>
+			<string>%1$lld из %2$lld файла</string>
+			<key>other</key>
+			<string>%1$lld из %2$lld файла</string>
+		</dict>
+	</dict>
+	<key>%lld of %lld files have newer versions</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%2$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>У %1$lld из %2$lld файлов есть более новые версии</string>
+			<key>many</key>
+			<string>У %1$lld из %2$lld файлов есть более новые версии</string>
+			<key>one</key>
+			<string>У %1$lld из %2$lld файла есть более новые версии</string>
+			<key>other</key>
+			<string>У %1$lld из %2$lld файла есть более новые версии</string>
+		</dict>
+	</dict>
+	<key>%lld other downloads are still running or waiting and will stop.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Ещё %1$lld загрузки выполняются или ожидают и будут остановлены.</string>
+			<key>many</key>
+			<string>Ещё %1$lld загрузок выполняются или ожидают и будут остановлены.</string>
+			<key>one</key>
+			<string>Ещё %1$lld загрузка выполняется или ожидает и будет остановлена.</string>
+			<key>other</key>
+			<string>Ещё %1$lld загрузки выполняются или ожидают и будут остановлены.</string>
+		</dict>
+	</dict>
+	<key>%lld pages explored</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Обойдено %1$lld страницы</string>
+			<key>many</key>
+			<string>Обойдено %1$lld страниц</string>
+			<key>one</key>
+			<string>Обойдена %1$lld страница</string>
+			<key>other</key>
+			<string>Обойдено %1$lld страницы</string>
+		</dict>
+	</dict>
+	<key>%lld pages not opened</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Не открыто %1$lld страницы</string>
+			<key>many</key>
+			<string>Не открыто %1$lld страниц</string>
+			<key>one</key>
+			<string>Не открыта %1$lld страница</string>
+			<key>other</key>
+			<string>Не открыто %1$lld страницы</string>
+		</dict>
+	</dict>
+	<key>%lld percent</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$lld процента</string>
+			<key>many</key>
+			<string>%1$lld процентов</string>
+			<key>one</key>
+			<string>%1$lld процент</string>
+			<key>other</key>
+			<string>%1$lld процента</string>
+		</dict>
+	</dict>
+	<key>%lld videos</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$lld видео</string>
+			<key>many</key>
+			<string>%1$lld видео</string>
+			<key>one</key>
+			<string>%1$lld видео</string>
+			<key>other</key>
+			<string>%1$lld видео</string>
+		</dict>
+	</dict>
+	<key>Added %lld addresses to %@ without starting.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Добавлено %1$lld адреса в %2$@ без запуска.</string>
+			<key>many</key>
+			<string>Добавлено %1$lld адресов в %2$@ без запуска.</string>
+			<key>one</key>
+			<string>Добавлен %1$lld адрес в %2$@ без запуска.</string>
+			<key>other</key>
+			<string>Добавлено %1$lld адреса в %2$@ без запуска.</string>
+		</dict>
+	</dict>
+	<key>Added %lld downloads, paused</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Добавлено %1$lld загрузки, на паузе</string>
+			<key>many</key>
+			<string>Добавлено %1$lld загрузок, на паузе</string>
+			<key>one</key>
+			<string>Добавлена %1$lld загрузка, на паузе</string>
+			<key>other</key>
+			<string>Добавлено %1$lld загрузки, на паузе</string>
+		</dict>
+	</dict>
+	<key>Added %lld files to the list</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Добавлено %1$lld файла в список</string>
+			<key>many</key>
+			<string>Добавлено %1$lld файлов в список</string>
+			<key>one</key>
+			<string>Добавлен %1$lld файл в список</string>
+			<key>other</key>
+			<string>Добавлено %1$lld файла в список</string>
+		</dict>
+	</dict>
+	<key>All %lld files are up to date</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Все файлы (%1$lld) актуальны</string>
+			<key>many</key>
+			<string>Все файлы (%1$lld) актуальны</string>
+			<key>one</key>
+			<string>Все файлы (%1$lld) актуальны</string>
+			<key>other</key>
+			<string>Все файлы (%1$lld) актуальны</string>
+		</dict>
+	</dict>
+	<key>At most %lld addresses at once.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Не более %1$lld адресов за раз.</string>
+			<key>many</key>
+			<string>Не более %1$lld адресов за раз.</string>
+			<key>one</key>
+			<string>Не более %1$lld адреса за раз.</string>
+			<key>other</key>
+			<string>Не более %1$lld адреса за раз.</string>
+		</dict>
+	</dict>
+	<key>Download %lld Videos</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Загрузить %1$lld видео</string>
+			<key>many</key>
+			<string>Загрузить %1$lld видео</string>
+			<key>one</key>
+			<string>Загрузить %1$lld видео</string>
+			<key>other</key>
+			<string>Загрузить %1$lld видео</string>
+		</dict>
+	</dict>
+	<key>Download %lld files at a time</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Загружать %1$lld файла одновременно</string>
+			<key>many</key>
+			<string>Загружать %1$lld файлов одновременно</string>
+			<key>one</key>
+			<string>Загружать %1$lld файл одновременно</string>
+			<key>other</key>
+			<string>Загружать %1$lld файла одновременно</string>
+		</dict>
+	</dict>
+	<key>Download %lld videos of a playlist at a time</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Загружать %1$lld видео плейлиста одновременно</string>
+			<key>many</key>
+			<string>Загружать %1$lld видео плейлиста одновременно</string>
+			<key>one</key>
+			<string>Загружать %1$lld видео плейлиста одновременно</string>
+			<key>other</key>
+			<string>Загружать %1$lld видео плейлиста одновременно</string>
+		</dict>
+	</dict>
+	<key>Every %lld hours</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Каждые %1$lld часа</string>
+			<key>many</key>
+			<string>Каждые %1$lld часов</string>
+			<key>one</key>
+			<string>Каждый %1$lld час</string>
+			<key>other</key>
+			<string>Каждые %1$lld часа</string>
+		</dict>
+	</dict>
+	<key>Every %lld minutes</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Каждые %1$lld минуты</string>
+			<key>many</key>
+			<string>Каждые %1$lld минут</string>
+			<key>one</key>
+			<string>Каждую %1$lld минуту</string>
+			<key>other</key>
+			<string>Каждые %1$lld минуты</string>
+		</dict>
+	</dict>
+	<key>Explore %lld pages at a time</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Обходить %1$lld страницы одновременно</string>
+			<key>many</key>
+			<string>Обходить %1$lld страниц одновременно</string>
+			<key>one</key>
+			<string>Обходить %1$lld страницу одновременно</string>
+			<key>other</key>
+			<string>Обходить %1$lld страницы одновременно</string>
+		</dict>
+	</dict>
+	<key>In any %lld hours</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>За любые %1$lld часа</string>
+			<key>many</key>
+			<string>За любые %1$lld часов</string>
+			<key>one</key>
+			<string>За любой %1$lld час</string>
+			<key>other</key>
+			<string>За любые %1$lld часа</string>
+		</dict>
+	</dict>
+	<key>Its %lld downloads move to the Main queue. </key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Её %1$lld загрузки переместятся в основную очередь. </string>
+			<key>many</key>
+			<string>Её %1$lld загрузок переместятся в основную очередь. </string>
+			<key>one</key>
+			<string>Её %1$lld загрузка переместится в основную очередь. </string>
+			<key>other</key>
+			<string>Её %1$lld загрузки переместятся в основную очередь. </string>
+		</dict>
+	</dict>
+	<key>Pause the %lld files this project is downloading; resume them from the list</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Приостановить %1$lld файла, загружаемые этим проектом; возобновите их из списка</string>
+			<key>many</key>
+			<string>Приостановить %1$lld файлов, загружаемых этим проектом; возобновите их из списка</string>
+			<key>one</key>
+			<string>Приостановить %1$lld файл, загружаемый этим проектом; возобновите его из списка</string>
+			<key>other</key>
+			<string>Приостановить %1$lld файла, загружаемые этим проектом; возобновите их из списка</string>
+		</dict>
+	</dict>
+	<key>Remove %lld downloads from the list?</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Удалить %1$lld загрузки из списка?</string>
+			<key>many</key>
+			<string>Удалить %1$lld загрузок из списка?</string>
+			<key>one</key>
+			<string>Удалить %1$lld загрузку из списка?</string>
+			<key>other</key>
+			<string>Удалить %1$lld загрузки из списка?</string>
+		</dict>
+	</dict>
+	<key>Remove the playlist “%@” (%lld videos) from the list?</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%2$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Удалить плейлист «%1$@» (%2$lld видео) из списка?</string>
+			<key>many</key>
+			<string>Удалить плейлист «%1$@» (%2$lld видео) из списка?</string>
+			<key>one</key>
+			<string>Удалить плейлист «%1$@» (%2$lld видео) из списка?</string>
+			<key>other</key>
+			<string>Удалить плейлист «%1$@» (%2$lld видео) из списка?</string>
+		</dict>
+	</dict>
+	<key>Sent %lld addresses to %@.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Отправлено %1$lld адреса в %2$@.</string>
+			<key>many</key>
+			<string>Отправлено %1$lld адресов в %2$@.</string>
+			<key>one</key>
+			<string>Отправлен %1$lld адрес в %2$@.</string>
+			<key>other</key>
+			<string>Отправлено %1$lld адреса в %2$@.</string>
+		</dict>
+	</dict>
+	<key>Sent %lld addresses to %@; downloading.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Отправлено %1$lld адреса в %2$@; идёт загрузка.</string>
+			<key>many</key>
+			<string>Отправлено %1$lld адресов в %2$@; идёт загрузка.</string>
+			<key>one</key>
+			<string>Отправлен %1$lld адрес в %2$@; идёт загрузка.</string>
+			<key>other</key>
+			<string>Отправлено %1$lld адреса в %2$@; идёт загрузка.</string>
+		</dict>
+	</dict>
+	<key>Showing the first %lld of %lld pictures.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%2$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Показаны первые %1$lld из %2$lld изображений.</string>
+			<key>many</key>
+			<string>Показаны первые %1$lld из %2$lld изображений.</string>
+			<key>one</key>
+			<string>Показаны первые %1$lld из %2$lld изображения.</string>
+			<key>other</key>
+			<string>Показаны первые %1$lld из %2$lld изображения.</string>
+		</dict>
+	</dict>
+	<key>Sleep, shut down and quit wait %lld seconds, so you can cancel.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Сон, выключение и завершение ждут %1$lld секунды, чтобы вы могли отменить.</string>
+			<key>many</key>
+			<string>Сон, выключение и завершение ждут %1$lld секунд, чтобы вы могли отменить.</string>
+			<key>one</key>
+			<string>Сон, выключение и завершение ждут %1$lld секунду, чтобы вы могли отменить.</string>
+			<key>other</key>
+			<string>Сон, выключение и завершение ждут %1$lld секунды, чтобы вы могли отменить.</string>
+		</dict>
+	</dict>
+	<key>Start %lld Downloads</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Начать %1$lld загрузки</string>
+			<key>many</key>
+			<string>Начать %1$lld загрузок</string>
+			<key>one</key>
+			<string>Начать %1$lld загрузку</string>
+			<key>other</key>
+			<string>Начать %1$lld загрузки</string>
+		</dict>
+	</dict>
+	<key>The Mac wakes from sleep %lld minutes before each start. It can't start a Mac that is shut down.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Mac выходит из сна за %1$lld минуты до каждого запуска. Выключенный Mac он запустить не может.</string>
+			<key>many</key>
+			<string>Mac выходит из сна за %1$lld минут до каждого запуска. Выключенный Mac он запустить не может.</string>
+			<key>one</key>
+			<string>Mac выходит из сна за %1$lld минуту до каждого запуска. Выключенный Mac он запустить не может.</string>
+			<key>other</key>
+			<string>Mac выходит из сна за %1$lld минуты до каждого запуска. Выключенный Mac он запустить не может.</string>
+		</dict>
+	</dict>
+	<key>Try a failed download again: %lld times</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Повторять неудавшуюся загрузку: %1$lld раза</string>
+			<key>many</key>
+			<string>Повторять неудавшуюся загрузку: %1$lld раз</string>
+			<key>one</key>
+			<string>Повторять неудавшуюся загрузку: %1$lld раз</string>
+			<key>other</key>
+			<string>Повторять неудавшуюся загрузку: %1$lld раза</string>
+		</dict>
+	</dict>
+	<key>Up to %lld connections fetch different parts of the file at once.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>До %1$lld соединений загружают разные части файла одновременно.</string>
+			<key>many</key>
+			<string>До %1$lld соединений загружают разные части файла одновременно.</string>
+			<key>one</key>
+			<string>До %1$lld соединения загружают разные части файла одновременно.</string>
+			<key>other</key>
+			<string>До %1$lld соединения загружают разные части файла одновременно.</string>
+		</dict>
+	</dict>
+	<key>Used in the last %lld hours: %@.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>За последние %1$lld часа использовано: %2$@.</string>
+			<key>many</key>
+			<string>За последние %1$lld часов использовано: %2$@.</string>
+			<key>one</key>
+			<string>За последний %1$lld час использовано: %2$@.</string>
+			<key>other</key>
+			<string>За последние %1$lld часа использовано: %2$@.</string>
+		</dict>
+	</dict>
+	<key>Without a limit, a failed download goes to the end of the queue and is tried again every %lld seconds until it downloads. With a limit, the queue can finish and do what's set for when it's done.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Без ограничения неудавшаяся загрузка переходит в конец очереди и повторяется каждые %1$lld секунды, пока не загрузится. С ограничением очередь может завершиться и выполнить то, что задано на её завершение.</string>
+			<key>many</key>
+			<string>Без ограничения неудавшаяся загрузка переходит в конец очереди и повторяется каждые %1$lld секунд, пока не загрузится. С ограничением очередь может завершиться и выполнить то, что задано на её завершение.</string>
+			<key>one</key>
+			<string>Без ограничения неудавшаяся загрузка переходит в конец очереди и повторяется каждую %1$lld секунду, пока не загрузится. С ограничением очередь может завершиться и выполнить то, что задано на её завершение.</string>
+			<key>other</key>
+			<string>Без ограничения неудавшаяся загрузка переходит в конец очереди и повторяется каждые %1$lld секунды, пока не загрузится. С ограничением очередь может завершиться и выполнить то, что задано на её завершение.</string>
+		</dict>
+	</dict>
+	<key>You get %lld seconds to change your mind first.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>У вас есть %1$lld секунды, чтобы передумать.</string>
+			<key>many</key>
+			<string>У вас есть %1$lld секунд, чтобы передумать.</string>
+			<key>one</key>
+			<string>У вас есть %1$lld секунда, чтобы передумать.</string>
+			<key>other</key>
+			<string>У вас есть %1$lld секунды, чтобы передумать.</string>
+		</dict>
+	</dict>
+</dict>
+</plist>

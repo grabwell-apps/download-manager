@@ -1,0 +1,405 @@
+{
+  "extensionDescription": {
+    "message": "Отправляет ссылки и загрузки в {APP_NAME} на вашем Mac."
+  },
+  "menuDownloadLink": {
+    "message": "Загрузить ссылку с помощью {APP_NAME}"
+  },
+  "menuDownloadMedia": {
+    "message": "Загрузить медиа с помощью {APP_NAME}"
+  },
+  "menuDownloadSelectedLinks": {
+    "message": "Загрузить выбранные ссылки с помощью {APP_NAME}…"
+  },
+  "menuDownloadAllLinks": {
+    "message": "Загрузить все ссылки с помощью {APP_NAME}…"
+  },
+  "menuDownloadPageVideo": {
+    "message": "Загрузить видео на этой странице с помощью {APP_NAME}…"
+  },
+  "menuExploreSite": {
+    "message": "Обойти этот сайт с помощью загрузчика сайтов {APP_NAME}…"
+  },
+  "errorNoWebLinks": {
+    "message": "Веб-ссылки не найдены."
+  },
+  "errorNotWebLink": {
+    "message": "Это не веб-ссылка."
+  },
+  "errorNotWebPage": {
+    "message": "Это не веб-страница (http или https)."
+  },
+  "errorUnknown": {
+    "message": "Неизвестная ошибка"
+  },
+  "errorNoReply": {
+    "message": "{APP_NAME} не отвечает"
+  },
+  "badgeSent": {
+    "message": "✓"
+  },
+  "badgeError": {
+    "message": "!"
+  },
+  "popupChecking": {
+    "message": "Проверка…"
+  },
+  "popupConnected": {
+    "message": "Подключено к $APP$",
+    "placeholders": {
+      "app": {
+        "content": "$1",
+        "example": "Grabwell"
+      }
+    }
+  },
+  "popupConnectedVersion": {
+    "message": "Подключено к $APP$ $VERSION$",
+    "placeholders": {
+      "app": {
+        "content": "$1",
+        "example": "Grabwell"
+      },
+      "version": {
+        "content": "$2",
+        "example": "0.2.0"
+      }
+    }
+  },
+  "popupCannotReach": {
+    "message": "Не удаётся связаться с {APP_NAME}"
+  },
+  "popupHelpSafari": {
+    "message": "Откройте {APP_NAME} один раз и повторите попытку."
+  },
+  "popupHelpConnect": {
+    "message": "Откройте {APP_NAME}, выберите Настройки › Браузеры и нажмите «Подключить». До этого загрузки остаются в браузере."
+  },
+  "popupTakeOver": {
+    "message": "Перехватывать загрузки"
+  },
+  "popupTakeOverOnSite": {
+    "message": "Перехватывать на $SITE$",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "popupDownloadPageLinks": {
+    "message": "Загрузить ссылки на этой странице…"
+  },
+  "popupDownloadPageMedia": {
+    "message": "Загрузить медиа на этой странице…"
+  },
+  "popupExploreSite": {
+    "message": "Обойти этот сайт…"
+  },
+  "popupSkipNext": {
+    "message": "Оставить следующую загрузку браузеру"
+  },
+  "popupSkipNextDone": {
+    "message": "Следующая загрузка (в течение минуты) останется в браузере"
+  },
+  "popupSettings": {
+    "message": "Настройки"
+  },
+  "popupSending": {
+    "message": "Отправка…"
+  },
+  "popupLookingForMedia": {
+    "message": "Поиск медиа…"
+  },
+  "optionsPageTitle": {
+    "message": "Настройки расширения {APP_NAME}"
+  },
+  "optionsHeading": {
+    "message": "Расширение браузера {APP_NAME}"
+  },
+  "optionsIntro": {
+    "message": "Отправляет ссылки и загрузки из этого браузера в {APP_NAME} на вашем Mac."
+  },
+  "optionsSectionCapture": {
+    "message": "Перехват загрузок"
+  },
+  "optionsNoCaptureSafari": {
+    "message": "Safari не позволяет расширениям перехватывать свои загрузки. Чтобы отправить что-либо в {APP_NAME}, используйте контекстное меню, нажатие на ссылку с ⌥ или кнопку над проигрывателями видео."
+  },
+  "optionsCapture": {
+    "message": "Отправлять загрузки, начатые браузером, в {APP_NAME}"
+  },
+  "optionsFileTypes": {
+    "message": "Типы файлов"
+  },
+  "optionsFileTypesNote": {
+    "message": "Расширения файлов через пробел. Остальные файлы загружаются в браузере как обычно."
+  },
+  "optionsRestoreDefaultTypes": {
+    "message": "Восстановить стандартные типы"
+  },
+  "optionsMinSize": {
+    "message": "Минимальный размер для перехвата (КБ)"
+  },
+  "optionsMinSizeNote": {
+    "message": "0 — любой размер. Загрузки, размер которых браузеру ещё неизвестен, перехватываются всегда."
+  },
+  "optionsExcludedSites": {
+    "message": "Сайты и адреса-исключения"
+  },
+  "optionsExcludedSitesNote": {
+    "message": "По одному в строке. example.com включает и свои поддомены. Строка с * — шаблон адреса: https://example.org/files/* или *.example.net/*.zip (* означает что угодно)."
+  },
+  "optionsClearList": {
+    "message": "Очистить список"
+  },
+  "optionsCapturePrivate": {
+    "message": "Перехватывать загрузки и в частных окнах"
+  },
+  "optionsSendCookies": {
+    "message": "Отправлять cookie сайта с каждой ссылкой"
+  },
+  "optionsSectionClicks": {
+    "message": "Нажатие на ссылки"
+  },
+  "optionsForceKey": {
+    "message": "Удерживайте при нажатии на ссылку, чтобы отправить её в {APP_NAME}"
+  },
+  "keyOption": {
+    "message": "⌥ Option"
+  },
+  "keyOptionShift": {
+    "message": "⌥⇧ Option-Shift"
+  },
+  "keyControlOption": {
+    "message": "⌃⌥ Control-Option"
+  },
+  "keyNone": {
+    "message": "Без клавиши"
+  },
+  "optionsForceKeyNote": {
+    "message": "Отправляет ссылку независимо от типа файла, даже если браузер открыл бы её как страницу."
+  },
+  "optionsForceKeyHold": {
+    "message": "Удержание клавиши также отправляет следующую начавшуюся загрузку (для страниц вида «загрузка начнётся через несколько секунд»)"
+  },
+  "optionsForceKeySkipsPages": {
+    "message": "С клавишей ссылки на страницы, изображения и скрипты всё равно открывает браузер"
+  },
+  "optionsSkipKey": {
+    "message": "Удерживайте при нажатии на ссылку, чтобы загрузить её в браузере"
+  },
+  "optionsSelectionPanel": {
+    "message": "Предлагать загрузку ссылок в выделенном тексте"
+  },
+  "optionsSelectionPanelMini": {
+    "message": "Сделать эту кнопку маленькой (только значок)"
+  },
+  "optionsSelectionPanelSites": {
+    "message": "Только на этих сайтах"
+  },
+  "optionsSelectionPanelSitesPlaceholder": {
+    "message": "Все сайты"
+  },
+  "optionsSelectionPanelSitesNote": {
+    "message": "По одному в строке, как в списке выше. Если пусто — везде."
+  },
+  "optionsSectionMenu": {
+    "message": "Контекстное меню"
+  },
+  "optionsMenuLink": {
+    "message": "Загрузить ссылку"
+  },
+  "optionsMenuMedia": {
+    "message": "Загрузить медиа (изображения, видео, звук)"
+  },
+  "optionsMenuSelection": {
+    "message": "Загрузить выбранные ссылки"
+  },
+  "optionsMenuPage": {
+    "message": "Загрузить все ссылки (на странице)"
+  },
+  "optionsMenuPageVideo": {
+    "message": "Загрузить видео на этой странице"
+  },
+  "optionsMenuGrab": {
+    "message": "Обойти этот сайт с помощью загрузчика сайтов"
+  },
+  "optionsCookiesNote": {
+    "message": "Без cookie загрузки, для которых нужно войти на сайт, в приложении завершатся ошибкой. Для частных окон cookie никогда не отправляются."
+  },
+  "optionsSectionPlayers": {
+    "message": "Проигрыватели видео и звука"
+  },
+  "optionsMediaButton": {
+    "message": "Показывать кнопку загрузки над проигрывателями видео и звука"
+  },
+  "optionsMediaButtonMini": {
+    "message": "Сделать кнопку маленькой (только значок)"
+  },
+  "optionsMediaButtonVideo": {
+    "message": "Над проигрывателями видео"
+  },
+  "optionsMediaButtonAudio": {
+    "message": "Над проигрывателями звука"
+  },
+  "optionsMediaButtonHideDRM": {
+    "message": "Без кнопки над проигрывателями с защитой DRM"
+  },
+  "optionsMediaMinSeconds": {
+    "message": "Только для медиа не короче (секунд)"
+  },
+  "optionsMediaMinSecondsNote": {
+    "message": "0 — для любой длительности. Тогда короткие ролики, например превью и реклама, остаются без кнопки. Медиа, длительность которых ещё неизвестна, получают кнопку всегда."
+  },
+  "optionsMediaButtonNote": {
+    "message": "Кнопка предлагает файл проигрывателя, если это обычный веб-файл. Проигрыватели, передающие поток частями, и медиа с защитой DRM так загрузить нельзя (кнопка сообщает об этом, если для них она не отключена выше). Соблюдайте условия каждого сайта. Сайты из списка выше тоже остаются без кнопки."
+  },
+  "optionsSaved": {
+    "message": "Сохранено."
+  },
+  "optionsSectionPrivacy": {
+    "message": "Что и куда отправляет это расширение"
+  },
+  "optionsPrivacyIntro": {
+    "message": "Когда вы используете одну из его команд или загрузка перехватывается, расширение передаёт в {APP_NAME} на этом Mac через механизм native messaging браузера:"
+  },
+  "optionsPrivacyItemLink": {
+    "message": "адрес ссылки, её текст на странице, а также имя, размер и тип файла, если браузер их знает;"
+  },
+  "optionsPrivacyItemPage": {
+    "message": "адрес и заголовок страницы, на которой была ссылка;"
+  },
+  "optionsPrivacyItemUserAgent": {
+    "message": "строку user-agent вашего браузера;"
+  },
+  "optionsPrivacyItemCookies": {
+    "message": "cookie сайта для этой ссылки, если настройка выше включена."
+  },
+  "optionsPrivacyMedia": {
+    "message": "Чтобы предлагать файлы в кнопке проигрывателя, расширение запоминает адреса аудио- и видеофайлов, которые воспроизводит вкладка. Этот список хранится в памяти браузера для этой вкладки, очищается при переходе вкладки на другую страницу и отправляется только при нажатии кнопки."
+  },
+  "optionsPrivacyNothingElse": {
+    "message": "Оно ничего не отправляет по сети и никому другому. Приложение использует эти данные только для запросов на загрузку, никогда не сохраняет cookie в списке загрузок (cookie незавершённой загрузки ждут в Связке ключей macOS, пока она не завершится, если вы не отключите это в настройках приложения), а адрес страницы становится полем «Источник» файла в Finder. Расширение читает ссылки страницы, только когда вы выбираете команду «Загрузить … ссылки»."
+  },
+  "playerDownloadVideo": {
+    "message": "Загрузить видео"
+  },
+  "playerDownloadAudio": {
+    "message": "Загрузить звук"
+  },
+  "playerSending": {
+    "message": "Отправка…"
+  },
+  "playerSent": {
+    "message": "Отправлено"
+  },
+  "playerNotSent": {
+    "message": "Не отправлено"
+  },
+  "playerNoAnswer": {
+    "message": "Менеджер загрузок не ответил."
+  },
+  "playerDRM": {
+    "message": "Медиа этого проигрывателя защищены (DRM), поэтому их нельзя загрузить."
+  },
+  "playerStreamsInPieces": {
+    "message": "Этот проигрыватель передаёт медиа частями. Выберите «Загрузить видео на этой странице» в контекстном меню."
+  },
+  "playerNoMediaYet": {
+    "message": "Для этого проигрывателя ещё не найден медиафайл. Запустите воспроизведение и повторите попытку."
+  },
+  "playerFindOnPage": {
+    "message": "Найти видео на этой странице"
+  },
+  "playerDownloadCover": {
+    "message": "Загрузить обложку"
+  },
+  "playerChooseQualityInApp": {
+    "message": "Выбрать качество в приложении"
+  },
+  "playerChooseQualityInAppHost": {
+    "message": "Выбрать качество в приложении · $HOST$",
+    "placeholders": {
+      "host": {
+        "content": "$1",
+        "example": "cdn.example.com"
+      }
+    }
+  },
+  "playerStreamDASH": {
+    "message": "Видеопоток (DASH)"
+  },
+  "playerStreamHLS": {
+    "message": "Видеопоток (HLS)"
+  },
+  "playerChooseInAppWithSizes": {
+    "message": "Выбрать в приложении, с размерами"
+  },
+  "sizeBytes": {
+    "message": "$SIZE$ байт",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "512"
+      }
+    }
+  },
+  "sizeKB": {
+    "message": "$SIZE$ КБ",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "640.5"
+      }
+    }
+  },
+  "sizeMB": {
+    "message": "$SIZE$ МБ",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "12.3"
+      }
+    }
+  },
+  "sizeGB": {
+    "message": "$SIZE$ ГБ",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "1.4"
+      }
+    }
+  },
+  "qualityBest": {
+    "message": "Лучшее качество"
+  },
+  "qualityHeight": {
+    "message": "$HEIGHT$p",
+    "placeholders": {
+      "height": {
+        "content": "$1",
+        "example": "720"
+      }
+    }
+  },
+  "qualityAudioOnly": {
+    "message": "Только звук"
+  },
+  "qualityOther": {
+    "message": "Другое качество…"
+  },
+  "selectionDownloadLink": {
+    "message": "Загрузить ссылку с помощью {APP_NAME}"
+  },
+  "selectionDownloadLinks": {
+    "message": "Загрузить ссылки с помощью {APP_NAME} ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  }
+}

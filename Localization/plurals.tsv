@@ -1,0 +1,52 @@
+%lld leftover parts	%lld leftover part	%lld leftover parts
+Added %lld downloads, paused	Added %lld download, paused	Added %lld downloads, paused
+Its %lld downloads move to the Main queue. 	Its %lld download moves to the Main queue. 	Its %lld downloads move to the Main queue. 
+%lld of %lld files	%lld of %lld file	%lld of %lld files
+%lld videos	%lld video	%lld videos
+%@: %lld of %lld videos	%@: %lld of %lld video	%@: %lld of %lld videos
+%lld downloads failed.	%lld download failed.	%lld downloads failed.
+%lld newer versions found, downloading	%lld newer version found, downloading	%lld newer versions found, downloading
+Try a failed download again: %lld times	Try a failed download again: %lld time	Try a failed download again: %lld times
+%lld files, %@ unpacked	%lld file, %@ unpacked	%lld files, %@ unpacked
+%lld other downloads are still running or waiting and will stop.	%lld other download is still running or waiting and will stop.	%lld other downloads are still running or waiting and will stop.
+Remove the playlist “%@” (%lld videos) from the list?	Remove the playlist “%@” (%lld video) from the list?	Remove the playlist “%@” (%lld videos) from the list?
+%lld downloads aren't finished. What they downloaded so far is deleted.	One download isn't finished. What they downloaded so far is deleted.	%lld downloads aren't finished. What they downloaded so far is deleted.
+%lld levels on this site	%lld level on this site	%lld levels on this site
+%lld levels on other sites	%lld level on other sites	%lld levels on other sites
+Explore %lld pages at a time	Explore %lld page at a time	Explore %lld pages at a time
+Download %lld files at a time	Download %lld file at a time	Download %lld files at a time
+Download %lld videos of a playlist at a time	Download %lld video of a playlist at a time	Download %lld videos of a playlist at a time
+%lld pages explored	%lld page explored	%lld pages explored
+%lld files found	%lld file found	%lld files found
+%lld pages not opened	%lld page not opened	%lld pages not opened
+%lld duplicates hidden	%lld duplicate hidden	%lld duplicates hidden
+Pause the %lld files this project is downloading; resume them from the list	Pause the %lld file this project is downloading; resume them from the list	Pause the %lld files this project is downloading; resume them from the list
+Added %lld files to the list	Added %lld file to the list	Added %lld files to the list
+Every %lld hours	Every %lld hour	Every %lld hours
+%lld links · level %lld	%lld link · level %lld	%lld links · level %lld
+Download %lld Videos	Download %lld Video	Download %lld Videos
+%lld Downloads Selected	%lld Download Selected	%lld Downloads Selected
+Start %lld Downloads	Start %lld Download	Start %lld Downloads
+%lld files: %@ … %@	%lld file: %@ … %@	%lld files: %@ … %@
+%lld connections	%lld connection	%lld connections
+%lld links from %@	%lld link from %@	%lld links from %@
+%lld downloads	%lld download	%lld downloads
+%lld files	%lld file	%lld files
+%@ downloaded in the last %lld hours (allowance: %lld MB).	%1$@ downloaded in the last hour (allowance: %3$lld MB).	%@ downloaded in the last %lld hours (allowance: %lld MB).
+In any %lld hours	In any hour	In any %lld hours
+Used in the last %lld hours: %@.	Used in the last hour: %2$@.	Used in the last %lld hours: %@.
+Every %lld minutes	Every %lld minute	Every %lld minutes
+Remove %lld downloads from the list?	Remove %lld download from the list?	Remove %lld downloads from the list?
+Sleep, shut down and quit wait %lld seconds, so you can cancel.	Sleep, shut down and quit wait %lld second, so you can cancel.	Sleep, shut down and quit wait %lld seconds, so you can cancel.
+The Mac wakes from sleep %lld minutes before each start. It can't start a Mac that is shut down.	The Mac wakes from sleep %lld minute before each start. It can't start a Mac that is shut down.	The Mac wakes from sleep %lld minutes before each start. It can't start a Mac that is shut down.
+You get %lld seconds to change your mind first.	You get %lld second to change your mind first.	You get %lld seconds to change your mind first.
+Up to %lld connections fetch different parts of the file at once.	Up to %lld connection fetches different parts of the file at once.	Up to %lld connections fetch different parts of the file at once.
+%lld of %lld files have newer versions	%lld of %lld file has a newer version	%lld of %lld files have newer versions
+All %lld files are up to date	All %lld files are up to date	All %lld files are up to date
+Showing the first %lld of %lld pictures.	Showing the first %lld of %lld picture.	Showing the first %lld of %lld pictures.
+%lld percent	%lld percent	%lld percent
+Without a limit, a failed download goes to the end of the queue and is tried again every %lld seconds until it downloads. With a limit, the queue can finish and do what's set for when it's done.	Without a limit, a failed download goes to the end of the queue and is tried again every %lld second until it downloads. With a limit, the queue can finish and do what's set for when it's done.	Without a limit, a failed download goes to the end of the queue and is tried again every %lld seconds until it downloads. With a limit, the queue can finish and do what's set for when it's done.
+Sent %lld addresses to %@; downloading.	Sent %lld address to %@; downloading.	Sent %lld addresses to %@; downloading.
+Added %lld addresses to %@ without starting.	Added %lld address to %@ without starting.	Added %lld addresses to %@ without starting.
+Sent %lld addresses to %@.	Sent %lld address to %@.	Sent %lld addresses to %@.
+At most %lld addresses at once.	At most %lld address at once.	At most %lld addresses at once.

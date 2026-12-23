@@ -1,0 +1,4 @@
+/* sk: Info.plist text. {APP_NAME} is filled in when the app is built. */
+
+"NSAppleEventsUsageDescription" = "{APP_NAME} žiada aplikáciu System Events, aby vypla váš Mac, keď zvolíte „Vypnúť Mac“ pre okamih dokončenia sťahovania.";
+"Web Link" = "Webový odkaz";

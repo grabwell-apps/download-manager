@@ -1,0 +1,405 @@
+{
+  "extensionDescription": {
+    "message": "Saada lingid ja allalaadimised oma Maci rakendusse {APP_NAME}."
+  },
+  "menuDownloadLink": {
+    "message": "Laadi link alla rakendusega {APP_NAME}"
+  },
+  "menuDownloadMedia": {
+    "message": "Laadi meedia alla rakendusega {APP_NAME}"
+  },
+  "menuDownloadSelectedLinks": {
+    "message": "Laadi valitud lingid alla rakendusega {APP_NAME} …"
+  },
+  "menuDownloadAllLinks": {
+    "message": "Laadi kõik lingid alla rakendusega {APP_NAME} …"
+  },
+  "menuDownloadPageVideo": {
+    "message": "Laadi sellel lehel olev video alla rakendusega {APP_NAME} …"
+  },
+  "menuExploreSite": {
+    "message": "Uuri seda saiti rakenduse {APP_NAME} saidi allalaadijaga …"
+  },
+  "errorNoWebLinks": {
+    "message": "Veebilinke ei leitud."
+  },
+  "errorNotWebLink": {
+    "message": "See pole veebilink."
+  },
+  "errorNotWebPage": {
+    "message": "See leht ei ole veebileht (http või https)."
+  },
+  "errorUnknown": {
+    "message": "Tundmatu viga"
+  },
+  "errorNoReply": {
+    "message": "Rakendus {APP_NAME} ei vastanud"
+  },
+  "badgeSent": {
+    "message": "✓"
+  },
+  "badgeError": {
+    "message": "!"
+  },
+  "popupChecking": {
+    "message": "Kontrollin …"
+  },
+  "popupConnected": {
+    "message": "Ühendatud: $APP$",
+    "placeholders": {
+      "app": {
+        "content": "$1",
+        "example": "Grabwell"
+      }
+    }
+  },
+  "popupConnectedVersion": {
+    "message": "Ühendatud: $APP$ $VERSION$",
+    "placeholders": {
+      "app": {
+        "content": "$1",
+        "example": "Grabwell"
+      },
+      "version": {
+        "content": "$2",
+        "example": "0.2.0"
+      }
+    }
+  },
+  "popupCannotReach": {
+    "message": "Rakendusega {APP_NAME} ei saa ühendust"
+  },
+  "popupHelpSafari": {
+    "message": "Ava rakendus {APP_NAME} korra ja proovi siis uuesti."
+  },
+  "popupHelpConnect": {
+    "message": "Ava rakendus {APP_NAME}, vali Seaded › Brauserid ja klõpsa Ühenda. Seni jäävad allalaadimised brauserisse."
+  },
+  "popupTakeOver": {
+    "message": "Võta allalaadimised üle"
+  },
+  "popupTakeOverOnSite": {
+    "message": "Võta üle saidil $SITE$",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "popupDownloadPageLinks": {
+    "message": "Laadi selle lehe lingid alla …"
+  },
+  "popupDownloadPageMedia": {
+    "message": "Laadi selle lehe meedia alla …"
+  },
+  "popupExploreSite": {
+    "message": "Uuri seda saiti …"
+  },
+  "popupSkipNext": {
+    "message": "Lase brauseril järgmine allalaadimine ise teha"
+  },
+  "popupSkipNextDone": {
+    "message": "Järgmine allalaadimine (minuti jooksul) jääb brauserisse"
+  },
+  "popupSettings": {
+    "message": "Seaded"
+  },
+  "popupSending": {
+    "message": "Saadan …"
+  },
+  "popupLookingForMedia": {
+    "message": "Otsin meediat …"
+  },
+  "optionsPageTitle": {
+    "message": "{APP_NAME} – laiendi seaded"
+  },
+  "optionsHeading": {
+    "message": "{APP_NAME} – brauserilaiend"
+  },
+  "optionsIntro": {
+    "message": "Saadab lingid ja allalaadimised sellest brauserist sinu Maci rakendusse {APP_NAME}."
+  },
+  "optionsSectionCapture": {
+    "message": "Allalaadimiste ülevõtmine"
+  },
+  "optionsNoCaptureSafari": {
+    "message": "Safari ei luba laienditel oma allalaadimisi üle võtta. Kasuta paremklõpsumenüüd, ⌥-klõpsa linki või kasuta videoesitajate kohal olevat nuppu, et asju rakendusse {APP_NAME} saata."
+  },
+  "optionsCapture": {
+    "message": "Saada brauseri alustatud allalaadimised rakendusse {APP_NAME}"
+  },
+  "optionsFileTypes": {
+    "message": "Failitüübid"
+  },
+  "optionsFileTypesNote": {
+    "message": "Faililaiendid tühikutega eraldatult. Muud failid laaditakse brauseris alla nagu tavaliselt."
+  },
+  "optionsRestoreDefaultTypes": {
+    "message": "Taasta vaikimisi tüübid"
+  },
+  "optionsMinSize": {
+    "message": "Väikseim ülevõetav suurus (KB)"
+  },
+  "optionsMinSizeNote": {
+    "message": "0 võtab üle iga suuruse. Allalaadimised, mille suurust brauser veel ei tea, võetakse alati üle."
+  },
+  "optionsExcludedSites": {
+    "message": "Saidid ja aadressid, mida mitte puutuda"
+  },
+  "optionsExcludedSitesNote": {
+    "message": "Üks rea kohta. example.com hõlmab ka oma alamdomeene. *-ga rida on aadressimuster: https://example.org/files/* või *.example.net/*.zip (* tähendab ükskõik mida)."
+  },
+  "optionsClearList": {
+    "message": "Tühjenda loend"
+  },
+  "optionsCapturePrivate": {
+    "message": "Võta allalaadimised üle ka privaatakendes"
+  },
+  "optionsSendCookies": {
+    "message": "Saada iga lingiga kaasa saidi küpsised"
+  },
+  "optionsSectionClicks": {
+    "message": "Linkidel klõpsamine"
+  },
+  "optionsForceKey": {
+    "message": "Hoia lingil klõpsamise ajal all, et saata see rakendusse {APP_NAME}"
+  },
+  "keyOption": {
+    "message": "⌥ Option"
+  },
+  "keyOptionShift": {
+    "message": "⌥⇧ Option-Shift"
+  },
+  "keyControlOption": {
+    "message": "⌃⌥ Control-Option"
+  },
+  "keyNone": {
+    "message": "Klahvi pole"
+  },
+  "optionsForceKeyNote": {
+    "message": "Saadab lingi olenemata failitüübist, isegi kui brauser avaks selle lehena."
+  },
+  "optionsForceKeyHold": {
+    "message": "Klahvi all hoidmine saadab ka järgmise alustatava allalaadimise (lehtedel, kus „allalaadimine algab mõne sekundi pärast“)"
+  },
+  "optionsForceKeySkipsPages": {
+    "message": "Klahv jätab lingid lehtedele, piltidele ja skriptidele brauserile"
+  },
+  "optionsSkipKey": {
+    "message": "Hoia lingil klõpsamise ajal all, et brauser selle alla laadiks"
+  },
+  "optionsSelectionPanel": {
+    "message": "Paku valitud tekstis olevate linkide allalaadimist"
+  },
+  "optionsSelectionPanelMini": {
+    "message": "Tee see nupp väikseks (ainult ikoon)"
+  },
+  "optionsSelectionPanelSites": {
+    "message": "Ainult nendel saitidel"
+  },
+  "optionsSelectionPanelSitesPlaceholder": {
+    "message": "Kõik saidid"
+  },
+  "optionsSelectionPanelSitesNote": {
+    "message": "Üks rea kohta, nagu ülal olevas loendis. Tühjana pakutakse seda kõikjal."
+  },
+  "optionsSectionMenu": {
+    "message": "Paremklõpsumenüü"
+  },
+  "optionsMenuLink": {
+    "message": "Laadi link alla"
+  },
+  "optionsMenuMedia": {
+    "message": "Laadi meedia alla (pildid, video, heli)"
+  },
+  "optionsMenuSelection": {
+    "message": "Laadi valitud lingid alla"
+  },
+  "optionsMenuPage": {
+    "message": "Laadi kõik lingid alla (lehel)"
+  },
+  "optionsMenuPageVideo": {
+    "message": "Laadi sellel lehel olev video alla"
+  },
+  "optionsMenuGrab": {
+    "message": "Uuri seda saiti saidi allalaadijaga"
+  },
+  "optionsCookiesNote": {
+    "message": "Ilma küpsisteta ebaõnnestuvad rakenduses allalaadimised, mille jaoks pead saidile sisse logitud olema. Privaatakende küpsiseid ei saadeta kunagi."
+  },
+  "optionsSectionPlayers": {
+    "message": "Video- ja heliesitajad"
+  },
+  "optionsMediaButton": {
+    "message": "Näita video- ja heliesitajate kohal allalaadimisnuppu"
+  },
+  "optionsMediaButtonMini": {
+    "message": "Tee nupp väikseks (ainult ikoon)"
+  },
+  "optionsMediaButtonVideo": {
+    "message": "Videoesitajate kohal"
+  },
+  "optionsMediaButtonAudio": {
+    "message": "Heliesitajate kohal"
+  },
+  "optionsMediaButtonHideDRM": {
+    "message": "DRM-kaitsega esitajate kohal nuppu pole"
+  },
+  "optionsMediaMinSeconds": {
+    "message": "Ainult vähemalt nii pika meedia puhul (sekundites)"
+  },
+  "optionsMediaMinSecondsNote": {
+    "message": "0 näitab seda iga pikkuse puhul. Lühikesed klipid, näiteks eelvaated ja reklaamid, jäävad siis nuputa. Meedia, mille pikkus pole veel teada, saab nupu alati."
+  },
+  "optionsMediaButtonNote": {
+    "message": "Nupp pakub esitaja faili, kui see on tavaline veebifail. Tükkidena voogedastavaid esitajaid ja DRM-kaitsega meediat ei saa nii alla laadida (nupp ütleb seda, kui see pole nende jaoks ülal välja lülitatud). Palun austa iga saidi tingimusi. Ülal loetletud saidid ei saa samuti nuppu."
+  },
+  "optionsSaved": {
+    "message": "Salvestatud."
+  },
+  "optionsSectionPrivacy": {
+    "message": "Mida see laiend saadab ja kuhu"
+  },
+  "optionsPrivacyIntro": {
+    "message": "Kui kasutad mõnda selle käsku või kui allalaadimine võetakse üle, edastab laiend brauseri natiivse sõnumside kaudu selle Maci rakendusele {APP_NAME} järgmised andmed:"
+  },
+  "optionsPrivacyItemLink": {
+    "message": "lingi aadressi, selle teksti lehel ning faili nime, suuruse ja tüübi, kui brauser neid teab;"
+  },
+  "optionsPrivacyItemPage": {
+    "message": "selle lehe aadressi ja pealkirja, millel link oli;"
+  },
+  "optionsPrivacyItemUserAgent": {
+    "message": "sinu brauseri user-agent-stringi;"
+  },
+  "optionsPrivacyItemCookies": {
+    "message": "saidi küpsised selle lingi jaoks, kui ülal olev seade on sisse lülitatud."
+  },
+  "optionsPrivacyMedia": {
+    "message": "Et esitaja nupus faile pakkuda, jätab laiend meelde helifailide ja videofailide aadressid, mida vaheleht esitab. See loend jääb selle vahelehe jaoks brauseri mällu, tühjendatakse, kui vaheleht liigub teisele lehele, ja saadetakse ainult siis, kui klõpsad nuppu."
+  },
+  "optionsPrivacyNothingElse": {
+    "message": "Laiend ei saada midagi üle võrgu ega kellelegi teisele. Rakendus kasutab neid ainult allalaadimispäringute tegemiseks, ei salvesta kunagi küpsiseid koos allalaadimiste loendiga (lõpetamata allalaadimise küpsised ootavad macOS-i võtmehoidjas, kuni see lõpeb, kui sa seda rakenduse seadetes välja ei lülita) ja lehe aadressist saab Finderis faili „Päritolu“. Laiend loeb lehe linke ainult siis, kui valid käsu „Laadi … lingid alla“."
+  },
+  "playerDownloadVideo": {
+    "message": "Laadi video alla"
+  },
+  "playerDownloadAudio": {
+    "message": "Laadi heli alla"
+  },
+  "playerSending": {
+    "message": "Saadan …"
+  },
+  "playerSent": {
+    "message": "Saadetud"
+  },
+  "playerNotSent": {
+    "message": "Ei saadetud"
+  },
+  "playerNoAnswer": {
+    "message": "Allalaadimishaldur ei vastanud."
+  },
+  "playerDRM": {
+    "message": "Selle esitaja meedia on kaitstud (DRM), seega ei saa seda alla laadida."
+  },
+  "playerStreamsInPieces": {
+    "message": "See esitaja voogedastab meediat tükkidena. Kasuta paremklõpsumenüüst käsku „Laadi sellel lehel olev video alla“."
+  },
+  "playerNoMediaYet": {
+    "message": "Selle esitaja jaoks pole veel meediafaili leitud. Alusta esitamist ja proovi siis uuesti."
+  },
+  "playerFindOnPage": {
+    "message": "Leia sellelt lehelt video"
+  },
+  "playerDownloadCover": {
+    "message": "Laadi kaanepilt alla"
+  },
+  "playerChooseQualityInApp": {
+    "message": "Vali kvaliteet rakenduses"
+  },
+  "playerChooseQualityInAppHost": {
+    "message": "Vali kvaliteet rakenduses · $HOST$",
+    "placeholders": {
+      "host": {
+        "content": "$1",
+        "example": "cdn.example.com"
+      }
+    }
+  },
+  "playerStreamDASH": {
+    "message": "Videovoog (DASH)"
+  },
+  "playerStreamHLS": {
+    "message": "Videovoog (HLS)"
+  },
+  "playerChooseInAppWithSizes": {
+    "message": "Vali rakenduses, koos suurustega"
+  },
+  "sizeBytes": {
+    "message": "$SIZE$ baiti",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "512"
+      }
+    }
+  },
+  "sizeKB": {
+    "message": "$SIZE$ KB",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "640.5"
+      }
+    }
+  },
+  "sizeMB": {
+    "message": "$SIZE$ MB",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "12.3"
+      }
+    }
+  },
+  "sizeGB": {
+    "message": "$SIZE$ GB",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "1.4"
+      }
+    }
+  },
+  "qualityBest": {
+    "message": "Parim kvaliteet"
+  },
+  "qualityHeight": {
+    "message": "$HEIGHT$p",
+    "placeholders": {
+      "height": {
+        "content": "$1",
+        "example": "720"
+      }
+    }
+  },
+  "qualityAudioOnly": {
+    "message": "Ainult heli"
+  },
+  "qualityOther": {
+    "message": "Muud kvaliteedid …"
+  },
+  "selectionDownloadLink": {
+    "message": "Laadi link alla rakendusega {APP_NAME}"
+  },
+  "selectionDownloadLinks": {
+    "message": "Laadi lingid alla rakendusega {APP_NAME} ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  }
+}

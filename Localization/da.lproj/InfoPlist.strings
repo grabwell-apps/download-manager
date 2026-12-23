@@ -1,0 +1,4 @@
+/* da: Info.plist text. {APP_NAME} is filled in when the app is built. */
+
+"NSAppleEventsUsageDescription" = "{APP_NAME} beder System Events om at slukke din Mac, når du vælger „Sluk Mac'en“ til, når downloads er færdige.";
+"Web Link" = "Weblink";

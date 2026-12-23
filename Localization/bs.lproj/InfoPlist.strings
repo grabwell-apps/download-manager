@@ -1,0 +1,4 @@
+/* bs: Info.plist text. {APP_NAME} is filled in when the app is built. */
+
+"NSAppleEventsUsageDescription" = "{APP_NAME} traži od System Events da isključi vaš Mac kad odaberete „Isključi Mac“ za trenutak kad preuzimanja završe.";
+"Web Link" = "Web link";

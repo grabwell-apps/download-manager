@@ -1,0 +1,405 @@
+{
+  "extensionDescription": {
+    "message": "将链接和下载发送到你 Mac 上的 {APP_NAME}。"
+  },
+  "menuDownloadLink": {
+    "message": "使用 {APP_NAME} 下载链接"
+  },
+  "menuDownloadMedia": {
+    "message": "使用 {APP_NAME} 下载媒体"
+  },
+  "menuDownloadSelectedLinks": {
+    "message": "使用 {APP_NAME} 下载所选链接…"
+  },
+  "menuDownloadAllLinks": {
+    "message": "使用 {APP_NAME} 下载所有链接…"
+  },
+  "menuDownloadPageVideo": {
+    "message": "使用 {APP_NAME} 下载此页面上的视频…"
+  },
+  "menuExploreSite": {
+    "message": "使用 {APP_NAME} 的网站抓取器探索此网站…"
+  },
+  "errorNoWebLinks": {
+    "message": "未找到网页链接。"
+  },
+  "errorNotWebLink": {
+    "message": "这不是网页链接。"
+  },
+  "errorNotWebPage": {
+    "message": "此页面不是网页（http 或 https）。"
+  },
+  "errorUnknown": {
+    "message": "未知错误"
+  },
+  "errorNoReply": {
+    "message": "{APP_NAME} 没有回应"
+  },
+  "badgeSent": {
+    "message": "✓"
+  },
+  "badgeError": {
+    "message": "!"
+  },
+  "popupChecking": {
+    "message": "正在检查…"
+  },
+  "popupConnected": {
+    "message": "已连接到 $APP$",
+    "placeholders": {
+      "app": {
+        "content": "$1",
+        "example": "Grabwell"
+      }
+    }
+  },
+  "popupConnectedVersion": {
+    "message": "已连接到 $APP$ $VERSION$",
+    "placeholders": {
+      "app": {
+        "content": "$1",
+        "example": "Grabwell"
+      },
+      "version": {
+        "content": "$2",
+        "example": "0.2.0"
+      }
+    }
+  },
+  "popupCannotReach": {
+    "message": "无法连接 {APP_NAME}"
+  },
+  "popupHelpSafari": {
+    "message": "请先打开一次 {APP_NAME}，然后重试。"
+  },
+  "popupHelpConnect": {
+    "message": "请打开 {APP_NAME}，选取“设置 › 浏览器”，然后点按“连接”。在此之前，下载会留在浏览器中。"
+  },
+  "popupTakeOver": {
+    "message": "接管下载"
+  },
+  "popupTakeOverOnSite": {
+    "message": "在 $SITE$ 上接管",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "popupDownloadPageLinks": {
+    "message": "下载此页面上的链接…"
+  },
+  "popupDownloadPageMedia": {
+    "message": "下载此页面上的媒体…"
+  },
+  "popupExploreSite": {
+    "message": "探索此网站…"
+  },
+  "popupSkipNext": {
+    "message": "让浏览器处理下一个下载"
+  },
+  "popupSkipNextDone": {
+    "message": "下一个下载（一分钟内）将留在浏览器中"
+  },
+  "popupSettings": {
+    "message": "设置"
+  },
+  "popupSending": {
+    "message": "正在发送…"
+  },
+  "popupLookingForMedia": {
+    "message": "正在查找媒体…"
+  },
+  "optionsPageTitle": {
+    "message": "{APP_NAME} 扩展设置"
+  },
+  "optionsHeading": {
+    "message": "{APP_NAME} 浏览器扩展"
+  },
+  "optionsIntro": {
+    "message": "将此浏览器中的链接和下载发送到你 Mac 上的 {APP_NAME}。"
+  },
+  "optionsSectionCapture": {
+    "message": "接管下载"
+  },
+  "optionsNoCaptureSafari": {
+    "message": "Safari 不允许扩展接管其下载。请使用右键菜单、按住 ⌥ 点按链接，或使用视频播放器上方的按钮，将内容发送到 {APP_NAME}。"
+  },
+  "optionsCapture": {
+    "message": "将浏览器开始的下载发送到 {APP_NAME}"
+  },
+  "optionsFileTypes": {
+    "message": "文件类型"
+  },
+  "optionsFileTypesNote": {
+    "message": "扩展名以空格分隔。其他文件照常在浏览器中下载。"
+  },
+  "optionsRestoreDefaultTypes": {
+    "message": "恢复默认类型"
+  },
+  "optionsMinSize": {
+    "message": "接管的最小大小（KB）"
+  },
+  "optionsMinSizeNote": {
+    "message": "0 表示接管任何大小。浏览器尚不知道大小的下载始终会被接管。"
+  },
+  "optionsExcludedSites": {
+    "message": "不接管的网站和地址"
+  },
+  "optionsExcludedSitesNote": {
+    "message": "每行一个。example.com 也包括其子域名。带 * 的行是地址模式：https://example.org/files/* 或 *.example.net/*.zip（* 代表任意内容）。"
+  },
+  "optionsClearList": {
+    "message": "清除列表"
+  },
+  "optionsCapturePrivate": {
+    "message": "也接管无痕窗口中的下载"
+  },
+  "optionsSendCookies": {
+    "message": "随每个链接发送网站的 Cookie"
+  },
+  "optionsSectionClicks": {
+    "message": "点按链接"
+  },
+  "optionsForceKey": {
+    "message": "按住此键点按链接即可发送到 {APP_NAME}"
+  },
+  "keyOption": {
+    "message": "⌥ Option"
+  },
+  "keyOptionShift": {
+    "message": "⌥⇧ Option-Shift"
+  },
+  "keyControlOption": {
+    "message": "⌃⌥ Control-Option"
+  },
+  "keyNone": {
+    "message": "无"
+  },
+  "optionsForceKeyNote": {
+    "message": "无论文件类型如何都会发送链接，即使此浏览器会将其作为页面打开。"
+  },
+  "optionsForceKeyHold": {
+    "message": "按住此键时，也会发送下一个开始的下载（适用于“你的下载将在几秒后开始”这类页面）"
+  },
+  "optionsForceKeySkipsPages": {
+    "message": "按住此键时，指向页面、图片和脚本的链接仍交给浏览器"
+  },
+  "optionsSkipKey": {
+    "message": "按住此键点按链接即可让浏览器下载"
+  },
+  "optionsSelectionPanel": {
+    "message": "提供下载所选文本中的链接"
+  },
+  "optionsSelectionPanelMini": {
+    "message": "将该按钮缩小（仅显示图标）"
+  },
+  "optionsSelectionPanelSites": {
+    "message": "仅在这些网站上"
+  },
+  "optionsSelectionPanelSitesPlaceholder": {
+    "message": "所有网站"
+  },
+  "optionsSelectionPanelSitesNote": {
+    "message": "每行一个，与上面的列表相同。留空则在所有网站上提供。"
+  },
+  "optionsSectionMenu": {
+    "message": "右键菜单"
+  },
+  "optionsMenuLink": {
+    "message": "下载链接"
+  },
+  "optionsMenuMedia": {
+    "message": "下载媒体（图片、视频、音频）"
+  },
+  "optionsMenuSelection": {
+    "message": "下载所选链接"
+  },
+  "optionsMenuPage": {
+    "message": "下载所有链接（页面上）"
+  },
+  "optionsMenuPageVideo": {
+    "message": "下载此页面上的视频"
+  },
+  "optionsMenuGrab": {
+    "message": "使用网站抓取器探索此网站"
+  },
+  "optionsCookiesNote": {
+    "message": "没有 Cookie 时，需要登录网站的下载会在 App 中失败。无痕窗口的 Cookie 绝不会发送。"
+  },
+  "optionsSectionPlayers": {
+    "message": "视频和音频播放器"
+  },
+  "optionsMediaButton": {
+    "message": "在视频和音频播放器上方显示下载按钮"
+  },
+  "optionsMediaButtonMini": {
+    "message": "将按钮缩小（仅显示图标）"
+  },
+  "optionsMediaButtonVideo": {
+    "message": "在视频播放器上方"
+  },
+  "optionsMediaButtonAudio": {
+    "message": "在音频播放器上方"
+  },
+  "optionsMediaButtonHideDRM": {
+    "message": "受 DRM 保护的播放器上不显示按钮"
+  },
+  "optionsMediaMinSeconds": {
+    "message": "仅用于至少这么长的媒体（秒）"
+  },
+  "optionsMediaMinSecondsNote": {
+    "message": "0 表示任何长度都显示。大于 0 时，预览和广告等短片段不会显示按钮。尚不知道长度的媒体始终会显示按钮。"
+  },
+  "optionsMediaButtonNote": {
+    "message": "当播放器的文件是普通网页文件时，按钮会提供该文件。分段流式传输的播放器和受 DRM 保护的媒体无法用这种方式下载（按钮会说明这一点，除非你在上面为它们关闭了按钮）。请遵守各网站的条款。上面列出的网站也不会显示按钮。"
+  },
+  "optionsSaved": {
+    "message": "已存储。"
+  },
+  "optionsSectionPrivacy": {
+    "message": "此扩展发送什么内容，发送到哪里"
+  },
+  "optionsPrivacyIntro": {
+    "message": "当你使用其中一个命令，或下载被接管时，扩展会通过浏览器的原生消息传递，将以下内容传给此 Mac 上的 {APP_NAME}："
+  },
+  "optionsPrivacyItemLink": {
+    "message": "链接的地址、它在页面上的文字，以及浏览器知道时文件的名称、大小和类型；"
+  },
+  "optionsPrivacyItemPage": {
+    "message": "链接所在页面的地址和标题；"
+  },
+  "optionsPrivacyItemUserAgent": {
+    "message": "你的浏览器的用户代理字符串；"
+  },
+  "optionsPrivacyItemCookies": {
+    "message": "如果上面的设置已开启，还包括该链接对应的网站 Cookie。"
+  },
+  "optionsPrivacyMedia": {
+    "message": "为了在播放器按钮中提供文件，扩展会记下标签页播放的音频和视频文件的地址。该列表仅保存在浏览器中该标签页的内存里，标签页转到其他页面时会被清除，并且只有在你点按按钮时才会发送。"
+  },
+  "optionsPrivacyNothingElse": {
+    "message": "它不会通过网络发送任何内容，也不会发送给任何其他人。App 仅用这些信息发出下载请求，从不将 Cookie 与下载列表一起保存（未完成下载的 Cookie 会保存在 macOS 钥匙串中，直到下载完成，除非你在 App 的设置中关闭此功能），页面地址会成为该文件在访达中的“来源”。只有在你选取“下载…链接”类命令时，扩展才会读取页面的链接。"
+  },
+  "playerDownloadVideo": {
+    "message": "下载视频"
+  },
+  "playerDownloadAudio": {
+    "message": "下载音频"
+  },
+  "playerSending": {
+    "message": "正在发送…"
+  },
+  "playerSent": {
+    "message": "已发送"
+  },
+  "playerNotSent": {
+    "message": "未发送"
+  },
+  "playerNoAnswer": {
+    "message": "下载管理器没有回应。"
+  },
+  "playerDRM": {
+    "message": "此播放器的媒体受保护（DRM），因此无法下载。"
+  },
+  "playerStreamsInPieces": {
+    "message": "此播放器以分段方式流式传输媒体。请使用右键菜单中的“下载此页面上的视频”。"
+  },
+  "playerNoMediaYet": {
+    "message": "尚未找到此播放器的媒体文件。请先开始播放，然后重试。"
+  },
+  "playerFindOnPage": {
+    "message": "在此页面上查找视频"
+  },
+  "playerDownloadCover": {
+    "message": "下载封面图片"
+  },
+  "playerChooseQualityInApp": {
+    "message": "在 App 中选取质量"
+  },
+  "playerChooseQualityInAppHost": {
+    "message": "在 App 中选取质量 · $HOST$",
+    "placeholders": {
+      "host": {
+        "content": "$1",
+        "example": "cdn.example.com"
+      }
+    }
+  },
+  "playerStreamDASH": {
+    "message": "视频流（DASH）"
+  },
+  "playerStreamHLS": {
+    "message": "视频流（HLS）"
+  },
+  "playerChooseInAppWithSizes": {
+    "message": "在 App 中选取，显示大小"
+  },
+  "sizeBytes": {
+    "message": "$SIZE$ 字节",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "512"
+      }
+    }
+  },
+  "sizeKB": {
+    "message": "$SIZE$ KB",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "640.5"
+      }
+    }
+  },
+  "sizeMB": {
+    "message": "$SIZE$ MB",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "12.3"
+      }
+    }
+  },
+  "sizeGB": {
+    "message": "$SIZE$ GB",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "1.4"
+      }
+    }
+  },
+  "qualityBest": {
+    "message": "最佳质量"
+  },
+  "qualityHeight": {
+    "message": "$HEIGHT$p",
+    "placeholders": {
+      "height": {
+        "content": "$1",
+        "example": "720"
+      }
+    }
+  },
+  "qualityAudioOnly": {
+    "message": "仅音频"
+  },
+  "qualityOther": {
+    "message": "其他质量…"
+  },
+  "selectionDownloadLink": {
+    "message": "使用 {APP_NAME} 下载链接"
+  },
+  "selectionDownloadLinks": {
+    "message": "使用 {APP_NAME} 下载链接（$COUNT$）",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  }
+}

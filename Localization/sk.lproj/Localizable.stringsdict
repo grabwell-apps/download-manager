@@ -1,0 +1,1046 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>%@ downloaded in the last %lld hours (allowance: %lld MB).</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%2$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$@ stiahnutých za posledné %2$lld hodiny (limit: %3$lld MB).</string>
+			<key>many</key>
+			<string>%1$@ stiahnutých za posledných %2$lld hodín (limit: %3$lld MB).</string>
+			<key>one</key>
+			<string>%1$@ stiahnutých za poslednú hodinu (limit: %3$lld MB).</string>
+			<key>other</key>
+			<string>%1$@ stiahnutých za posledných %2$lld hodín (limit: %3$lld MB).</string>
+		</dict>
+	</dict>
+	<key>%@: %lld of %lld videos</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%3$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$@: %2$lld z %3$lld videí</string>
+			<key>many</key>
+			<string>%1$@: %2$lld z %3$lld videí</string>
+			<key>one</key>
+			<string>%1$@: %2$lld z %3$lld videa</string>
+			<key>other</key>
+			<string>%1$@: %2$lld z %3$lld videí</string>
+		</dict>
+	</dict>
+	<key>%lld Downloads Selected</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Vybrané %1$lld sťahovania</string>
+			<key>many</key>
+			<string>Vybraných %1$lld sťahovaní</string>
+			<key>one</key>
+			<string>Vybrané %1$lld sťahovanie</string>
+			<key>other</key>
+			<string>Vybraných %1$lld sťahovaní</string>
+		</dict>
+	</dict>
+	<key>%lld connections</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$lld pripojenia</string>
+			<key>many</key>
+			<string>%1$lld pripojení</string>
+			<key>one</key>
+			<string>%1$lld pripojenie</string>
+			<key>other</key>
+			<string>%1$lld pripojení</string>
+		</dict>
+	</dict>
+	<key>%lld downloads</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$lld sťahovania</string>
+			<key>many</key>
+			<string>%1$lld sťahovaní</string>
+			<key>one</key>
+			<string>%1$lld sťahovanie</string>
+			<key>other</key>
+			<string>%1$lld sťahovaní</string>
+		</dict>
+	</dict>
+	<key>%lld downloads aren't finished. What they downloaded so far is deleted.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$lld sťahovania nie sú dokončené. To, čo doteraz stiahli, sa odstráni.</string>
+			<key>many</key>
+			<string>%1$lld sťahovaní nie je dokončených. To, čo doteraz stiahli, sa odstráni.</string>
+			<key>one</key>
+			<string>Jedno sťahovanie nie je dokončené. To, čo doteraz stiahlo, sa odstráni.</string>
+			<key>other</key>
+			<string>%1$lld sťahovaní nie je dokončených. To, čo doteraz stiahli, sa odstráni.</string>
+		</dict>
+	</dict>
+	<key>%lld downloads failed.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$lld sťahovania zlyhali.</string>
+			<key>many</key>
+			<string>%1$lld sťahovaní zlyhalo.</string>
+			<key>one</key>
+			<string>%1$lld sťahovanie zlyhalo.</string>
+			<key>other</key>
+			<string>%1$lld sťahovaní zlyhalo.</string>
+		</dict>
+	</dict>
+	<key>%lld duplicates hidden</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$lld duplikáty skryté</string>
+			<key>many</key>
+			<string>%1$lld duplikátov skrytých</string>
+			<key>one</key>
+			<string>%1$lld duplikát skrytý</string>
+			<key>other</key>
+			<string>%1$lld duplikátov skrytých</string>
+		</dict>
+	</dict>
+	<key>%lld files</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$lld súbory</string>
+			<key>many</key>
+			<string>%1$lld súborov</string>
+			<key>one</key>
+			<string>%1$lld súbor</string>
+			<key>other</key>
+			<string>%1$lld súborov</string>
+		</dict>
+	</dict>
+	<key>%lld files found</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$lld súbory nájdené</string>
+			<key>many</key>
+			<string>%1$lld súborov nájdených</string>
+			<key>one</key>
+			<string>%1$lld súbor nájdený</string>
+			<key>other</key>
+			<string>%1$lld súborov nájdených</string>
+		</dict>
+	</dict>
+	<key>%lld files, %@ unpacked</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$lld súbory, rozbalené %2$@</string>
+			<key>many</key>
+			<string>%1$lld súborov, rozbalené %2$@</string>
+			<key>one</key>
+			<string>%1$lld súbor, rozbalené %2$@</string>
+			<key>other</key>
+			<string>%1$lld súborov, rozbalené %2$@</string>
+		</dict>
+	</dict>
+	<key>%lld files: %@ … %@</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$lld súbory: %2$@ … %3$@</string>
+			<key>many</key>
+			<string>%1$lld súborov: %2$@ … %3$@</string>
+			<key>one</key>
+			<string>%1$lld súbor: %2$@ … %3$@</string>
+			<key>other</key>
+			<string>%1$lld súborov: %2$@ … %3$@</string>
+		</dict>
+	</dict>
+	<key>%lld leftover parts</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$lld zvyšné časti</string>
+			<key>many</key>
+			<string>%1$lld zvyšných častí</string>
+			<key>one</key>
+			<string>%1$lld zvyšná časť</string>
+			<key>other</key>
+			<string>%1$lld zvyšných častí</string>
+		</dict>
+	</dict>
+	<key>%lld levels on other sites</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$lld úrovne na iných weboch</string>
+			<key>many</key>
+			<string>%1$lld úrovní na iných weboch</string>
+			<key>one</key>
+			<string>%1$lld úroveň na iných weboch</string>
+			<key>other</key>
+			<string>%1$lld úrovní na iných weboch</string>
+		</dict>
+	</dict>
+	<key>%lld levels on this site</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$lld úrovne na tomto webe</string>
+			<key>many</key>
+			<string>%1$lld úrovní na tomto webe</string>
+			<key>one</key>
+			<string>%1$lld úroveň na tomto webe</string>
+			<key>other</key>
+			<string>%1$lld úrovní na tomto webe</string>
+		</dict>
+	</dict>
+	<key>%lld links from %@</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$lld odkazy z %2$@</string>
+			<key>many</key>
+			<string>%1$lld odkazov z %2$@</string>
+			<key>one</key>
+			<string>%1$lld odkaz z %2$@</string>
+			<key>other</key>
+			<string>%1$lld odkazov z %2$@</string>
+		</dict>
+	</dict>
+	<key>%lld links · level %lld</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$lld odkazy · úroveň %2$lld</string>
+			<key>many</key>
+			<string>%1$lld odkazov · úroveň %2$lld</string>
+			<key>one</key>
+			<string>%1$lld odkaz · úroveň %2$lld</string>
+			<key>other</key>
+			<string>%1$lld odkazov · úroveň %2$lld</string>
+		</dict>
+	</dict>
+	<key>%lld newer versions found, downloading</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Nájdené %1$lld novšie verzie, sťahujú sa</string>
+			<key>many</key>
+			<string>Nájdených %1$lld novších verzií, sťahujú sa</string>
+			<key>one</key>
+			<string>Nájdená %1$lld novšia verzia, sťahuje sa</string>
+			<key>other</key>
+			<string>Nájdených %1$lld novších verzií, sťahujú sa</string>
+		</dict>
+	</dict>
+	<key>%lld of %lld files</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%2$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$lld z %2$lld súborov</string>
+			<key>many</key>
+			<string>%1$lld z %2$lld súborov</string>
+			<key>one</key>
+			<string>%1$lld z %2$lld súboru</string>
+			<key>other</key>
+			<string>%1$lld z %2$lld súborov</string>
+		</dict>
+	</dict>
+	<key>%lld of %lld files have newer versions</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%2$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$lld z %2$lld súborov má novšie verzie</string>
+			<key>many</key>
+			<string>%1$lld z %2$lld súborov má novšie verzie</string>
+			<key>one</key>
+			<string>%1$lld z %2$lld súboru má novšiu verziu</string>
+			<key>other</key>
+			<string>%1$lld z %2$lld súborov má novšie verzie</string>
+		</dict>
+	</dict>
+	<key>%lld other downloads are still running or waiting and will stop.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$lld ďalšie sťahovania ešte bežia alebo čakajú a zastavia sa.</string>
+			<key>many</key>
+			<string>%1$lld ďalších sťahovaní ešte beží alebo čaká a zastaví sa.</string>
+			<key>one</key>
+			<string>%1$lld ďalšie sťahovanie ešte beží alebo čaká a zastaví sa.</string>
+			<key>other</key>
+			<string>%1$lld ďalších sťahovaní ešte beží alebo čaká a zastaví sa.</string>
+		</dict>
+	</dict>
+	<key>%lld pages explored</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$lld stránky preskúmané</string>
+			<key>many</key>
+			<string>%1$lld stránok preskúmaných</string>
+			<key>one</key>
+			<string>%1$lld stránka preskúmaná</string>
+			<key>other</key>
+			<string>%1$lld stránok preskúmaných</string>
+		</dict>
+	</dict>
+	<key>%lld pages not opened</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$lld stránky neotvorené</string>
+			<key>many</key>
+			<string>%1$lld stránok neotvorených</string>
+			<key>one</key>
+			<string>%1$lld stránka neotvorená</string>
+			<key>other</key>
+			<string>%1$lld stránok neotvorených</string>
+		</dict>
+	</dict>
+	<key>%lld percent</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$lld %%</string>
+			<key>many</key>
+			<string>%1$lld %%</string>
+			<key>one</key>
+			<string>%1$lld %%</string>
+			<key>other</key>
+			<string>%1$lld %%</string>
+		</dict>
+	</dict>
+	<key>%lld videos</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$lld videá</string>
+			<key>many</key>
+			<string>%1$lld videí</string>
+			<key>one</key>
+			<string>%1$lld video</string>
+			<key>other</key>
+			<string>%1$lld videí</string>
+		</dict>
+	</dict>
+	<key>Added %lld addresses to %@ without starting.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Do aplikácie %2$@ boli pridané %1$lld adresy bez spustenia.</string>
+			<key>many</key>
+			<string>Do aplikácie %2$@ bolo pridaných %1$lld adries bez spustenia.</string>
+			<key>one</key>
+			<string>Do aplikácie %2$@ bola pridaná %1$lld adresa bez spustenia.</string>
+			<key>other</key>
+			<string>Do aplikácie %2$@ bolo pridaných %1$lld adries bez spustenia.</string>
+		</dict>
+	</dict>
+	<key>Added %lld downloads, paused</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Pridané %1$lld sťahovania, pozastavené</string>
+			<key>many</key>
+			<string>Pridaných %1$lld sťahovaní, pozastavených</string>
+			<key>one</key>
+			<string>Pridané %1$lld sťahovanie, pozastavené</string>
+			<key>other</key>
+			<string>Pridaných %1$lld sťahovaní, pozastavených</string>
+		</dict>
+	</dict>
+	<key>Added %lld files to the list</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Do zoznamu pridané %1$lld súbory</string>
+			<key>many</key>
+			<string>Do zoznamu pridaných %1$lld súborov</string>
+			<key>one</key>
+			<string>Do zoznamu pridaný %1$lld súbor</string>
+			<key>other</key>
+			<string>Do zoznamu pridaných %1$lld súborov</string>
+		</dict>
+	</dict>
+	<key>All %lld files are up to date</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Všetky %1$lld súbory sú aktuálne</string>
+			<key>many</key>
+			<string>Všetkých %1$lld súborov je aktuálnych</string>
+			<key>one</key>
+			<string>Jediný súbor je aktuálny</string>
+			<key>other</key>
+			<string>Všetkých %1$lld súborov je aktuálnych</string>
+		</dict>
+	</dict>
+	<key>At most %lld addresses at once.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Najviac %1$lld adresy naraz.</string>
+			<key>many</key>
+			<string>Najviac %1$lld adries naraz.</string>
+			<key>one</key>
+			<string>Najviac %1$lld adresa naraz.</string>
+			<key>other</key>
+			<string>Najviac %1$lld adries naraz.</string>
+		</dict>
+	</dict>
+	<key>Download %lld Videos</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Stiahnuť %1$lld videá</string>
+			<key>many</key>
+			<string>Stiahnuť %1$lld videí</string>
+			<key>one</key>
+			<string>Stiahnuť %1$lld video</string>
+			<key>other</key>
+			<string>Stiahnuť %1$lld videí</string>
+		</dict>
+	</dict>
+	<key>Download %lld files at a time</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Sťahovať %1$lld súbory naraz</string>
+			<key>many</key>
+			<string>Sťahovať %1$lld súborov naraz</string>
+			<key>one</key>
+			<string>Sťahovať %1$lld súbor naraz</string>
+			<key>other</key>
+			<string>Sťahovať %1$lld súborov naraz</string>
+		</dict>
+	</dict>
+	<key>Download %lld videos of a playlist at a time</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Sťahovať %1$lld videá zo zoznamu naraz</string>
+			<key>many</key>
+			<string>Sťahovať %1$lld videí zo zoznamu naraz</string>
+			<key>one</key>
+			<string>Sťahovať %1$lld video zo zoznamu naraz</string>
+			<key>other</key>
+			<string>Sťahovať %1$lld videí zo zoznamu naraz</string>
+		</dict>
+	</dict>
+	<key>Every %lld hours</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Každé %1$lld hodiny</string>
+			<key>many</key>
+			<string>Každých %1$lld hodín</string>
+			<key>one</key>
+			<string>Každú %1$lld hodinu</string>
+			<key>other</key>
+			<string>Každých %1$lld hodín</string>
+		</dict>
+	</dict>
+	<key>Every %lld minutes</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Každé %1$lld minúty</string>
+			<key>many</key>
+			<string>Každých %1$lld minút</string>
+			<key>one</key>
+			<string>Každú %1$lld minútu</string>
+			<key>other</key>
+			<string>Každých %1$lld minút</string>
+		</dict>
+	</dict>
+	<key>Explore %lld pages at a time</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Preskúmať %1$lld stránky naraz</string>
+			<key>many</key>
+			<string>Preskúmať %1$lld stránok naraz</string>
+			<key>one</key>
+			<string>Preskúmať %1$lld stránku naraz</string>
+			<key>other</key>
+			<string>Preskúmať %1$lld stránok naraz</string>
+		</dict>
+	</dict>
+	<key>In any %lld hours</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>V ktorýchkoľvek %1$lld hodinách</string>
+			<key>many</key>
+			<string>V ktorýchkoľvek %1$lld hodinách</string>
+			<key>one</key>
+			<string>V ktorejkoľvek hodine</string>
+			<key>other</key>
+			<string>V ktorýchkoľvek %1$lld hodinách</string>
+		</dict>
+	</dict>
+	<key>Its %lld downloads move to the Main queue. </key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Jej %1$lld sťahovania sa presunú do hlavnej fronty. </string>
+			<key>many</key>
+			<string>Jej %1$lld sťahovaní sa presunie do hlavnej fronty. </string>
+			<key>one</key>
+			<string>Jej %1$lld sťahovanie sa presunie do hlavnej fronty. </string>
+			<key>other</key>
+			<string>Jej %1$lld sťahovaní sa presunie do hlavnej fronty. </string>
+		</dict>
+	</dict>
+	<key>Pause the %lld files this project is downloading; resume them from the list</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Pozastaviť %1$lld súbory, ktoré tento projekt sťahuje; obnovíte ich zo zoznamu</string>
+			<key>many</key>
+			<string>Pozastaviť %1$lld súborov, ktoré tento projekt sťahuje; obnovíte ich zo zoznamu</string>
+			<key>one</key>
+			<string>Pozastaviť %1$lld súbor, ktorý tento projekt sťahuje; obnovíte ho zo zoznamu</string>
+			<key>other</key>
+			<string>Pozastaviť %1$lld súborov, ktoré tento projekt sťahuje; obnovíte ich zo zoznamu</string>
+		</dict>
+	</dict>
+	<key>Remove %lld downloads from the list?</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Odstrániť %1$lld sťahovania zo zoznamu?</string>
+			<key>many</key>
+			<string>Odstrániť %1$lld sťahovaní zo zoznamu?</string>
+			<key>one</key>
+			<string>Odstrániť %1$lld sťahovanie zo zoznamu?</string>
+			<key>other</key>
+			<string>Odstrániť %1$lld sťahovaní zo zoznamu?</string>
+		</dict>
+	</dict>
+	<key>Remove the playlist “%@” (%lld videos) from the list?</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%2$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Odstrániť zoznam videí „%1$@“ (%2$lld videá) zo zoznamu?</string>
+			<key>many</key>
+			<string>Odstrániť zoznam videí „%1$@“ (%2$lld videí) zo zoznamu?</string>
+			<key>one</key>
+			<string>Odstrániť zoznam videí „%1$@“ (%2$lld video) zo zoznamu?</string>
+			<key>other</key>
+			<string>Odstrániť zoznam videí „%1$@“ (%2$lld videí) zo zoznamu?</string>
+		</dict>
+	</dict>
+	<key>Sent %lld addresses to %@.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Aplikácii %2$@ boli odoslané %1$lld adresy.</string>
+			<key>many</key>
+			<string>Aplikácii %2$@ bolo odoslaných %1$lld adries.</string>
+			<key>one</key>
+			<string>Aplikácii %2$@ bola odoslaná %1$lld adresa.</string>
+			<key>other</key>
+			<string>Aplikácii %2$@ bolo odoslaných %1$lld adries.</string>
+		</dict>
+	</dict>
+	<key>Sent %lld addresses to %@; downloading.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Aplikácii %2$@ boli odoslané %1$lld adresy; sťahujú sa.</string>
+			<key>many</key>
+			<string>Aplikácii %2$@ bolo odoslaných %1$lld adries; sťahujú sa.</string>
+			<key>one</key>
+			<string>Aplikácii %2$@ bola odoslaná %1$lld adresa; sťahuje sa.</string>
+			<key>other</key>
+			<string>Aplikácii %2$@ bolo odoslaných %1$lld adries; sťahujú sa.</string>
+		</dict>
+	</dict>
+	<key>Showing the first %lld of %lld pictures.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%2$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Zobrazuje sa prvých %1$lld z %2$lld obrázkov.</string>
+			<key>many</key>
+			<string>Zobrazuje sa prvých %1$lld z %2$lld obrázkov.</string>
+			<key>one</key>
+			<string>Zobrazuje sa prvých %1$lld z %2$lld obrázku.</string>
+			<key>other</key>
+			<string>Zobrazuje sa prvých %1$lld z %2$lld obrázkov.</string>
+		</dict>
+	</dict>
+	<key>Sleep, shut down and quit wait %lld seconds, so you can cancel.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Uspanie, vypnutie a ukončenie čakajú %1$lld sekundy, takže ich môžete zrušiť.</string>
+			<key>many</key>
+			<string>Uspanie, vypnutie a ukončenie čakajú %1$lld sekúnd, takže ich môžete zrušiť.</string>
+			<key>one</key>
+			<string>Uspanie, vypnutie a ukončenie čakajú %1$lld sekundu, takže ich môžete zrušiť.</string>
+			<key>other</key>
+			<string>Uspanie, vypnutie a ukončenie čakajú %1$lld sekúnd, takže ich môžete zrušiť.</string>
+		</dict>
+	</dict>
+	<key>Start %lld Downloads</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Spustiť %1$lld sťahovania</string>
+			<key>many</key>
+			<string>Spustiť %1$lld sťahovaní</string>
+			<key>one</key>
+			<string>Spustiť %1$lld sťahovanie</string>
+			<key>other</key>
+			<string>Spustiť %1$lld sťahovaní</string>
+		</dict>
+	</dict>
+	<key>The Mac wakes from sleep %lld minutes before each start. It can't start a Mac that is shut down.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Mac sa prebudí zo spánku %1$lld minúty pred každým spustením. Vypnutý Mac spustiť nedokáže.</string>
+			<key>many</key>
+			<string>Mac sa prebudí zo spánku %1$lld minút pred každým spustením. Vypnutý Mac spustiť nedokáže.</string>
+			<key>one</key>
+			<string>Mac sa prebudí zo spánku %1$lld minútu pred každým spustením. Vypnutý Mac spustiť nedokáže.</string>
+			<key>other</key>
+			<string>Mac sa prebudí zo spánku %1$lld minút pred každým spustením. Vypnutý Mac spustiť nedokáže.</string>
+		</dict>
+	</dict>
+	<key>Try a failed download again: %lld times</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Zopakovať zlyhané sťahovanie: %1$lld razy</string>
+			<key>many</key>
+			<string>Zopakovať zlyhané sťahovanie: %1$lld ráz</string>
+			<key>one</key>
+			<string>Zopakovať zlyhané sťahovanie: %1$lld raz</string>
+			<key>other</key>
+			<string>Zopakovať zlyhané sťahovanie: %1$lld ráz</string>
+		</dict>
+	</dict>
+	<key>Up to %lld connections fetch different parts of the file at once.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Až %1$lld pripojenia načítavajú naraz rôzne časti súboru.</string>
+			<key>many</key>
+			<string>Až %1$lld pripojení načítava naraz rôzne časti súboru.</string>
+			<key>one</key>
+			<string>Až %1$lld pripojenie načítava naraz rôzne časti súboru.</string>
+			<key>other</key>
+			<string>Až %1$lld pripojení načítava naraz rôzne časti súboru.</string>
+		</dict>
+	</dict>
+	<key>Used in the last %lld hours: %@.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Využité za posledné %1$lld hodiny: %2$@.</string>
+			<key>many</key>
+			<string>Využité za posledných %1$lld hodín: %2$@.</string>
+			<key>one</key>
+			<string>Využité za poslednú hodinu: %2$@.</string>
+			<key>other</key>
+			<string>Využité za posledných %1$lld hodín: %2$@.</string>
+		</dict>
+	</dict>
+	<key>Without a limit, a failed download goes to the end of the queue and is tried again every %lld seconds until it downloads. With a limit, the queue can finish and do what's set for when it's done.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Bez obmedzenia sa zlyhané sťahovanie presunie na koniec fronty a skúša sa znova každé %1$lld sekundy, kým sa nestiahne. S obmedzením môže fronta skončiť a urobiť to, čo je nastavené pre jej dokončenie.</string>
+			<key>many</key>
+			<string>Bez obmedzenia sa zlyhané sťahovanie presunie na koniec fronty a skúša sa znova každých %1$lld sekúnd, kým sa nestiahne. S obmedzením môže fronta skončiť a urobiť to, čo je nastavené pre jej dokončenie.</string>
+			<key>one</key>
+			<string>Bez obmedzenia sa zlyhané sťahovanie presunie na koniec fronty a skúša sa znova každú %1$lld sekundu, kým sa nestiahne. S obmedzením môže fronta skončiť a urobiť to, čo je nastavené pre jej dokončenie.</string>
+			<key>other</key>
+			<string>Bez obmedzenia sa zlyhané sťahovanie presunie na koniec fronty a skúša sa znova každých %1$lld sekúnd, kým sa nestiahne. S obmedzením môže fronta skončiť a urobiť to, čo je nastavené pre jej dokončenie.</string>
+		</dict>
+	</dict>
+	<key>You get %lld seconds to change your mind first.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Máte %1$lld sekundy na rozmyslenie.</string>
+			<key>many</key>
+			<string>Máte %1$lld sekúnd na rozmyslenie.</string>
+			<key>one</key>
+			<string>Máte %1$lld sekundu na rozmyslenie.</string>
+			<key>other</key>
+			<string>Máte %1$lld sekúnd na rozmyslenie.</string>
+		</dict>
+	</dict>
+</dict>
+</plist>

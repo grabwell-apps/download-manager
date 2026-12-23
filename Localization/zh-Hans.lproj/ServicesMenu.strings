@@ -1,0 +1,3 @@
+/* zh-Hans: the Services menu item. {APP_NAME} is filled in when the app is built. */
+
+"Download with {APP_NAME}" = "使用 {APP_NAME} 下载";

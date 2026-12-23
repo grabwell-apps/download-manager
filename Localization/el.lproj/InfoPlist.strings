@@ -1,0 +1,4 @@
+/* el: Info.plist text. {APP_NAME} is filled in when the app is built. */
+
+"NSAppleEventsUsageDescription" = "Το {APP_NAME} ζητά από το System Events να απενεργοποιήσει το Mac σας όταν επιλέγετε «Τερματισμός λειτουργίας του Mac» για τη στιγμή που ολοκληρώνονται οι λήψεις.";
+"Web Link" = "Σύνδεσμος ιστού";

@@ -1,0 +1,405 @@
+{
+  "extensionDescription": {
+    "message": "Gửi liên kết và mục tải xuống tới {APP_NAME} trên máy Mac của bạn."
+  },
+  "menuDownloadLink": {
+    "message": "Tải liên kết bằng {APP_NAME}"
+  },
+  "menuDownloadMedia": {
+    "message": "Tải phương tiện bằng {APP_NAME}"
+  },
+  "menuDownloadSelectedLinks": {
+    "message": "Tải các liên kết đã chọn bằng {APP_NAME}…"
+  },
+  "menuDownloadAllLinks": {
+    "message": "Tải mọi liên kết bằng {APP_NAME}…"
+  },
+  "menuDownloadPageVideo": {
+    "message": "Tải video trên trang này bằng {APP_NAME}…"
+  },
+  "menuExploreSite": {
+    "message": "Khám phá trang web này bằng Trình thu thập trang web của {APP_NAME}…"
+  },
+  "errorNoWebLinks": {
+    "message": "Không tìm thấy liên kết web nào."
+  },
+  "errorNotWebLink": {
+    "message": "Đó không phải là liên kết web."
+  },
+  "errorNotWebPage": {
+    "message": "Trang này không phải là trang web (http hoặc https)."
+  },
+  "errorUnknown": {
+    "message": "Lỗi không xác định"
+  },
+  "errorNoReply": {
+    "message": "Không có phản hồi từ {APP_NAME}"
+  },
+  "badgeSent": {
+    "message": "✓"
+  },
+  "badgeError": {
+    "message": "!"
+  },
+  "popupChecking": {
+    "message": "Đang kiểm tra…"
+  },
+  "popupConnected": {
+    "message": "Đã kết nối với $APP$",
+    "placeholders": {
+      "app": {
+        "content": "$1",
+        "example": "Grabwell"
+      }
+    }
+  },
+  "popupConnectedVersion": {
+    "message": "Đã kết nối với $APP$ $VERSION$",
+    "placeholders": {
+      "app": {
+        "content": "$1",
+        "example": "Grabwell"
+      },
+      "version": {
+        "content": "$2",
+        "example": "0.2.0"
+      }
+    }
+  },
+  "popupCannotReach": {
+    "message": "Không thể kết nối tới {APP_NAME}"
+  },
+  "popupHelpSafari": {
+    "message": "Hãy mở {APP_NAME} một lần, rồi thử lại."
+  },
+  "popupHelpConnect": {
+    "message": "Hãy mở {APP_NAME}, chọn Cài đặt › Trình duyệt và nhấp Kết nối. Cho đến lúc đó, các mục tải xuống vẫn ở trong trình duyệt."
+  },
+  "popupTakeOver": {
+    "message": "Tiếp quản các mục tải xuống"
+  },
+  "popupTakeOverOnSite": {
+    "message": "Tiếp quản trên $SITE$",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "popupDownloadPageLinks": {
+    "message": "Tải các liên kết trên trang này…"
+  },
+  "popupDownloadPageMedia": {
+    "message": "Tải phương tiện trên trang này…"
+  },
+  "popupExploreSite": {
+    "message": "Khám phá trang web này…"
+  },
+  "popupSkipNext": {
+    "message": "Để trình duyệt xử lý mục tải xuống tiếp theo"
+  },
+  "popupSkipNextDone": {
+    "message": "Mục tải xuống tiếp theo (trong vòng một phút) sẽ ở lại trong trình duyệt"
+  },
+  "popupSettings": {
+    "message": "Cài đặt"
+  },
+  "popupSending": {
+    "message": "Đang gửi…"
+  },
+  "popupLookingForMedia": {
+    "message": "Đang tìm phương tiện…"
+  },
+  "optionsPageTitle": {
+    "message": "Cài đặt tiện ích mở rộng {APP_NAME}"
+  },
+  "optionsHeading": {
+    "message": "Tiện ích mở rộng trình duyệt {APP_NAME}"
+  },
+  "optionsIntro": {
+    "message": "Gửi liên kết và mục tải xuống từ trình duyệt này tới {APP_NAME} trên máy Mac của bạn."
+  },
+  "optionsSectionCapture": {
+    "message": "Tiếp quản các mục tải xuống"
+  },
+  "optionsNoCaptureSafari": {
+    "message": "Safari không cho phép tiện ích mở rộng tiếp quản các mục tải xuống của nó. Hãy dùng menu nhấp chuột phải, ⌥-nhấp vào liên kết, hoặc nút trên các trình phát video để gửi tới {APP_NAME}."
+  },
+  "optionsCapture": {
+    "message": "Gửi các mục tải xuống do trình duyệt bắt đầu tới {APP_NAME}"
+  },
+  "optionsFileTypes": {
+    "message": "Loại tệp"
+  },
+  "optionsFileTypesNote": {
+    "message": "Các phần mở rộng tệp, cách nhau bằng dấu cách. Các tệp khác được tải xuống trong trình duyệt như thường lệ."
+  },
+  "optionsRestoreDefaultTypes": {
+    "message": "Khôi phục loại mặc định"
+  },
+  "optionsMinSize": {
+    "message": "Kích thước nhỏ nhất để tiếp quản (KB)"
+  },
+  "optionsMinSizeNote": {
+    "message": "0 nghĩa là mọi kích thước. Các mục tải xuống mà trình duyệt chưa biết kích thước luôn được tiếp quản."
+  },
+  "optionsExcludedSites": {
+    "message": "Trang web và địa chỉ không tiếp quản"
+  },
+  "optionsExcludedSitesNote": {
+    "message": "Mỗi dòng một mục. example.com bao gồm cả các tên miền con của nó. Dòng có * là một mẫu địa chỉ: https://example.org/files/* hoặc *.example.net/*.zip (* thay cho bất kỳ thứ gì)."
+  },
+  "optionsClearList": {
+    "message": "Xóa danh sách"
+  },
+  "optionsCapturePrivate": {
+    "message": "Tiếp quản cả các mục tải xuống trong cửa sổ riêng tư"
+  },
+  "optionsSendCookies": {
+    "message": "Gửi cookie của trang web cùng mỗi liên kết"
+  },
+  "optionsSectionClicks": {
+    "message": "Nhấp vào liên kết"
+  },
+  "optionsForceKey": {
+    "message": "Giữ phím này khi nhấp vào liên kết để gửi nó tới {APP_NAME}"
+  },
+  "keyOption": {
+    "message": "⌥ Option"
+  },
+  "keyOptionShift": {
+    "message": "⌥⇧ Option-Shift"
+  },
+  "keyControlOption": {
+    "message": "⌃⌥ Control-Option"
+  },
+  "keyNone": {
+    "message": "Không có phím"
+  },
+  "optionsForceKeyNote": {
+    "message": "Gửi liên kết bất kể loại tệp, kể cả loại mà trình duyệt này sẽ mở như một trang."
+  },
+  "optionsForceKeyHold": {
+    "message": "Giữ phím cũng gửi mục tải xuống tiếp theo được bắt đầu (cho các trang kiểu “tệp của bạn sẽ bắt đầu tải xuống sau vài giây”)"
+  },
+  "optionsForceKeySkipsPages": {
+    "message": "Phím này để trình duyệt xử lý các liên kết tới trang, hình ảnh và tập lệnh"
+  },
+  "optionsSkipKey": {
+    "message": "Giữ phím này khi nhấp vào liên kết để trình duyệt tải xuống"
+  },
+  "optionsSelectionPanel": {
+    "message": "Đề nghị tải các liên kết trong văn bản đã chọn"
+  },
+  "optionsSelectionPanelMini": {
+    "message": "Thu nhỏ nút đó (chỉ biểu tượng)"
+  },
+  "optionsSelectionPanelSites": {
+    "message": "Chỉ trên các trang web này"
+  },
+  "optionsSelectionPanelSitesPlaceholder": {
+    "message": "Mọi trang web"
+  },
+  "optionsSelectionPanelSitesNote": {
+    "message": "Mỗi dòng một mục, giống danh sách ở trên. Để trống thì đề nghị ở mọi nơi."
+  },
+  "optionsSectionMenu": {
+    "message": "Menu nhấp chuột phải"
+  },
+  "optionsMenuLink": {
+    "message": "Tải liên kết"
+  },
+  "optionsMenuMedia": {
+    "message": "Tải phương tiện (hình ảnh, video, âm thanh)"
+  },
+  "optionsMenuSelection": {
+    "message": "Tải các liên kết đã chọn"
+  },
+  "optionsMenuPage": {
+    "message": "Tải mọi liên kết (trên trang)"
+  },
+  "optionsMenuPageVideo": {
+    "message": "Tải video trên trang này"
+  },
+  "optionsMenuGrab": {
+    "message": "Khám phá trang web này bằng Trình thu thập trang web"
+  },
+  "optionsCookiesNote": {
+    "message": "Không có cookie, các mục tải xuống cần bạn đăng nhập vào trang web sẽ thất bại trong ứng dụng. Cookie không bao giờ được gửi từ cửa sổ riêng tư."
+  },
+  "optionsSectionPlayers": {
+    "message": "Trình phát video và âm thanh"
+  },
+  "optionsMediaButton": {
+    "message": "Hiển thị nút tải xuống trên các trình phát video và âm thanh"
+  },
+  "optionsMediaButtonMini": {
+    "message": "Thu nhỏ nút (chỉ biểu tượng)"
+  },
+  "optionsMediaButtonVideo": {
+    "message": "Trên trình phát video"
+  },
+  "optionsMediaButtonAudio": {
+    "message": "Trên trình phát âm thanh"
+  },
+  "optionsMediaButtonHideDRM": {
+    "message": "Không hiện nút trên trình phát được bảo vệ bằng DRM"
+  },
+  "optionsMediaMinSeconds": {
+    "message": "Chỉ cho phương tiện dài ít nhất (giây)"
+  },
+  "optionsMediaMinSecondsNote": {
+    "message": "0 nghĩa là hiển thị với mọi độ dài. Khi đặt giá trị khác, các đoạn ngắn như đoạn xem trước và quảng cáo sẽ không có nút. Phương tiện chưa biết độ dài luôn có nút."
+  },
+  "optionsMediaButtonNote": {
+    "message": "Nút cung cấp tệp của trình phát khi đó là một tệp web thông thường. Các trình phát truyền phát theo từng phần và phương tiện được bảo vệ bằng DRM không thể tải xuống theo cách này (nút sẽ báo như vậy, trừ khi đã tắt nó cho chúng ở trên). Hãy tôn trọng điều khoản của từng trang web. Các trang web trong danh sách ở trên cũng không có nút."
+  },
+  "optionsSaved": {
+    "message": "Đã lưu."
+  },
+  "optionsSectionPrivacy": {
+    "message": "Tiện ích mở rộng này gửi gì, và gửi tới đâu"
+  },
+  "optionsPrivacyIntro": {
+    "message": "Khi bạn dùng một lệnh của nó, hoặc khi một mục tải xuống được tiếp quản, tiện ích mở rộng chuyển những thông tin sau tới {APP_NAME} trên máy Mac này qua native messaging của trình duyệt:"
+  },
+  "optionsPrivacyItemLink": {
+    "message": "địa chỉ của liên kết, văn bản của nó trên trang, và tên, kích thước, loại của tệp khi trình duyệt biết;"
+  },
+  "optionsPrivacyItemPage": {
+    "message": "địa chỉ và tiêu đề của trang chứa liên kết;"
+  },
+  "optionsPrivacyItemUserAgent": {
+    "message": "chuỗi user-agent của trình duyệt;"
+  },
+  "optionsPrivacyItemCookies": {
+    "message": "cookie của trang web cho liên kết đó, nếu cài đặt ở trên được bật."
+  },
+  "optionsPrivacyMedia": {
+    "message": "Để cung cấp tệp trong nút trình phát, tiện ích mở rộng ghi lại địa chỉ của các tệp âm thanh và video mà một tab phát. Danh sách đó chỉ nằm trong bộ nhớ của trình duyệt cho tab đó, bị xóa khi tab chuyển sang trang khác, và chỉ được gửi khi bạn nhấp vào nút."
+  },
+  "optionsPrivacyNothingElse": {
+    "message": "Tiện ích không gửi gì qua mạng và không gửi gì cho bất kỳ ai khác. Ứng dụng chỉ dùng các thông tin này để tạo yêu cầu tải xuống, không bao giờ lưu cookie cùng danh sách tải xuống (cookie của một mục tải xuống chưa xong sẽ chờ trong Chuỗi khóa của macOS cho đến khi tải xong, trừ khi bạn tắt tùy chọn đó trong cài đặt của ứng dụng), và địa chỉ trang trở thành mục “Nguồn” của tệp trong Finder. Tiện ích mở rộng chỉ đọc các liên kết của trang khi bạn chọn một lệnh “Tải … liên kết”."
+  },
+  "playerDownloadVideo": {
+    "message": "Tải video"
+  },
+  "playerDownloadAudio": {
+    "message": "Tải âm thanh"
+  },
+  "playerSending": {
+    "message": "Đang gửi…"
+  },
+  "playerSent": {
+    "message": "Đã gửi"
+  },
+  "playerNotSent": {
+    "message": "Chưa gửi được"
+  },
+  "playerNoAnswer": {
+    "message": "Trình quản lý tải xuống không phản hồi."
+  },
+  "playerDRM": {
+    "message": "Phương tiện của trình phát này được bảo vệ (DRM), nên không thể tải xuống."
+  },
+  "playerStreamsInPieces": {
+    "message": "Trình phát này truyền phát phương tiện theo từng phần. Hãy dùng “Tải video trên trang này” từ menu nhấp chuột phải."
+  },
+  "playerNoMediaYet": {
+    "message": "Chưa tìm thấy tệp phương tiện cho trình phát này. Hãy bắt đầu phát, rồi thử lại."
+  },
+  "playerFindOnPage": {
+    "message": "Tìm video trên trang này"
+  },
+  "playerDownloadCover": {
+    "message": "Tải ảnh bìa"
+  },
+  "playerChooseQualityInApp": {
+    "message": "Chọn chất lượng trong ứng dụng"
+  },
+  "playerChooseQualityInAppHost": {
+    "message": "Chọn chất lượng trong ứng dụng · $HOST$",
+    "placeholders": {
+      "host": {
+        "content": "$1",
+        "example": "cdn.example.com"
+      }
+    }
+  },
+  "playerStreamDASH": {
+    "message": "Luồng video (DASH)"
+  },
+  "playerStreamHLS": {
+    "message": "Luồng video (HLS)"
+  },
+  "playerChooseInAppWithSizes": {
+    "message": "Chọn trong ứng dụng, kèm kích thước"
+  },
+  "sizeBytes": {
+    "message": "$SIZE$ byte",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "512"
+      }
+    }
+  },
+  "sizeKB": {
+    "message": "$SIZE$ KB",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "640.5"
+      }
+    }
+  },
+  "sizeMB": {
+    "message": "$SIZE$ MB",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "12.3"
+      }
+    }
+  },
+  "sizeGB": {
+    "message": "$SIZE$ GB",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "1.4"
+      }
+    }
+  },
+  "qualityBest": {
+    "message": "Chất lượng tốt nhất"
+  },
+  "qualityHeight": {
+    "message": "$HEIGHT$p",
+    "placeholders": {
+      "height": {
+        "content": "$1",
+        "example": "720"
+      }
+    }
+  },
+  "qualityAudioOnly": {
+    "message": "Chỉ âm thanh"
+  },
+  "qualityOther": {
+    "message": "Chất lượng khác…"
+  },
+  "selectionDownloadLink": {
+    "message": "Tải liên kết bằng {APP_NAME}"
+  },
+  "selectionDownloadLinks": {
+    "message": "Tải các liên kết bằng {APP_NAME} ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  }
+}

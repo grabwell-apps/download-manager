@@ -1,0 +1,405 @@
+{
+  "extensionDescription": {
+    "message": "Envie links e downloads para {APP_NAME} no seu Mac."
+  },
+  "menuDownloadLink": {
+    "message": "Baixar Link com {APP_NAME}"
+  },
+  "menuDownloadMedia": {
+    "message": "Baixar Mídia com {APP_NAME}"
+  },
+  "menuDownloadSelectedLinks": {
+    "message": "Baixar Links Selecionados com {APP_NAME}…"
+  },
+  "menuDownloadAllLinks": {
+    "message": "Baixar Todos os Links com {APP_NAME}…"
+  },
+  "menuDownloadPageVideo": {
+    "message": "Baixar Vídeo Desta Página com {APP_NAME}…"
+  },
+  "menuExploreSite": {
+    "message": "Explorar Este Site com o Coletor de Sites do {APP_NAME}…"
+  },
+  "errorNoWebLinks": {
+    "message": "Nenhum link web encontrado."
+  },
+  "errorNotWebLink": {
+    "message": "Isso não é um link web."
+  },
+  "errorNotWebPage": {
+    "message": "Esta página não é uma página web (http ou https)."
+  },
+  "errorUnknown": {
+    "message": "Erro desconhecido"
+  },
+  "errorNoReply": {
+    "message": "Sem resposta de {APP_NAME}"
+  },
+  "badgeSent": {
+    "message": "✓"
+  },
+  "badgeError": {
+    "message": "!"
+  },
+  "popupChecking": {
+    "message": "Verificando…"
+  },
+  "popupConnected": {
+    "message": "Conectado a $APP$",
+    "placeholders": {
+      "app": {
+        "content": "$1",
+        "example": "Grabwell"
+      }
+    }
+  },
+  "popupConnectedVersion": {
+    "message": "Conectado a $APP$ $VERSION$",
+    "placeholders": {
+      "app": {
+        "content": "$1",
+        "example": "Grabwell"
+      },
+      "version": {
+        "content": "$2",
+        "example": "0.2.0"
+      }
+    }
+  },
+  "popupCannotReach": {
+    "message": "Não foi possível acessar {APP_NAME}"
+  },
+  "popupHelpSafari": {
+    "message": "Abra {APP_NAME} uma vez e tente de novo."
+  },
+  "popupHelpConnect": {
+    "message": "Abra {APP_NAME}, escolha Ajustes › Navegadores e clique em Conectar. Até lá, os downloads ficam no navegador."
+  },
+  "popupTakeOver": {
+    "message": "Assumir downloads"
+  },
+  "popupTakeOverOnSite": {
+    "message": "Assumir em $SITE$",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "popupDownloadPageLinks": {
+    "message": "Baixar links desta página…"
+  },
+  "popupDownloadPageMedia": {
+    "message": "Baixar mídia desta página…"
+  },
+  "popupExploreSite": {
+    "message": "Explorar este site…"
+  },
+  "popupSkipNext": {
+    "message": "Deixar o navegador cuidar do próximo download"
+  },
+  "popupSkipNextDone": {
+    "message": "O próximo download (dentro de um minuto) fica no navegador"
+  },
+  "popupSettings": {
+    "message": "Ajustes"
+  },
+  "popupSending": {
+    "message": "Enviando…"
+  },
+  "popupLookingForMedia": {
+    "message": "Procurando mídia…"
+  },
+  "optionsPageTitle": {
+    "message": "Ajustes da extensão {APP_NAME}"
+  },
+  "optionsHeading": {
+    "message": "Extensão de navegador {APP_NAME}"
+  },
+  "optionsIntro": {
+    "message": "Envia links e downloads deste navegador para {APP_NAME} no seu Mac."
+  },
+  "optionsSectionCapture": {
+    "message": "Assumir downloads"
+  },
+  "optionsNoCaptureSafari": {
+    "message": "O Safari não permite que extensões assumam seus downloads. Use o menu de contexto, ⌥-clique em um link ou o botão sobre os players de vídeo para enviar itens para {APP_NAME}."
+  },
+  "optionsCapture": {
+    "message": "Enviar para {APP_NAME} os downloads que o navegador inicia"
+  },
+  "optionsFileTypes": {
+    "message": "Tipos de arquivo"
+  },
+  "optionsFileTypesNote": {
+    "message": "Extensões de arquivo separadas por espaços. Os outros arquivos são baixados no navegador, como de costume."
+  },
+  "optionsRestoreDefaultTypes": {
+    "message": "Restaurar Tipos Padrão"
+  },
+  "optionsMinSize": {
+    "message": "Tamanho mínimo para assumir (KB)"
+  },
+  "optionsMinSizeNote": {
+    "message": "0 aceita qualquer tamanho. Downloads cujo tamanho o navegador ainda não conhece são sempre assumidos."
+  },
+  "optionsExcludedSites": {
+    "message": "Sites e endereços a ignorar"
+  },
+  "optionsExcludedSitesNote": {
+    "message": "Um por linha. example.com também abrange seus subdomínios. Uma linha com * é um padrão de endereço: https://example.org/files/* ou *.example.net/*.zip (* representa qualquer coisa)."
+  },
+  "optionsClearList": {
+    "message": "Limpar a Lista"
+  },
+  "optionsCapturePrivate": {
+    "message": "Assumir também downloads em janelas privadas"
+  },
+  "optionsSendCookies": {
+    "message": "Enviar os cookies do site com cada link"
+  },
+  "optionsSectionClicks": {
+    "message": "Clique em links"
+  },
+  "optionsForceKey": {
+    "message": "Segure ao clicar em um link para enviá-lo para {APP_NAME}"
+  },
+  "keyOption": {
+    "message": "⌥ Option"
+  },
+  "keyOptionShift": {
+    "message": "⌥⇧ Option-Shift"
+  },
+  "keyControlOption": {
+    "message": "⌃⌥ Control-Option"
+  },
+  "keyNone": {
+    "message": "Nenhuma tecla"
+  },
+  "optionsForceKeyNote": {
+    "message": "Envia o link seja qual for o tipo de arquivo, mesmo um que este navegador abriria como página."
+  },
+  "optionsForceKeyHold": {
+    "message": "Segurar a tecla também envia o próximo download que iniciar (para páginas do tipo “seu download começa em alguns segundos”)"
+  },
+  "optionsForceKeySkipsPages": {
+    "message": "A tecla deixa para o navegador os links para páginas, imagens e scripts"
+  },
+  "optionsSkipKey": {
+    "message": "Segure ao clicar em um link para deixar o navegador baixá-lo"
+  },
+  "optionsSelectionPanel": {
+    "message": "Oferecer o download dos links do texto selecionado"
+  },
+  "optionsSelectionPanelMini": {
+    "message": "Deixar esse botão pequeno (só um ícone)"
+  },
+  "optionsSelectionPanelSites": {
+    "message": "Somente nestes sites"
+  },
+  "optionsSelectionPanelSitesPlaceholder": {
+    "message": "Todos os sites"
+  },
+  "optionsSelectionPanelSitesNote": {
+    "message": "Um por linha, como na lista acima. Em branco, aparece em todos os sites."
+  },
+  "optionsSectionMenu": {
+    "message": "Menu de contexto"
+  },
+  "optionsMenuLink": {
+    "message": "Baixar Link"
+  },
+  "optionsMenuMedia": {
+    "message": "Baixar Mídia (imagens, vídeo, áudio)"
+  },
+  "optionsMenuSelection": {
+    "message": "Baixar Links Selecionados"
+  },
+  "optionsMenuPage": {
+    "message": "Baixar Todos os Links (da página)"
+  },
+  "optionsMenuPageVideo": {
+    "message": "Baixar Vídeo Desta Página"
+  },
+  "optionsMenuGrab": {
+    "message": "Explorar Este Site com o Coletor de Sites"
+  },
+  "optionsCookiesNote": {
+    "message": "Sem cookies, downloads que exigem login no site falharão no app. Os cookies nunca são enviados para janelas privadas."
+  },
+  "optionsSectionPlayers": {
+    "message": "Players de vídeo e áudio"
+  },
+  "optionsMediaButton": {
+    "message": "Mostrar um botão de download sobre players de vídeo e áudio"
+  },
+  "optionsMediaButtonMini": {
+    "message": "Deixar o botão pequeno (só um ícone)"
+  },
+  "optionsMediaButtonVideo": {
+    "message": "Sobre players de vídeo"
+  },
+  "optionsMediaButtonAudio": {
+    "message": "Sobre players de áudio"
+  },
+  "optionsMediaButtonHideDRM": {
+    "message": "Nenhum botão sobre players protegidos por DRM"
+  },
+  "optionsMediaMinSeconds": {
+    "message": "Somente para mídia com pelo menos esta duração (segundos)"
+  },
+  "optionsMediaMinSecondsNote": {
+    "message": "0 mostra o botão para qualquer duração; acima disso, clipes curtos como prévias e anúncios ficam sem botão. Mídia cuja duração ainda não é conhecida sempre recebe um."
+  },
+  "optionsMediaButtonNote": {
+    "message": "O botão oferece o arquivo do player quando ele é um arquivo web comum. Players que transmitem em partes e mídia protegida por DRM não podem ser baixados desta forma (o botão avisa, a menos que esteja desativado para eles acima). Respeite os termos de cada site. Os sites listados acima também não recebem botão."
+  },
+  "optionsSaved": {
+    "message": "Salvo."
+  },
+  "optionsSectionPrivacy": {
+    "message": "O que esta extensão envia e para onde"
+  },
+  "optionsPrivacyIntro": {
+    "message": "Quando você usa um dos comandos dela, ou um download é assumido, a extensão passa estes dados para {APP_NAME} neste Mac pelas mensagens nativas (native messaging) do navegador:"
+  },
+  "optionsPrivacyItemLink": {
+    "message": "o endereço do link, o texto dele na página e o nome, o tamanho e o tipo do arquivo, quando o navegador os conhece;"
+  },
+  "optionsPrivacyItemPage": {
+    "message": "o endereço e o título da página onde estava o link;"
+  },
+  "optionsPrivacyItemUserAgent": {
+    "message": "a identificação (user-agent) do seu navegador;"
+  },
+  "optionsPrivacyItemCookies": {
+    "message": "os cookies do site para esse link, se o ajuste acima estiver ativado."
+  },
+  "optionsPrivacyMedia": {
+    "message": "Para oferecer arquivos no botão do player, a extensão anota os endereços dos arquivos de áudio e vídeo que uma aba reproduz. Essa lista fica na memória do navegador para essa aba, é apagada quando a aba vai para outra página e só é enviada quando você clica no botão."
+  },
+  "optionsPrivacyNothingElse": {
+    "message": "Ela não envia nada pela rede nem para mais ninguém. O app usa esses dados apenas para fazer as solicitações de download, nunca salva cookies com a lista de downloads (os cookies de um download não concluído aguardam no Acesso às Chaves do macOS até que ele termine, a menos que você desative isso nos ajustes do app) e o endereço da página vira a “Origem” do arquivo no Finder. A extensão só lê os links de uma página quando você escolhe um comando “Baixar … Links”."
+  },
+  "playerDownloadVideo": {
+    "message": "Baixar vídeo"
+  },
+  "playerDownloadAudio": {
+    "message": "Baixar áudio"
+  },
+  "playerSending": {
+    "message": "Enviando…"
+  },
+  "playerSent": {
+    "message": "Enviado"
+  },
+  "playerNotSent": {
+    "message": "Não enviado"
+  },
+  "playerNoAnswer": {
+    "message": "O gerenciador de downloads não respondeu."
+  },
+  "playerDRM": {
+    "message": "A mídia deste player é protegida (DRM) e não pode ser baixada."
+  },
+  "playerStreamsInPieces": {
+    "message": "Este player transmite a mídia em partes. Use “Baixar Vídeo Desta Página” no menu de contexto."
+  },
+  "playerNoMediaYet": {
+    "message": "Ainda não foi encontrado um arquivo de mídia para este player. Comece a reproduzi-lo e tente de novo."
+  },
+  "playerFindOnPage": {
+    "message": "Encontrar o vídeo nesta página"
+  },
+  "playerDownloadCover": {
+    "message": "Baixar a imagem de capa"
+  },
+  "playerChooseQualityInApp": {
+    "message": "Escolher a qualidade no app"
+  },
+  "playerChooseQualityInAppHost": {
+    "message": "Escolher a qualidade no app · $HOST$",
+    "placeholders": {
+      "host": {
+        "content": "$1",
+        "example": "cdn.example.com"
+      }
+    }
+  },
+  "playerStreamDASH": {
+    "message": "Transmissão de vídeo (DASH)"
+  },
+  "playerStreamHLS": {
+    "message": "Transmissão de vídeo (HLS)"
+  },
+  "playerChooseInAppWithSizes": {
+    "message": "Escolher no app, com tamanhos"
+  },
+  "sizeBytes": {
+    "message": "$SIZE$ bytes",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "512"
+      }
+    }
+  },
+  "sizeKB": {
+    "message": "$SIZE$ KB",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "640.5"
+      }
+    }
+  },
+  "sizeMB": {
+    "message": "$SIZE$ MB",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "12.3"
+      }
+    }
+  },
+  "sizeGB": {
+    "message": "$SIZE$ GB",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "1.4"
+      }
+    }
+  },
+  "qualityBest": {
+    "message": "Melhor qualidade"
+  },
+  "qualityHeight": {
+    "message": "$HEIGHT$p",
+    "placeholders": {
+      "height": {
+        "content": "$1",
+        "example": "720"
+      }
+    }
+  },
+  "qualityAudioOnly": {
+    "message": "Somente áudio"
+  },
+  "qualityOther": {
+    "message": "Outras qualidades…"
+  },
+  "selectionDownloadLink": {
+    "message": "Baixar link com {APP_NAME}"
+  },
+  "selectionDownloadLinks": {
+    "message": "Baixar links com {APP_NAME} ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  }
+}

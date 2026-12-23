@@ -1,0 +1,405 @@
+{
+  "extensionDescription": {
+    "message": "Изпраща препратки и изтегляния към {APP_NAME} на вашия Mac."
+  },
+  "menuDownloadLink": {
+    "message": "Изтегли препратката с {APP_NAME}"
+  },
+  "menuDownloadMedia": {
+    "message": "Изтегли медията с {APP_NAME}"
+  },
+  "menuDownloadSelectedLinks": {
+    "message": "Изтегли избраните препратки с {APP_NAME}…"
+  },
+  "menuDownloadAllLinks": {
+    "message": "Изтегли всички препратки с {APP_NAME}…"
+  },
+  "menuDownloadPageVideo": {
+    "message": "Изтегли видеото на тази страница с {APP_NAME}…"
+  },
+  "menuExploreSite": {
+    "message": "Обходи този сайт с „Изтегляне на сайтове“ на {APP_NAME}…"
+  },
+  "errorNoWebLinks": {
+    "message": "Не са намерени уеб препратки."
+  },
+  "errorNotWebLink": {
+    "message": "Това не е уеб препратка."
+  },
+  "errorNotWebPage": {
+    "message": "Това не е уеб страница (http или https)."
+  },
+  "errorUnknown": {
+    "message": "Неизвестна грешка"
+  },
+  "errorNoReply": {
+    "message": "Няма отговор от {APP_NAME}"
+  },
+  "badgeSent": {
+    "message": "✓"
+  },
+  "badgeError": {
+    "message": "!"
+  },
+  "popupChecking": {
+    "message": "Проверка…"
+  },
+  "popupConnected": {
+    "message": "Свързано с $APP$",
+    "placeholders": {
+      "app": {
+        "content": "$1",
+        "example": "Grabwell"
+      }
+    }
+  },
+  "popupConnectedVersion": {
+    "message": "Свързано с $APP$ $VERSION$",
+    "placeholders": {
+      "app": {
+        "content": "$1",
+        "example": "Grabwell"
+      },
+      "version": {
+        "content": "$2",
+        "example": "0.2.0"
+      }
+    }
+  },
+  "popupCannotReach": {
+    "message": "Няма връзка с {APP_NAME}"
+  },
+  "popupHelpSafari": {
+    "message": "Отворете {APP_NAME} веднъж и опитайте отново."
+  },
+  "popupHelpConnect": {
+    "message": "Отворете {APP_NAME}, изберете Настройки › Браузъри и щракнете Свържи. Дотогава изтеглянията остават в браузъра."
+  },
+  "popupTakeOver": {
+    "message": "Поемай изтеглянията"
+  },
+  "popupTakeOverOnSite": {
+    "message": "Поемай в $SITE$",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "popupDownloadPageLinks": {
+    "message": "Изтегли препратките на тази страница…"
+  },
+  "popupDownloadPageMedia": {
+    "message": "Изтегли медията на тази страница…"
+  },
+  "popupExploreSite": {
+    "message": "Обходи този сайт…"
+  },
+  "popupSkipNext": {
+    "message": "Остави следващото изтегляне на браузъра"
+  },
+  "popupSkipNextDone": {
+    "message": "Следващото изтегляне (до една минута) остава в браузъра"
+  },
+  "popupSettings": {
+    "message": "Настройки"
+  },
+  "popupSending": {
+    "message": "Изпращане…"
+  },
+  "popupLookingForMedia": {
+    "message": "Търсене на медия…"
+  },
+  "optionsPageTitle": {
+    "message": "Настройки на разширението {APP_NAME}"
+  },
+  "optionsHeading": {
+    "message": "Разширение за браузър {APP_NAME}"
+  },
+  "optionsIntro": {
+    "message": "Изпраща препратки и изтегляния от този браузър към {APP_NAME} на вашия Mac."
+  },
+  "optionsSectionCapture": {
+    "message": "Поемане на изтеглянията"
+  },
+  "optionsNoCaptureSafari": {
+    "message": "Safari не позволява на разширения да поемат изтеглянията му. Използвайте менюто с десния бутон, ⌥-щракване върху препратка или бутона над видео плейърите, за да изпращате неща към {APP_NAME}."
+  },
+  "optionsCapture": {
+    "message": "Изпращай към {APP_NAME} изтеглянията, които браузърът започва"
+  },
+  "optionsFileTypes": {
+    "message": "Типове файлове"
+  },
+  "optionsFileTypesNote": {
+    "message": "Разширения на файлове, разделени с интервали. Другите файлове се изтеглят в браузъра както обикновено."
+  },
+  "optionsRestoreDefaultTypes": {
+    "message": "Възстанови типовете по подразбиране"
+  },
+  "optionsMinSize": {
+    "message": "Най-малък размер за поемане (KB)"
+  },
+  "optionsMinSizeNote": {
+    "message": "0 поема всеки размер. Изтеглянията, чийто размер браузърът още не знае, винаги се поемат."
+  },
+  "optionsExcludedSites": {
+    "message": "Сайтове и адреси, които да не се пипат"
+  },
+  "optionsExcludedSitesNote": {
+    "message": "По един на ред. example.com обхваща и поддомейните си. Ред със * е шаблон за адрес: https://example.org/files/* или *.example.net/*.zip (* означава каквото и да е)."
+  },
+  "optionsClearList": {
+    "message": "Изчисти списъка"
+  },
+  "optionsCapturePrivate": {
+    "message": "Поемай изтеглянията и в частни прозорци"
+  },
+  "optionsSendCookies": {
+    "message": "Изпращай бисквитките на сайта с всяка препратка"
+  },
+  "optionsSectionClicks": {
+    "message": "Щракване върху препратки"
+  },
+  "optionsForceKey": {
+    "message": "Задръжте при щракване върху препратка, за да я изпратите към {APP_NAME}"
+  },
+  "keyOption": {
+    "message": "⌥ Option"
+  },
+  "keyOptionShift": {
+    "message": "⌥⇧ Option-Shift"
+  },
+  "keyControlOption": {
+    "message": "⌃⌥ Control-Option"
+  },
+  "keyNone": {
+    "message": "Без клавиш"
+  },
+  "optionsForceKeyNote": {
+    "message": "Изпраща препратката независимо от типа на файла, дори ако браузърът би я отворил като страница."
+  },
+  "optionsForceKeyHold": {
+    "message": "Задържането на клавиша изпраща и следващото изтегляне, което започне (за страници от типа „изтеглянето ще започне след няколко секунди“)"
+  },
+  "optionsForceKeySkipsPages": {
+    "message": "Клавишът оставя на браузъра препратките към страници, изображения и скриптове"
+  },
+  "optionsSkipKey": {
+    "message": "Задръжте при щракване върху препратка, за да я изтегли браузърът"
+  },
+  "optionsSelectionPanel": {
+    "message": "Предлагай изтегляне на препратките в избрания текст"
+  },
+  "optionsSelectionPanelMini": {
+    "message": "Направи бутона малък (само икона)"
+  },
+  "optionsSelectionPanelSites": {
+    "message": "Само в тези сайтове"
+  },
+  "optionsSelectionPanelSitesPlaceholder": {
+    "message": "Всички сайтове"
+  },
+  "optionsSelectionPanelSitesNote": {
+    "message": "По един на ред, като в списъка по-горе. Ако е празно, се предлага навсякъде."
+  },
+  "optionsSectionMenu": {
+    "message": "Меню с десния бутон"
+  },
+  "optionsMenuLink": {
+    "message": "Изтегли препратката"
+  },
+  "optionsMenuMedia": {
+    "message": "Изтегли медията (изображения, видео, аудио)"
+  },
+  "optionsMenuSelection": {
+    "message": "Изтегли избраните препратки"
+  },
+  "optionsMenuPage": {
+    "message": "Изтегли всички препратки (на страницата)"
+  },
+  "optionsMenuPageVideo": {
+    "message": "Изтегли видеото на тази страница"
+  },
+  "optionsMenuGrab": {
+    "message": "Обходи този сайт с „Изтегляне на сайтове“"
+  },
+  "optionsCookiesNote": {
+    "message": "Без бисквитки изтеглянията, за които трябва да сте влезли в сайта, ще се провалят в приложението. Бисквитките от частни прозорци никога не се изпращат."
+  },
+  "optionsSectionPlayers": {
+    "message": "Видео и аудио плейъри"
+  },
+  "optionsMediaButton": {
+    "message": "Показвай бутон за изтегляне над видео и аудио плейърите"
+  },
+  "optionsMediaButtonMini": {
+    "message": "Направи бутона малък (само икона)"
+  },
+  "optionsMediaButtonVideo": {
+    "message": "Над видео плейърите"
+  },
+  "optionsMediaButtonAudio": {
+    "message": "Над аудио плейърите"
+  },
+  "optionsMediaButtonHideDRM": {
+    "message": "Без бутон над плейъри със защита DRM"
+  },
+  "optionsMediaMinSeconds": {
+    "message": "Само за медия с поне такава продължителност (секунди)"
+  },
+  "optionsMediaMinSecondsNote": {
+    "message": "0 го показва при всякаква продължителност. Тогава кратките клипове, като откъси и реклами, не получават бутон. Медия с още неизвестна продължителност винаги получава бутон."
+  },
+  "optionsMediaButtonNote": {
+    "message": "Бутонът предлага файла на плейъра, когато той е обикновен уеб файл. Плейъри, които предават на части, и медия със защита DRM не могат да се изтеглят по този начин (бутонът го казва, освен ако не е изключен за тях по-горе). Моля, спазвайте условията на всеки сайт. Изброените по-горе сайтове също не получават бутон."
+  },
+  "optionsSaved": {
+    "message": "Запазено."
+  },
+  "optionsSectionPrivacy": {
+    "message": "Какво изпраща това разширение и къде"
+  },
+  "optionsPrivacyIntro": {
+    "message": "Когато използвате някоя от командите му или когато изтегляне бъде поето, разширението предава следното към {APP_NAME} на този Mac чрез вградения механизъм за съобщения (native messaging) на браузъра:"
+  },
+  "optionsPrivacyItemLink": {
+    "message": "адреса на препратката, текста ѝ на страницата и името, размера и типа на файла, когато браузърът ги знае;"
+  },
+  "optionsPrivacyItemPage": {
+    "message": "адреса и заглавието на страницата, на която е била препратката;"
+  },
+  "optionsPrivacyItemUserAgent": {
+    "message": "низа user-agent на браузъра ви;"
+  },
+  "optionsPrivacyItemCookies": {
+    "message": "бисквитките на сайта за тази препратка, ако настройката по-горе е включена."
+  },
+  "optionsPrivacyMedia": {
+    "message": "За да предлага файлове в бутона на плейъра, разширението запомня адресите на аудио и видео файловете, които даден раздел възпроизвежда. Този списък остава в паметта на браузъра за този раздел, изчиства се, когато разделът премине към друга страница, и се изпраща само когато щракнете бутона."
+  },
+  "optionsPrivacyNothingElse": {
+    "message": "То не изпраща нищо по мрежата и нищо на никой друг. Приложението използва тези данни само за заявките за изтегляне, никога не записва бисквитките със списъка с изтегляния (бисквитките на незавършено изтегляне чакат в Ключодържателя на macOS, докато то завърши, освен ако не изключите това в настройките на приложението), а адресът на страницата става полето „Where from“ на файла във Finder. Разширението чете препратките на страница само когато изберете команда „Изтегли … препратки“."
+  },
+  "playerDownloadVideo": {
+    "message": "Изтегли видеото"
+  },
+  "playerDownloadAudio": {
+    "message": "Изтегли аудиото"
+  },
+  "playerSending": {
+    "message": "Изпращане…"
+  },
+  "playerSent": {
+    "message": "Изпратено"
+  },
+  "playerNotSent": {
+    "message": "Не е изпратено"
+  },
+  "playerNoAnswer": {
+    "message": "Мениджърът на изтегляния не отговори."
+  },
+  "playerDRM": {
+    "message": "Медията на този плейър е защитена (DRM), затова не може да се изтегли."
+  },
+  "playerStreamsInPieces": {
+    "message": "Този плейър предава медията на части. Използвайте „Изтегли видеото на тази страница“ от менюто с десния бутон."
+  },
+  "playerNoMediaYet": {
+    "message": "Все още няма намерен медиен файл за този плейър. Пуснете го и опитайте отново."
+  },
+  "playerFindOnPage": {
+    "message": "Намери видеото на тази страница"
+  },
+  "playerDownloadCover": {
+    "message": "Изтегли корицата"
+  },
+  "playerChooseQualityInApp": {
+    "message": "Изберете качество в приложението"
+  },
+  "playerChooseQualityInAppHost": {
+    "message": "Изберете качество в приложението · $HOST$",
+    "placeholders": {
+      "host": {
+        "content": "$1",
+        "example": "cdn.example.com"
+      }
+    }
+  },
+  "playerStreamDASH": {
+    "message": "Видео поток (DASH)"
+  },
+  "playerStreamHLS": {
+    "message": "Видео поток (HLS)"
+  },
+  "playerChooseInAppWithSizes": {
+    "message": "Изберете в приложението, с размери"
+  },
+  "sizeBytes": {
+    "message": "$SIZE$ байта",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "512"
+      }
+    }
+  },
+  "sizeKB": {
+    "message": "$SIZE$ KB",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "640.5"
+      }
+    }
+  },
+  "sizeMB": {
+    "message": "$SIZE$ MB",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "12.3"
+      }
+    }
+  },
+  "sizeGB": {
+    "message": "$SIZE$ GB",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "1.4"
+      }
+    }
+  },
+  "qualityBest": {
+    "message": "Най-добро качество"
+  },
+  "qualityHeight": {
+    "message": "$HEIGHT$p",
+    "placeholders": {
+      "height": {
+        "content": "$1",
+        "example": "720"
+      }
+    }
+  },
+  "qualityAudioOnly": {
+    "message": "Само аудио"
+  },
+  "qualityOther": {
+    "message": "Други качества…"
+  },
+  "selectionDownloadLink": {
+    "message": "Изтегли препратката с {APP_NAME}"
+  },
+  "selectionDownloadLinks": {
+    "message": "Изтегли препратките с {APP_NAME} ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  }
+}

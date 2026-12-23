@@ -1,0 +1,11 @@
+<!doctype html><html><head><meta charset="utf-8"><title>HLS player</title>
+<style>body{font:15px -apple-system,sans-serif;margin:24px;background:#f4f5f7} video{display:block;margin:16px 0;border-radius:8px;background:#000}</style></head>
+<body><h1>HLS player (like hls.js)</h1>
+<video id="player" width="640" height="360" controls muted></video>
+<script>
+// Like a JavaScript HLS player: it fetches the playlist itself and feeds the video element a blob.
+fetch("/hls/master.m3u8").then(r => r.text())
+  .then(() => fetch("/media/sample-clip.mp4")).then(r => r.blob())
+  .then(b => { const v = document.getElementById("player"); v.src = URL.createObjectURL(b); v.play().catch(() => {}); });
+</script>
+</body></html>

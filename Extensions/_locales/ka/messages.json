@@ -1,0 +1,405 @@
+{
+  "extensionDescription": {
+    "message": "აგზავნის ბმულებს და ჩამოტვირთვებს თქვენს Mac-ზე არსებულ {APP_NAME}-ში."
+  },
+  "menuDownloadLink": {
+    "message": "ბმულის ჩამოტვირთვა {APP_NAME}-ით"
+  },
+  "menuDownloadMedia": {
+    "message": "მედიის ჩამოტვირთვა {APP_NAME}-ით"
+  },
+  "menuDownloadSelectedLinks": {
+    "message": "მონიშნული ბმულების ჩამოტვირთვა {APP_NAME}-ით…"
+  },
+  "menuDownloadAllLinks": {
+    "message": "ყველა ბმულის ჩამოტვირთვა {APP_NAME}-ით…"
+  },
+  "menuDownloadPageVideo": {
+    "message": "ამ გვერდის ვიდეოს ჩამოტვირთვა {APP_NAME}-ით…"
+  },
+  "menuExploreSite": {
+    "message": "ამ საიტის კვლევა {APP_NAME}-ის საიტის ამომღებით…"
+  },
+  "errorNoWebLinks": {
+    "message": "ვებ ბმულები ვერ მოიძებნა."
+  },
+  "errorNotWebLink": {
+    "message": "ეს არ არის ვებ ბმული."
+  },
+  "errorNotWebPage": {
+    "message": "ეს გვერდი ვებგვერდი არ არის (http ან https)."
+  },
+  "errorUnknown": {
+    "message": "უცნობი შეცდომა"
+  },
+  "errorNoReply": {
+    "message": "{APP_NAME} არ პასუხობს"
+  },
+  "badgeSent": {
+    "message": "✓"
+  },
+  "badgeError": {
+    "message": "!"
+  },
+  "popupChecking": {
+    "message": "მოწმდება…"
+  },
+  "popupConnected": {
+    "message": "დაკავშირებულია $APP$-თან",
+    "placeholders": {
+      "app": {
+        "content": "$1",
+        "example": "Grabwell"
+      }
+    }
+  },
+  "popupConnectedVersion": {
+    "message": "დაკავშირებულია $APP$ $VERSION$-თან",
+    "placeholders": {
+      "app": {
+        "content": "$1",
+        "example": "Grabwell"
+      },
+      "version": {
+        "content": "$2",
+        "example": "0.2.0"
+      }
+    }
+  },
+  "popupCannotReach": {
+    "message": "{APP_NAME}-თან დაკავშირება ვერ ხერხდება"
+  },
+  "popupHelpSafari": {
+    "message": "ერთხელ გახსენით {APP_NAME} და სცადეთ ხელახლა."
+  },
+  "popupHelpConnect": {
+    "message": "გახსენით {APP_NAME}, აირჩიეთ პარამეტრები › ბრაუზერები და დააჭირეთ „დაკავშირებას“. მანამდე ჩამოტვირთვები ბრაუზერში რჩება."
+  },
+  "popupTakeOver": {
+    "message": "ჩამოტვირთვების გადაბირება"
+  },
+  "popupTakeOverOnSite": {
+    "message": "გადაბირება საიტზე $SITE$",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "popupDownloadPageLinks": {
+    "message": "ამ გვერდის ბმულების ჩამოტვირთვა…"
+  },
+  "popupDownloadPageMedia": {
+    "message": "ამ გვერდის მედიის ჩამოტვირთვა…"
+  },
+  "popupExploreSite": {
+    "message": "ამ საიტის კვლევა…"
+  },
+  "popupSkipNext": {
+    "message": "შემდეგი ჩამოტვირთვა ბრაუზერს დარჩეს"
+  },
+  "popupSkipNextDone": {
+    "message": "შემდეგი ჩამოტვირთვა (ერთი წუთის განმავლობაში) ბრაუზერში დარჩება"
+  },
+  "popupSettings": {
+    "message": "პარამეტრები"
+  },
+  "popupSending": {
+    "message": "იგზავნება…"
+  },
+  "popupLookingForMedia": {
+    "message": "მედიის ძებნა…"
+  },
+  "optionsPageTitle": {
+    "message": "{APP_NAME}-ის გაფართოების პარამეტრები"
+  },
+  "optionsHeading": {
+    "message": "{APP_NAME}-ის ბრაუზერის გაფართოება"
+  },
+  "optionsIntro": {
+    "message": "აგზავნის ბმულებს და ჩამოტვირთვებს ამ ბრაუზერიდან თქვენს Mac-ზე არსებულ {APP_NAME}-ში."
+  },
+  "optionsSectionCapture": {
+    "message": "ჩამოტვირთვების გადაბირება"
+  },
+  "optionsNoCaptureSafari": {
+    "message": "Safari გაფართოებებს მისი ჩამოტვირთვების გადაბირების საშუალებას არ აძლევს. {APP_NAME}-ში გასაგზავნად გამოიყენეთ მარჯვენა ღილაკის მენიუ, ⌥-დაწკაპუნება ბმულზე ან ვიდეო ფლეერებზე არსებული ღილაკი."
+  },
+  "optionsCapture": {
+    "message": "ბრაუზერის დაწყებული ჩამოტვირთვების გაგზავნა {APP_NAME}-ში"
+  },
+  "optionsFileTypes": {
+    "message": "ფაილის ტიპები"
+  },
+  "optionsFileTypesNote": {
+    "message": "ფაილის გაფართოებები, გამოყოფილი ჰარით. სხვა ფაილები ჩვეულებრივ ბრაუზერში ჩამოიტვირთება."
+  },
+  "optionsRestoreDefaultTypes": {
+    "message": "ნაგულისხმევი ტიპების აღდგენა"
+  },
+  "optionsMinSize": {
+    "message": "გადასაბირებელი მინიმალური ზომა (კბ)"
+  },
+  "optionsMinSizeNote": {
+    "message": "0 ნიშნავს ნებისმიერ ზომას. ჩამოტვირთვები, რომელთა ზომაც ბრაუზერმა ჯერ არ იცის, ყოველთვის გადაიბირება."
+  },
+  "optionsExcludedSites": {
+    "message": "საიტები და მისამართები, რომლებსაც არ ეხება"
+  },
+  "optionsExcludedSitesNote": {
+    "message": "თითო ხაზზე ერთი. example.com მის ქვედომენებსაც მოიცავს. ხაზი *-ით მისამართის ნიმუშია: https://example.org/files/* ან *.example.net/*.zip (* ნიშნავს ნებისმიერ რამეს)."
+  },
+  "optionsClearList": {
+    "message": "სიის გასუფთავება"
+  },
+  "optionsCapturePrivate": {
+    "message": "ჩამოტვირთვების გადაბირება პირად ფანჯრებშიც"
+  },
+  "optionsSendCookies": {
+    "message": "საიტის ქუქიების გაგზავნა ყოველ ბმულთან ერთად"
+  },
+  "optionsSectionClicks": {
+    "message": "ბმულებზე დაწკაპუნება"
+  },
+  "optionsForceKey": {
+    "message": "დააჭირეთ ბმულზე დაწკაპუნებისას, რომ გაიგზავნოს {APP_NAME}-ში"
+  },
+  "keyOption": {
+    "message": "⌥ Option"
+  },
+  "keyOptionShift": {
+    "message": "⌥⇧ Option-Shift"
+  },
+  "keyControlOption": {
+    "message": "⌃⌥ Control-Option"
+  },
+  "keyNone": {
+    "message": "კლავიშის გარეშე"
+  },
+  "optionsForceKeyNote": {
+    "message": "აგზავნის ბმულს ფაილის ტიპის მიუხედავად, მაშინაც კი, თუ ბრაუზერი მას გვერდად გახსნიდა."
+  },
+  "optionsForceKeyHold": {
+    "message": "კლავიშის დაჭერა შემდეგ დაწყებულ ჩამოტვირთვასაც აგზავნის (გვერდებისთვის „თქვენი ჩამოტვირთვა რამდენიმე წამში დაიწყება“)"
+  },
+  "optionsForceKeySkipsPages": {
+    "message": "კლავიშით გვერდების, სურათებისა და სკრიპტების ბმულები ბრაუზერს რჩება"
+  },
+  "optionsSkipKey": {
+    "message": "დააჭირეთ ბმულზე დაწკაპუნებისას, რომ ბრაუზერმა ჩამოტვირთოს"
+  },
+  "optionsSelectionPanel": {
+    "message": "მონიშნულ ტექსტში არსებული ბმულების ჩამოტვირთვის შეთავაზება"
+  },
+  "optionsSelectionPanelMini": {
+    "message": "ამ ღილაკის დაპატარავება (მხოლოდ ხატულა)"
+  },
+  "optionsSelectionPanelSites": {
+    "message": "მხოლოდ ამ საიტებზე"
+  },
+  "optionsSelectionPanelSitesPlaceholder": {
+    "message": "ყველა საიტი"
+  },
+  "optionsSelectionPanelSitesNote": {
+    "message": "თითო ხაზზე ერთი, როგორც ზემოთა სიაში. ცარიელი ნიშნავს ყველგან."
+  },
+  "optionsSectionMenu": {
+    "message": "მარჯვენა ღილაკის მენიუ"
+  },
+  "optionsMenuLink": {
+    "message": "ბმულის ჩამოტვირთვა"
+  },
+  "optionsMenuMedia": {
+    "message": "მედიის ჩამოტვირთვა (სურათები, ვიდეო, აუდიო)"
+  },
+  "optionsMenuSelection": {
+    "message": "მონიშნული ბმულების ჩამოტვირთვა"
+  },
+  "optionsMenuPage": {
+    "message": "ყველა ბმულის ჩამოტვირთვა (გვერდზე)"
+  },
+  "optionsMenuPageVideo": {
+    "message": "ამ გვერდის ვიდეოს ჩამოტვირთვა"
+  },
+  "optionsMenuGrab": {
+    "message": "ამ საიტის კვლევა საიტის ამომღებით"
+  },
+  "optionsCookiesNote": {
+    "message": "ქუქიების გარეშე ჩამოტვირთვები, რომლებიც საიტზე შესვლას მოითხოვს, აპში ვერ შესრულდება. პირადი ფანჯრებისთვის ქუქიები არასოდეს იგზავნება."
+  },
+  "optionsSectionPlayers": {
+    "message": "ვიდეო და აუდიო ფლეერები"
+  },
+  "optionsMediaButton": {
+    "message": "ჩამოტვირთვის ღილაკის ჩვენება ვიდეო და აუდიო ფლეერებზე"
+  },
+  "optionsMediaButtonMini": {
+    "message": "ღილაკის დაპატარავება (მხოლოდ ხატულა)"
+  },
+  "optionsMediaButtonVideo": {
+    "message": "ვიდეო ფლეერებზე"
+  },
+  "optionsMediaButtonAudio": {
+    "message": "აუდიო ფლეერებზე"
+  },
+  "optionsMediaButtonHideDRM": {
+    "message": "ღილაკის გარეშე DRM-ით დაცულ ფლეერებზე"
+  },
+  "optionsMediaMinSeconds": {
+    "message": "მხოლოდ ამაზე არანაკლებ ხანგრძლივი მედიისთვის (წამი)"
+  },
+  "optionsMediaMinSecondsNote": {
+    "message": "0 ნიშნავს ნებისმიერ ხანგრძლივობას. სხვა შემთხვევაში მოკლე კლიპები, როგორიცაა პრევიუები და რეკლამები, ღილაკს არ იღებს. მედია, რომლის ხანგრძლივობაც ჯერ უცნობია, ღილაკს ყოველთვის იღებს."
+  },
+  "optionsMediaButtonNote": {
+    "message": "ღილაკი ფლეერის ფაილს გთავაზობთ, როცა ის ჩვეულებრივი ვებ ფაილია. ნაწილ-ნაწილ გადამცემი ფლეერები და DRM-ით დაცული მედია ასე ვერ ჩამოიტვირთება (ღილაკი ამას იტყობინება, თუ ზემოთ მათთვის გამორთული არ არის). გთხოვთ, პატივი სცეთ თითოეული საიტის პირობებს. ზემოთ ჩამოთვლილი საიტებიც ღილაკს არ იღებს."
+  },
+  "optionsSaved": {
+    "message": "შენახულია."
+  },
+  "optionsSectionPrivacy": {
+    "message": "რას აგზავნის ეს გაფართოება და სად"
+  },
+  "optionsPrivacyIntro": {
+    "message": "როცა მის რომელიმე ბრძანებას იყენებთ ან ჩამოტვირთვა გადაიბირება, გაფართოება ბრაუზერის native messaging-ის მეშვეობით ამ Mac-ზე არსებულ {APP_NAME}-ს გადასცემს:"
+  },
+  "optionsPrivacyItemLink": {
+    "message": "ბმულის მისამართს, მის ტექსტს გვერდზე და ფაილის სახელს, ზომასა და ტიპს, როცა ბრაუზერმა ისინი იცის;"
+  },
+  "optionsPrivacyItemPage": {
+    "message": "იმ გვერდის მისამართსა და სათაურს, სადაც ბმული იყო;"
+  },
+  "optionsPrivacyItemUserAgent": {
+    "message": "თქვენი ბრაუზერის user-agent სტრიქონს;"
+  },
+  "optionsPrivacyItemCookies": {
+    "message": "საიტის ქუქიებს ამ ბმულისთვის, თუ ზემოთა პარამეტრი ჩართულია."
+  },
+  "optionsPrivacyMedia": {
+    "message": "ფლეერის ღილაკში ფაილების შესათავაზებლად გაფართოება ინიშნავს იმ აუდიო და ვიდეო ფაილების მისამართებს, რომლებსაც ჩანართი უკრავს. ეს სია ამ ჩანართისთვის ბრაუზერის მეხსიერებაში რჩება, იშლება, როცა ჩანართი სხვა გვერდზე გადადის, და იგზავნება მხოლოდ ღილაკზე დაწკაპუნებისას."
+  },
+  "optionsPrivacyNothingElse": {
+    "message": "ის არაფერს აგზავნის ქსელით და არავის სხვას. აპი ამათ მხოლოდ ჩამოტვირთვის მოთხოვნებისთვის იყენებს, ქუქიებს არასოდეს ინახავს ჩამოტვირთვების სიასთან ერთად (დაუსრულებელი ჩამოტვირთვის ქუქიები macOS-ის Keychain-ში ელოდება მის დასრულებას, თუ ეს აპის პარამეტრებში არ გამორთეთ), ხოლო გვერდის მისამართი Finder-ში ფაილის „საიდან“ ველი ხდება. გაფართოება გვერდის ბმულებს მხოლოდ მაშინ კითხულობს, როცა „… ბმულების ჩამოტვირთვის“ ბრძანებას ირჩევთ."
+  },
+  "playerDownloadVideo": {
+    "message": "ვიდეოს ჩამოტვირთვა"
+  },
+  "playerDownloadAudio": {
+    "message": "აუდიოს ჩამოტვირთვა"
+  },
+  "playerSending": {
+    "message": "იგზავნება…"
+  },
+  "playerSent": {
+    "message": "გაიგზავნა"
+  },
+  "playerNotSent": {
+    "message": "არ გაიგზავნა"
+  },
+  "playerNoAnswer": {
+    "message": "ჩამოტვირთვების მენეჯერმა არ უპასუხა."
+  },
+  "playerDRM": {
+    "message": "ამ ფლეერის მედია დაცულია (DRM), ამიტომ მისი ჩამოტვირთვა შეუძლებელია."
+  },
+  "playerStreamsInPieces": {
+    "message": "ეს ფლეერი მედიას ნაწილ-ნაწილ გადასცემს. გამოიყენეთ „ამ გვერდის ვიდეოს ჩამოტვირთვა“ მარჯვენა ღილაკის მენიუდან."
+  },
+  "playerNoMediaYet": {
+    "message": "ამ ფლეერისთვის მედიაფაილი ჯერ ვერ მოიძებნა. დაიწყეთ დაკვრა და სცადეთ ხელახლა."
+  },
+  "playerFindOnPage": {
+    "message": "ვიდეოს პოვნა ამ გვერდზე"
+  },
+  "playerDownloadCover": {
+    "message": "გარეკანის სურათის ჩამოტვირთვა"
+  },
+  "playerChooseQualityInApp": {
+    "message": "ხარისხის არჩევა აპში"
+  },
+  "playerChooseQualityInAppHost": {
+    "message": "ხარისხის არჩევა აპში · $HOST$",
+    "placeholders": {
+      "host": {
+        "content": "$1",
+        "example": "cdn.example.com"
+      }
+    }
+  },
+  "playerStreamDASH": {
+    "message": "ვიდეო ნაკადი (DASH)"
+  },
+  "playerStreamHLS": {
+    "message": "ვიდეო ნაკადი (HLS)"
+  },
+  "playerChooseInAppWithSizes": {
+    "message": "არჩევა აპში, ზომებით"
+  },
+  "sizeBytes": {
+    "message": "$SIZE$ ბაიტი",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "512"
+      }
+    }
+  },
+  "sizeKB": {
+    "message": "$SIZE$ კბ",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "640.5"
+      }
+    }
+  },
+  "sizeMB": {
+    "message": "$SIZE$ მბ",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "12.3"
+      }
+    }
+  },
+  "sizeGB": {
+    "message": "$SIZE$ გბ",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "1.4"
+      }
+    }
+  },
+  "qualityBest": {
+    "message": "საუკეთესო ხარისხი"
+  },
+  "qualityHeight": {
+    "message": "$HEIGHT$p",
+    "placeholders": {
+      "height": {
+        "content": "$1",
+        "example": "720"
+      }
+    }
+  },
+  "qualityAudioOnly": {
+    "message": "მხოლოდ აუდიო"
+  },
+  "qualityOther": {
+    "message": "სხვა ხარისხები…"
+  },
+  "selectionDownloadLink": {
+    "message": "ბმულის ჩამოტვირთვა {APP_NAME}-ით"
+  },
+  "selectionDownloadLinks": {
+    "message": "ბმულების ჩამოტვირთვა {APP_NAME}-ით ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  }
+}

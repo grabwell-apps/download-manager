@@ -1,0 +1,4 @@
+/* cs: Info.plist text. {APP_NAME} is filled in when the app is built. */
+
+"NSAppleEventsUsageDescription" = "{APP_NAME} žádá System Events o vypnutí vašeho Macu, když zvolíte „Vypnout Mac“ pro okamžik dokončení stahování.";
+"Web Link" = "Webový odkaz";

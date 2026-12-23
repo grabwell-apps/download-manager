@@ -1,0 +1,405 @@
+{
+  "extensionDescription": {
+    "message": "Холбоос болон татаж авалтыг таны Mac дээрх {APP_NAME}-д илгээнэ."
+  },
+  "menuDownloadLink": {
+    "message": "Холбоосыг {APP_NAME}-ээр татах"
+  },
+  "menuDownloadMedia": {
+    "message": "Медиаг {APP_NAME}-ээр татах"
+  },
+  "menuDownloadSelectedLinks": {
+    "message": "Сонгосон холбоосыг {APP_NAME}-ээр татах…"
+  },
+  "menuDownloadAllLinks": {
+    "message": "Бүх холбоосыг {APP_NAME}-ээр татах…"
+  },
+  "menuDownloadPageVideo": {
+    "message": "Энэ хуудасны видеог {APP_NAME}-ээр татах…"
+  },
+  "menuExploreSite": {
+    "message": "Энэ сайтыг {APP_NAME}-ийн Сайтаас татагчаар судлах…"
+  },
+  "errorNoWebLinks": {
+    "message": "Вэб холбоос олдсонгүй."
+  },
+  "errorNotWebLink": {
+    "message": "Энэ вэб холбоос биш байна."
+  },
+  "errorNotWebPage": {
+    "message": "Энэ хуудас вэб хуудас биш байна (http эсвэл https)."
+  },
+  "errorUnknown": {
+    "message": "Тодорхойгүй алдаа"
+  },
+  "errorNoReply": {
+    "message": "{APP_NAME}-ээс хариу ирсэнгүй"
+  },
+  "badgeSent": {
+    "message": "✓"
+  },
+  "badgeError": {
+    "message": "!"
+  },
+  "popupChecking": {
+    "message": "Шалгаж байна…"
+  },
+  "popupConnected": {
+    "message": "$APP$-д холбогдсон",
+    "placeholders": {
+      "app": {
+        "content": "$1",
+        "example": "Grabwell"
+      }
+    }
+  },
+  "popupConnectedVersion": {
+    "message": "$APP$ $VERSION$-д холбогдсон",
+    "placeholders": {
+      "app": {
+        "content": "$1",
+        "example": "Grabwell"
+      },
+      "version": {
+        "content": "$2",
+        "example": "0.2.0"
+      }
+    }
+  },
+  "popupCannotReach": {
+    "message": "{APP_NAME}-тэй холбогдож чадахгүй байна"
+  },
+  "popupHelpSafari": {
+    "message": "{APP_NAME}-ийг нэг удаа нээгээд дахин оролдоно уу."
+  },
+  "popupHelpConnect": {
+    "message": "{APP_NAME}-ийг нээж, Тохиргоо › Хөтчүүд-ийг сонгоод Холбох дээр дарна уу. Тэр болтол татаж авалт хөтөч дээр үлдэнэ."
+  },
+  "popupTakeOver": {
+    "message": "Татаж авалтыг өөртөө авах"
+  },
+  "popupTakeOverOnSite": {
+    "message": "$SITE$ дээр өөртөө авах",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "popupDownloadPageLinks": {
+    "message": "Энэ хуудасны холбоосыг татах…"
+  },
+  "popupDownloadPageMedia": {
+    "message": "Энэ хуудасны медиаг татах…"
+  },
+  "popupExploreSite": {
+    "message": "Энэ сайтыг судлах…"
+  },
+  "popupSkipNext": {
+    "message": "Дараагийн татаж авалтыг хөтөчид үлдээх"
+  },
+  "popupSkipNextDone": {
+    "message": "Дараагийн татаж авалт (нэг минутын дотор) хөтөч дээр үлдэнэ"
+  },
+  "popupSettings": {
+    "message": "Тохиргоо"
+  },
+  "popupSending": {
+    "message": "Илгээж байна…"
+  },
+  "popupLookingForMedia": {
+    "message": "Медиа хайж байна…"
+  },
+  "optionsPageTitle": {
+    "message": "{APP_NAME} өргөтгөлийн тохиргоо"
+  },
+  "optionsHeading": {
+    "message": "{APP_NAME} хөтчийн өргөтгөл"
+  },
+  "optionsIntro": {
+    "message": "Энэ хөтчөөс холбоос болон татаж авалтыг таны Mac дээрх {APP_NAME}-д илгээнэ."
+  },
+  "optionsSectionCapture": {
+    "message": "Татаж авалтыг өөртөө авах"
+  },
+  "optionsNoCaptureSafari": {
+    "message": "Safari өргөтгөлд түүний татаж авалтыг өөртөө авахыг зөвшөөрдөггүй. {APP_NAME}-д илгээхийн тулд баруун товшилтын цэс, холбоос дээр ⌥-товшилт эсвэл видео тоглуулагчийн дээрх товчийг ашиглана уу."
+  },
+  "optionsCapture": {
+    "message": "Хөтчийн эхлүүлсэн татаж авалтыг {APP_NAME}-д илгээх"
+  },
+  "optionsFileTypes": {
+    "message": "Файлын төрөл"
+  },
+  "optionsFileTypesNote": {
+    "message": "Хоосон зайгаар тусгаарласан файлын өргөтгөлүүд. Бусад файл хөтөч дээр ердийнхөөрөө татагдана."
+  },
+  "optionsRestoreDefaultTypes": {
+    "message": "Өгөгдмөл төрлийг сэргээх"
+  },
+  "optionsMinSize": {
+    "message": "Өөртөө авах хамгийн бага хэмжээ (КБ)"
+  },
+  "optionsMinSizeNote": {
+    "message": "0 бол бүх хэмжээг авна. Хэмжээг нь хөтөч хараахан мэдэхгүй татаж авалтыг үргэлж өөртөө авна."
+  },
+  "optionsExcludedSites": {
+    "message": "Хөндөхгүй сайт ба хаягууд"
+  },
+  "optionsExcludedSitesNote": {
+    "message": "Мөр бүрд нэг. example.com нь дэд домэйнуудаа ч хамарна. * бүхий мөр нь хаягийн хэв маяг: https://example.org/files/* эсвэл *.example.net/*.zip (* нь ямар ч зүйлийг илэрхийлнэ)."
+  },
+  "optionsClearList": {
+    "message": "Жагсаалтыг арилгах"
+  },
+  "optionsCapturePrivate": {
+    "message": "Хувийн цонхны татаж авалтыг ч өөртөө авах"
+  },
+  "optionsSendCookies": {
+    "message": "Сайтын cookie-г холбоос бүртэй хамт илгээх"
+  },
+  "optionsSectionClicks": {
+    "message": "Холбоос дээр товших"
+  },
+  "optionsForceKey": {
+    "message": "Холбоосыг {APP_NAME}-д илгээхийн тулд товшихдоо дарж байх"
+  },
+  "keyOption": {
+    "message": "⌥ Option"
+  },
+  "keyOptionShift": {
+    "message": "⌥⇧ Option-Shift"
+  },
+  "keyControlOption": {
+    "message": "⌃⌥ Control-Option"
+  },
+  "keyNone": {
+    "message": "Товчгүй"
+  },
+  "optionsForceKeyNote": {
+    "message": "Файлын төрлөөс үл хамааран, хөтөч хуудас болгон нээх холбоос байсан ч илгээнэ."
+  },
+  "optionsForceKeyHold": {
+    "message": "Товчийг дарж байхад дараа нь эхлэх татаж авалтыг мөн илгээнэ (“таны татаж авалт хэдэн секундын дараа эхэлнэ” хуудсуудад)"
+  },
+  "optionsForceKeySkipsPages": {
+    "message": "Товчтой үед хуудас, зураг, скрипт рүү чиглэсэн холбоосыг хөтөчид үлдээнэ"
+  },
+  "optionsSkipKey": {
+    "message": "Холбоосыг хөтчөөр татуулахын тулд товшихдоо дарж байх"
+  },
+  "optionsSelectionPanel": {
+    "message": "Сонгосон текст дэх холбоосыг татахыг санал болгох"
+  },
+  "optionsSelectionPanelMini": {
+    "message": "Тэр товчийг жижиг болгох (зөвхөн дүрс)"
+  },
+  "optionsSelectionPanelSites": {
+    "message": "Зөвхөн эдгээр сайтад"
+  },
+  "optionsSelectionPanelSitesPlaceholder": {
+    "message": "Бүх сайт"
+  },
+  "optionsSelectionPanelSitesNote": {
+    "message": "Дээрх жагсаалтын адил мөр бүрд нэг. Хоосон бол хаа сайгүй санал болгоно."
+  },
+  "optionsSectionMenu": {
+    "message": "Баруун товшилтын цэс"
+  },
+  "optionsMenuLink": {
+    "message": "Холбоос татах"
+  },
+  "optionsMenuMedia": {
+    "message": "Медиа татах (зураг, видео, аудио)"
+  },
+  "optionsMenuSelection": {
+    "message": "Сонгосон холбоосыг татах"
+  },
+  "optionsMenuPage": {
+    "message": "Бүх холбоосыг татах (хуудсан дээрх)"
+  },
+  "optionsMenuPageVideo": {
+    "message": "Энэ хуудасны видеог татах"
+  },
+  "optionsMenuGrab": {
+    "message": "Энэ сайтыг Сайтаас татагчаар судлах"
+  },
+  "optionsCookiesNote": {
+    "message": "Cookie-гүйгээр сайтад нэвтэрсэн байхыг шаарддаг татаж авалт аппд амжилтгүй болно. Хувийн цонхны cookie-г хэзээ ч илгээдэггүй."
+  },
+  "optionsSectionPlayers": {
+    "message": "Видео ба аудио тоглуулагч"
+  },
+  "optionsMediaButton": {
+    "message": "Видео ба аудио тоглуулагчийн дээр татах товч харуулах"
+  },
+  "optionsMediaButtonMini": {
+    "message": "Товчийг жижиг болгох (зөвхөн дүрс)"
+  },
+  "optionsMediaButtonVideo": {
+    "message": "Видео тоглуулагчийн дээр"
+  },
+  "optionsMediaButtonAudio": {
+    "message": "Аудио тоглуулагчийн дээр"
+  },
+  "optionsMediaButtonHideDRM": {
+    "message": "DRM-ээр хамгаалагдсан тоглуулагчийн дээр товч гаргахгүй"
+  },
+  "optionsMediaMinSeconds": {
+    "message": "Зөвхөн дор хаяж ийм урттай медиад (секунд)"
+  },
+  "optionsMediaMinSecondsNote": {
+    "message": "0 бол ямар ч урттай медиад харуулна. Үгүй бол урьдчилсан үзүүлбэр, сурталчилгаа зэрэг богино клипэд товч гарахгүй. Урт нь хараахан тодорхойгүй медиад үргэлж товч гарна."
+  },
+  "optionsMediaButtonNote": {
+    "message": "Тоглуулагчийн файл энгийн вэб файл бол товч түүнийг санал болгоно. Хэсэгчлэн дамжуулдаг тоглуулагч болон DRM-ээр хамгаалагдсан медиаг ингэж татах боломжгүй (дээр тэдэнд унтраагаагүй бол товч үүнийг хэлнэ). Сайт бүрийн нөхцөлийг хүндэтгэнэ үү. Дээрх жагсаалтын сайтуудад ч товч гарахгүй."
+  },
+  "optionsSaved": {
+    "message": "Хадгаллаа."
+  },
+  "optionsSectionPrivacy": {
+    "message": "Энэ өргөтгөл юуг, хаашаа илгээдэг вэ"
+  },
+  "optionsPrivacyIntro": {
+    "message": "Та түүний тушаалын аль нэгийг ашиглах, эсвэл татаж авалтыг өөртөө авах үед өргөтгөл хөтчийн native messaging-ээр дамжуулан энэ Mac дээрх {APP_NAME}-д дараахыг дамжуулна:"
+  },
+  "optionsPrivacyItemLink": {
+    "message": "холбоосын хаяг, хуудсан дээрх текст, хөтөч мэдэж байвал файлын нэр, хэмжээ, төрөл;"
+  },
+  "optionsPrivacyItemPage": {
+    "message": "холбоос байсан хуудасны хаяг ба гарчиг;"
+  },
+  "optionsPrivacyItemUserAgent": {
+    "message": "таны хөтчийн user-agent мөр;"
+  },
+  "optionsPrivacyItemCookies": {
+    "message": "дээрх тохиргоо асаалттай бол тухайн холбоосын сайтын cookie."
+  },
+  "optionsPrivacyMedia": {
+    "message": "Тоглуулагчийн товчинд файл санал болгохын тулд өргөтгөл тухайн табын тоглуулсан аудио, видео файлын хаягийг тэмдэглэнэ. Энэ жагсаалт тухайн табад зориулж хөтчийн санах ойд үлдэж, таб өөр хуудас руу шилжихэд арилах бөгөөд зөвхөн та товчийг дарахад илгээгдэнэ."
+  },
+  "optionsPrivacyNothingElse": {
+    "message": "Сүлжээгээр юу ч илгээдэггүй, өөр хэнд ч юу ч илгээдэггүй. Апп эдгээрийг зөвхөн татах хүсэлт гаргахад ашигладаг, cookie-г татаж авалтын жагсаалттай хамт хэзээ ч хадгалдаггүй (дуусаагүй татаж авалтын cookie нь дуустал macOS-ийн Түлхүүрийн цомцонд хүлээнэ, хэрэв та үүнийг аппын тохиргоонд унтраагаагүй бол), хуудасны хаяг нь Finder дахь файлын “Хаанаас” болно. Өргөтгөл хуудасны холбоосыг зөвхөн та “… холбоосыг татах” тушаал сонгоход уншина."
+  },
+  "playerDownloadVideo": {
+    "message": "Видео татах"
+  },
+  "playerDownloadAudio": {
+    "message": "Аудио татах"
+  },
+  "playerSending": {
+    "message": "Илгээж байна…"
+  },
+  "playerSent": {
+    "message": "Илгээсэн"
+  },
+  "playerNotSent": {
+    "message": "Илгээгдээгүй"
+  },
+  "playerNoAnswer": {
+    "message": "Татаж авалтын менежер хариу өгсөнгүй."
+  },
+  "playerDRM": {
+    "message": "Энэ тоглуулагчийн медиа хамгаалагдсан (DRM) тул татах боломжгүй."
+  },
+  "playerStreamsInPieces": {
+    "message": "Энэ тоглуулагч медиаг хэсэгчлэн дамжуулдаг. Баруун товшилтын цэснээс “Энэ хуудасны видеог татах”-ыг ашиглана уу."
+  },
+  "playerNoMediaYet": {
+    "message": "Энэ тоглуулагчид медиа файл хараахан олдсонгүй. Тоглуулж эхлээд дахин оролдоно уу."
+  },
+  "playerFindOnPage": {
+    "message": "Энэ хуудаснаас видеог олох"
+  },
+  "playerDownloadCover": {
+    "message": "Нүүр зургийг татах"
+  },
+  "playerChooseQualityInApp": {
+    "message": "Чанарыг аппд сонгох"
+  },
+  "playerChooseQualityInAppHost": {
+    "message": "Чанарыг аппд сонгох · $HOST$",
+    "placeholders": {
+      "host": {
+        "content": "$1",
+        "example": "cdn.example.com"
+      }
+    }
+  },
+  "playerStreamDASH": {
+    "message": "Видео урсгал (DASH)"
+  },
+  "playerStreamHLS": {
+    "message": "Видео урсгал (HLS)"
+  },
+  "playerChooseInAppWithSizes": {
+    "message": "Аппд хэмжээтэй нь сонгох"
+  },
+  "sizeBytes": {
+    "message": "$SIZE$ байт",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "512"
+      }
+    }
+  },
+  "sizeKB": {
+    "message": "$SIZE$ КБ",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "640.5"
+      }
+    }
+  },
+  "sizeMB": {
+    "message": "$SIZE$ МБ",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "12.3"
+      }
+    }
+  },
+  "sizeGB": {
+    "message": "$SIZE$ ГБ",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "1.4"
+      }
+    }
+  },
+  "qualityBest": {
+    "message": "Шилдэг чанар"
+  },
+  "qualityHeight": {
+    "message": "$HEIGHT$p",
+    "placeholders": {
+      "height": {
+        "content": "$1",
+        "example": "720"
+      }
+    }
+  },
+  "qualityAudioOnly": {
+    "message": "Зөвхөн аудио"
+  },
+  "qualityOther": {
+    "message": "Бусад чанар…"
+  },
+  "selectionDownloadLink": {
+    "message": "Холбоосыг {APP_NAME}-ээр татах"
+  },
+  "selectionDownloadLinks": {
+    "message": "Холбоосуудыг {APP_NAME}-ээр татах ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  }
+}

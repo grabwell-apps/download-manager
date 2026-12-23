@@ -1,0 +1,3 @@
+/* ru: the Services menu item. {APP_NAME} is filled in when the app is built. */
+
+"Download with {APP_NAME}" = "Загрузить с помощью {APP_NAME}";

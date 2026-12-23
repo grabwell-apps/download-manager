@@ -1,0 +1,405 @@
+{
+  "extensionDescription": {
+    "message": "Hivatkozások és letöltések küldése a Macen futó {APP_NAME} alkalmazásnak."
+  },
+  "menuDownloadLink": {
+    "message": "Hivatkozás letöltése ezzel: {APP_NAME}"
+  },
+  "menuDownloadMedia": {
+    "message": "Média letöltése ezzel: {APP_NAME}"
+  },
+  "menuDownloadSelectedLinks": {
+    "message": "Kijelölt hivatkozások letöltése ezzel: {APP_NAME}…"
+  },
+  "menuDownloadAllLinks": {
+    "message": "Minden hivatkozás letöltése ezzel: {APP_NAME}…"
+  },
+  "menuDownloadPageVideo": {
+    "message": "Videó letöltése ezen az oldalon ezzel: {APP_NAME}…"
+  },
+  "menuExploreSite": {
+    "message": "Webhely feltárása a(z) {APP_NAME} Webhelyletöltőjével…"
+  },
+  "errorNoWebLinks": {
+    "message": "Nem található webes hivatkozás."
+  },
+  "errorNotWebLink": {
+    "message": "Ez nem webes hivatkozás."
+  },
+  "errorNotWebPage": {
+    "message": "Ez az oldal nem weboldal (http vagy https)."
+  },
+  "errorUnknown": {
+    "message": "Ismeretlen hiba"
+  },
+  "errorNoReply": {
+    "message": "Nem érkezett válasz ettől: {APP_NAME}"
+  },
+  "badgeSent": {
+    "message": "✓"
+  },
+  "badgeError": {
+    "message": "!"
+  },
+  "popupChecking": {
+    "message": "Ellenőrzés…"
+  },
+  "popupConnected": {
+    "message": "Kapcsolódva: $APP$",
+    "placeholders": {
+      "app": {
+        "content": "$1",
+        "example": "Grabwell"
+      }
+    }
+  },
+  "popupConnectedVersion": {
+    "message": "Kapcsolódva: $APP$ $VERSION$",
+    "placeholders": {
+      "app": {
+        "content": "$1",
+        "example": "Grabwell"
+      },
+      "version": {
+        "content": "$2",
+        "example": "0.2.0"
+      }
+    }
+  },
+  "popupCannotReach": {
+    "message": "Nem érhető el: {APP_NAME}"
+  },
+  "popupHelpSafari": {
+    "message": "Nyisd meg egyszer a(z) {APP_NAME} alkalmazást, majd próbáld újra."
+  },
+  "popupHelpConnect": {
+    "message": "Nyisd meg a(z) {APP_NAME} alkalmazást, válaszd a Beállítások › Böngészők lapot, és kattints a Csatlakoztatás gombra. Addig a letöltések a böngészőben maradnak."
+  },
+  "popupTakeOver": {
+    "message": "Letöltések átvétele"
+  },
+  "popupTakeOverOnSite": {
+    "message": "Átvétel ezen a webhelyen: $SITE$",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "popupDownloadPageLinks": {
+    "message": "Az oldal hivatkozásainak letöltése…"
+  },
+  "popupDownloadPageMedia": {
+    "message": "Az oldal médiájának letöltése…"
+  },
+  "popupExploreSite": {
+    "message": "Webhely feltárása…"
+  },
+  "popupSkipNext": {
+    "message": "A következő letöltést kezelje a böngésző"
+  },
+  "popupSkipNextDone": {
+    "message": "A következő letöltés (egy percen belül) a böngészőben marad"
+  },
+  "popupSettings": {
+    "message": "Beállítások"
+  },
+  "popupSending": {
+    "message": "Küldés…"
+  },
+  "popupLookingForMedia": {
+    "message": "Média keresése…"
+  },
+  "optionsPageTitle": {
+    "message": "{APP_NAME} – bővítménybeállítások"
+  },
+  "optionsHeading": {
+    "message": "{APP_NAME} böngészőbővítmény"
+  },
+  "optionsIntro": {
+    "message": "Hivatkozásokat és letöltéseket küld ebből a böngészőből a Macen futó {APP_NAME} alkalmazásnak."
+  },
+  "optionsSectionCapture": {
+    "message": "Letöltések átvétele"
+  },
+  "optionsNoCaptureSafari": {
+    "message": "A Safari nem engedi, hogy a bővítmények átvegyék a letöltéseit. A jobb gombos menüvel, egy hivatkozásra ⌥-kattintással vagy a videólejátszók feletti gombbal küldhetsz dolgokat a(z) {APP_NAME} alkalmazásnak."
+  },
+  "optionsCapture": {
+    "message": "A böngésző által indított letöltések küldése ennek: {APP_NAME}"
+  },
+  "optionsFileTypes": {
+    "message": "Fájltípusok"
+  },
+  "optionsFileTypesNote": {
+    "message": "Szóközzel elválasztott kiterjesztések. A többi fájl a szokásos módon a böngészőben töltődik le."
+  },
+  "optionsRestoreDefaultTypes": {
+    "message": "Alapértelmezett típusok visszaállítása"
+  },
+  "optionsMinSize": {
+    "message": "Az átvett letöltések legkisebb mérete (KB)"
+  },
+  "optionsMinSizeNote": {
+    "message": "A 0 minden méretet átvesz. Azokat a letöltéseket, amelyek méretét a böngésző még nem ismeri, mindig átveszi."
+  },
+  "optionsExcludedSites": {
+    "message": "Kihagyott webhelyek és címek"
+  },
+  "optionsExcludedSitesNote": {
+    "message": "Soronként egy. Az example.com az aldomainjeit is lefedi. A *-ot tartalmazó sor címminta: https://example.org/files/* vagy *.example.net/*.zip (a * bármit jelölhet)."
+  },
+  "optionsClearList": {
+    "message": "Lista törlése"
+  },
+  "optionsCapturePrivate": {
+    "message": "Letöltések átvétele a privát ablakokban is"
+  },
+  "optionsSendCookies": {
+    "message": "A webhely sütijeinek küldése minden hivatkozással"
+  },
+  "optionsSectionClicks": {
+    "message": "Kattintás hivatkozásokra"
+  },
+  "optionsForceKey": {
+    "message": "Ezt tartsd lenyomva hivatkozásra kattintáskor, hogy a(z) {APP_NAME} kapja meg"
+  },
+  "keyOption": {
+    "message": "⌥ Option"
+  },
+  "keyOptionShift": {
+    "message": "⌥⇧ Option-Shift"
+  },
+  "keyControlOption": {
+    "message": "⌃⌥ Control-Option"
+  },
+  "keyNone": {
+    "message": "Nincs billentyű"
+  },
+  "optionsForceKeyNote": {
+    "message": "Fájltípustól függetlenül elküldi a hivatkozást, akkor is, ha a böngésző oldalként nyitná meg."
+  },
+  "optionsForceKeyHold": {
+    "message": "A billentyű lenyomva tartása a következő induló letöltést is elküldi (a „letöltése néhány másodperc múlva indul” típusú oldalakhoz)"
+  },
+  "optionsForceKeySkipsPages": {
+    "message": "A billentyű az oldalakra, képekre és szkriptekre mutató hivatkozásokat a böngészőre hagyja"
+  },
+  "optionsSkipKey": {
+    "message": "Ezt tartsd lenyomva hivatkozásra kattintáskor, hogy a böngésző töltse le"
+  },
+  "optionsSelectionPanel": {
+    "message": "A kijelölt szövegben lévő hivatkozások letöltésének felajánlása"
+  },
+  "optionsSelectionPanelMini": {
+    "message": "A gomb legyen kicsi (csak ikon)"
+  },
+  "optionsSelectionPanelSites": {
+    "message": "Csak ezeken a webhelyeken"
+  },
+  "optionsSelectionPanelSitesPlaceholder": {
+    "message": "Minden webhely"
+  },
+  "optionsSelectionPanelSitesNote": {
+    "message": "Soronként egy, mint a fenti listában. Ha üres, mindenhol felajánlja."
+  },
+  "optionsSectionMenu": {
+    "message": "Jobb gombos menü"
+  },
+  "optionsMenuLink": {
+    "message": "Hivatkozás letöltése"
+  },
+  "optionsMenuMedia": {
+    "message": "Média letöltése (képek, videó, hang)"
+  },
+  "optionsMenuSelection": {
+    "message": "Kijelölt hivatkozások letöltése"
+  },
+  "optionsMenuPage": {
+    "message": "Minden hivatkozás letöltése (az oldalon)"
+  },
+  "optionsMenuPageVideo": {
+    "message": "Videó letöltése ezen az oldalon"
+  },
+  "optionsMenuGrab": {
+    "message": "Webhely feltárása a Webhelyletöltővel"
+  },
+  "optionsCookiesNote": {
+    "message": "Sütik nélkül azok a letöltések, amelyekhez be kell jelentkezned a webhelyre, sikertelenek lesznek az alkalmazásban. A privát ablakok sütijeit soha nem küldi el."
+  },
+  "optionsSectionPlayers": {
+    "message": "Videó- és hanglejátszók"
+  },
+  "optionsMediaButton": {
+    "message": "Letöltés gomb megjelenítése a videó- és hanglejátszók fölött"
+  },
+  "optionsMediaButtonMini": {
+    "message": "A gomb legyen kicsi (csak ikon)"
+  },
+  "optionsMediaButtonVideo": {
+    "message": "A videólejátszók fölött"
+  },
+  "optionsMediaButtonAudio": {
+    "message": "A hanglejátszók fölött"
+  },
+  "optionsMediaButtonHideDRM": {
+    "message": "Ne legyen gomb a DRM-mel védett lejátszók fölött"
+  },
+  "optionsMediaMinSeconds": {
+    "message": "Csak legalább ilyen hosszú médiához (másodperc)"
+  },
+  "optionsMediaMinSecondsNote": {
+    "message": "0 esetén bármilyen hosszhoz megjelenik. Ilyenkor a rövid klipek, például az előzetesek és a reklámok nem kapnak gombot. Az ismeretlen hosszúságú média mindig kap gombot."
+  },
+  "optionsMediaButtonNote": {
+    "message": "A gomb a lejátszó fájlját kínálja fel, ha az közönséges webes fájl. A darabokban streamelő lejátszók és a DRM-mel védett média így nem tölthető le (a gomb ezt jelzi, hacsak fent ki nem kapcsoltad számukra). Kérjük, tartsd tiszteletben az egyes webhelyek feltételeit. A fent felsorolt webhelyek sem kapnak gombot."
+  },
+  "optionsSaved": {
+    "message": "Mentve."
+  },
+  "optionsSectionPrivacy": {
+    "message": "Mit küld ez a bővítmény, és hová"
+  },
+  "optionsPrivacyIntro": {
+    "message": "Ha használod valamelyik parancsát, vagy egy letöltést átvesz, a bővítmény a böngésző natív üzenetküldésén keresztül a következőket adja át a(z) {APP_NAME} alkalmazásnak ezen a Macen:"
+  },
+  "optionsPrivacyItemLink": {
+    "message": "a hivatkozás címét, a szövegét az oldalon, valamint a fájl nevét, méretét és típusát, ha a böngésző ismeri őket;"
+  },
+  "optionsPrivacyItemPage": {
+    "message": "annak az oldalnak a címét és címsorát, amelyen a hivatkozás volt;"
+  },
+  "optionsPrivacyItemUserAgent": {
+    "message": "a böngésződ user-agent karakterláncát;"
+  },
+  "optionsPrivacyItemCookies": {
+    "message": "a webhely sütijeit az adott hivatkozáshoz, ha a fenti beállítás be van kapcsolva."
+  },
+  "optionsPrivacyMedia": {
+    "message": "Hogy a lejátszó gombja fájlokat kínálhasson fel, a bővítmény feljegyzi a lap által lejátszott hang- és videófájlok címét. Ez a lista az adott laphoz a böngésző memóriájában marad, törlődik, amikor a lap másik oldalra lép, és csak akkor kerül elküldésre, ha a gombra kattintasz."
+  },
+  "optionsPrivacyNothingElse": {
+    "message": "Semmit sem küld a hálózaton, és senki másnak sem. Az alkalmazás ezeket csak a letöltési kérésekhez használja, a sütiket sosem menti a letöltési listával (egy befejezetlen letöltés sütijei a macOS Kulcskarikában várnak a letöltés befejezéséig, hacsak ki nem kapcsolod ezt az alkalmazás beállításaiban), az oldal címe pedig a fájl „Honnan” mezője lesz a Finderben. A bővítmény csak akkor olvassa be egy oldal hivatkozásait, ha a „… hivatkozás(ok) letöltése” parancsok egyikét választod."
+  },
+  "playerDownloadVideo": {
+    "message": "Videó letöltése"
+  },
+  "playerDownloadAudio": {
+    "message": "Hang letöltése"
+  },
+  "playerSending": {
+    "message": "Küldés…"
+  },
+  "playerSent": {
+    "message": "Elküldve"
+  },
+  "playerNotSent": {
+    "message": "Nincs elküldve"
+  },
+  "playerNoAnswer": {
+    "message": "A letöltéskezelő nem válaszolt."
+  },
+  "playerDRM": {
+    "message": "A lejátszó médiája védett (DRM), ezért nem tölthető le."
+  },
+  "playerStreamsInPieces": {
+    "message": "Ez a lejátszó darabokban streameli a médiát. Használd a jobb gombos menü „Videó letöltése ezen az oldalon” parancsát."
+  },
+  "playerNoMediaYet": {
+    "message": "Ehhez a lejátszóhoz még nem található médiafájl. Indítsd el a lejátszást, majd próbáld újra."
+  },
+  "playerFindOnPage": {
+    "message": "A videó megkeresése ezen az oldalon"
+  },
+  "playerDownloadCover": {
+    "message": "Borítókép letöltése"
+  },
+  "playerChooseQualityInApp": {
+    "message": "Minőség kiválasztása az alkalmazásban"
+  },
+  "playerChooseQualityInAppHost": {
+    "message": "Minőség kiválasztása az alkalmazásban · $HOST$",
+    "placeholders": {
+      "host": {
+        "content": "$1",
+        "example": "cdn.example.com"
+      }
+    }
+  },
+  "playerStreamDASH": {
+    "message": "Videóstream (DASH)"
+  },
+  "playerStreamHLS": {
+    "message": "Videóstream (HLS)"
+  },
+  "playerChooseInAppWithSizes": {
+    "message": "Választás az alkalmazásban, méretekkel"
+  },
+  "sizeBytes": {
+    "message": "$SIZE$ bájt",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "512"
+      }
+    }
+  },
+  "sizeKB": {
+    "message": "$SIZE$ KB",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "640.5"
+      }
+    }
+  },
+  "sizeMB": {
+    "message": "$SIZE$ MB",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "12.3"
+      }
+    }
+  },
+  "sizeGB": {
+    "message": "$SIZE$ GB",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "1.4"
+      }
+    }
+  },
+  "qualityBest": {
+    "message": "Legjobb minőség"
+  },
+  "qualityHeight": {
+    "message": "$HEIGHT$p",
+    "placeholders": {
+      "height": {
+        "content": "$1",
+        "example": "720"
+      }
+    }
+  },
+  "qualityAudioOnly": {
+    "message": "Csak hang"
+  },
+  "qualityOther": {
+    "message": "Más minőségek…"
+  },
+  "selectionDownloadLink": {
+    "message": "Hivatkozás letöltése ezzel: {APP_NAME}"
+  },
+  "selectionDownloadLinks": {
+    "message": "Hivatkozások letöltése ezzel: {APP_NAME} ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  }
+}

@@ -1,0 +1,405 @@
+{
+  "extensionDescription": {
+    "message": "Envie links e transferências para {APP_NAME} no seu Mac."
+  },
+  "menuDownloadLink": {
+    "message": "Transferir Link com {APP_NAME}"
+  },
+  "menuDownloadMedia": {
+    "message": "Transferir Multimédia com {APP_NAME}"
+  },
+  "menuDownloadSelectedLinks": {
+    "message": "Transferir Links Selecionados com {APP_NAME}…"
+  },
+  "menuDownloadAllLinks": {
+    "message": "Transferir Todos os Links com {APP_NAME}…"
+  },
+  "menuDownloadPageVideo": {
+    "message": "Transferir Vídeo Nesta Página com {APP_NAME}…"
+  },
+  "menuExploreSite": {
+    "message": "Explorar Este Site com o Capturador de Sites de {APP_NAME}…"
+  },
+  "errorNoWebLinks": {
+    "message": "Não foram encontrados links web."
+  },
+  "errorNotWebLink": {
+    "message": "Isso não é um link web."
+  },
+  "errorNotWebPage": {
+    "message": "Esta página não é uma página web (http ou https)."
+  },
+  "errorUnknown": {
+    "message": "Erro desconhecido"
+  },
+  "errorNoReply": {
+    "message": "Sem resposta de {APP_NAME}"
+  },
+  "badgeSent": {
+    "message": "✓"
+  },
+  "badgeError": {
+    "message": "!"
+  },
+  "popupChecking": {
+    "message": "A verificar…"
+  },
+  "popupConnected": {
+    "message": "Ligado a $APP$",
+    "placeholders": {
+      "app": {
+        "content": "$1",
+        "example": "Grabwell"
+      }
+    }
+  },
+  "popupConnectedVersion": {
+    "message": "Ligado a $APP$ $VERSION$",
+    "placeholders": {
+      "app": {
+        "content": "$1",
+        "example": "Grabwell"
+      },
+      "version": {
+        "content": "$2",
+        "example": "0.2.0"
+      }
+    }
+  },
+  "popupCannotReach": {
+    "message": "Não é possível contactar {APP_NAME}"
+  },
+  "popupHelpSafari": {
+    "message": "Abra {APP_NAME} uma vez e tente novamente."
+  },
+  "popupHelpConnect": {
+    "message": "Abra {APP_NAME}, escolha Definições › Navegadores e clique em Ligar. Até lá, as transferências ficam no navegador."
+  },
+  "popupTakeOver": {
+    "message": "Assumir as transferências"
+  },
+  "popupTakeOverOnSite": {
+    "message": "Assumir em $SITE$",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "popupDownloadPageLinks": {
+    "message": "Transferir os links desta página…"
+  },
+  "popupDownloadPageMedia": {
+    "message": "Transferir a multimédia desta página…"
+  },
+  "popupExploreSite": {
+    "message": "Explorar este site…"
+  },
+  "popupSkipNext": {
+    "message": "Deixar a próxima transferência ao navegador"
+  },
+  "popupSkipNextDone": {
+    "message": "A próxima transferência (no espaço de um minuto) fica no navegador"
+  },
+  "popupSettings": {
+    "message": "Definições"
+  },
+  "popupSending": {
+    "message": "A enviar…"
+  },
+  "popupLookingForMedia": {
+    "message": "A procurar multimédia…"
+  },
+  "optionsPageTitle": {
+    "message": "Definições da extensão {APP_NAME}"
+  },
+  "optionsHeading": {
+    "message": "Extensão de navegador {APP_NAME}"
+  },
+  "optionsIntro": {
+    "message": "Envia links e transferências deste navegador para {APP_NAME} no seu Mac."
+  },
+  "optionsSectionCapture": {
+    "message": "Assumir transferências"
+  },
+  "optionsNoCaptureSafari": {
+    "message": "O Safari não permite que as extensões assumam as suas transferências. Use o menu de contexto, o clique com ⌥ num link ou o botão sobre os leitores de vídeo para enviar para {APP_NAME}."
+  },
+  "optionsCapture": {
+    "message": "Enviar para {APP_NAME} as transferências que o navegador inicia"
+  },
+  "optionsFileTypes": {
+    "message": "Tipos de ficheiro"
+  },
+  "optionsFileTypesNote": {
+    "message": "Extensões de ficheiro separadas por espaços. Os outros ficheiros são transferidos no navegador como habitualmente."
+  },
+  "optionsRestoreDefaultTypes": {
+    "message": "Repor Tipos Predefinidos"
+  },
+  "optionsMinSize": {
+    "message": "Tamanho mínimo a assumir (KB)"
+  },
+  "optionsMinSizeNote": {
+    "message": "0 aceita qualquer tamanho. As transferências cujo tamanho o navegador ainda não conhece são sempre assumidas."
+  },
+  "optionsExcludedSites": {
+    "message": "Sites e endereços a ignorar"
+  },
+  "optionsExcludedSitesNote": {
+    "message": "Um por linha. example.com abrange também os seus subdomínios. Uma linha com * é um padrão de endereço: https://example.org/files/* ou *.example.net/*.zip (* representa qualquer coisa)."
+  },
+  "optionsClearList": {
+    "message": "Limpar a Lista"
+  },
+  "optionsCapturePrivate": {
+    "message": "Assumir também as transferências em janelas privadas"
+  },
+  "optionsSendCookies": {
+    "message": "Enviar os cookies do site com cada link"
+  },
+  "optionsSectionClicks": {
+    "message": "Clicar em links"
+  },
+  "optionsForceKey": {
+    "message": "Manter premida ao clicar num link para o enviar para {APP_NAME}"
+  },
+  "keyOption": {
+    "message": "⌥ Option"
+  },
+  "keyOptionShift": {
+    "message": "⌥⇧ Option-Shift"
+  },
+  "keyControlOption": {
+    "message": "⌃⌥ Control-Option"
+  },
+  "keyNone": {
+    "message": "Nenhuma tecla"
+  },
+  "optionsForceKeyNote": {
+    "message": "Envia o link seja qual for o tipo de ficheiro, mesmo um que este navegador abriria como página."
+  },
+  "optionsForceKeyHold": {
+    "message": "Manter a tecla premida também envia a próxima transferência que iniciar (para páginas do tipo “a sua transferência começa dentro de alguns segundos”)"
+  },
+  "optionsForceKeySkipsPages": {
+    "message": "A tecla deixa ao navegador os links para páginas, imagens e scripts"
+  },
+  "optionsSkipKey": {
+    "message": "Manter premida ao clicar num link para o navegador o transferir"
+  },
+  "optionsSelectionPanel": {
+    "message": "Oferecer a transferência dos links do texto selecionado"
+  },
+  "optionsSelectionPanelMini": {
+    "message": "Tornar esse botão pequeno (só um ícone)"
+  },
+  "optionsSelectionPanelSites": {
+    "message": "Só nestes sites"
+  },
+  "optionsSelectionPanelSitesPlaceholder": {
+    "message": "Todos os sites"
+  },
+  "optionsSelectionPanelSitesNote": {
+    "message": "Um por linha, como na lista acima. Vazio, aparece em todo o lado."
+  },
+  "optionsSectionMenu": {
+    "message": "Menu de contexto"
+  },
+  "optionsMenuLink": {
+    "message": "Transferir Link"
+  },
+  "optionsMenuMedia": {
+    "message": "Transferir Multimédia (imagens, vídeo, áudio)"
+  },
+  "optionsMenuSelection": {
+    "message": "Transferir Links Selecionados"
+  },
+  "optionsMenuPage": {
+    "message": "Transferir Todos os Links (da página)"
+  },
+  "optionsMenuPageVideo": {
+    "message": "Transferir Vídeo Nesta Página"
+  },
+  "optionsMenuGrab": {
+    "message": "Explorar Este Site com o Capturador de Sites"
+  },
+  "optionsCookiesNote": {
+    "message": "Sem cookies, as transferências que exigem sessão iniciada no site falham na aplicação. Os cookies nunca são enviados para janelas privadas."
+  },
+  "optionsSectionPlayers": {
+    "message": "Leitores de vídeo e áudio"
+  },
+  "optionsMediaButton": {
+    "message": "Mostrar um botão de transferência sobre os leitores de vídeo e áudio"
+  },
+  "optionsMediaButtonMini": {
+    "message": "Tornar o botão pequeno (só um ícone)"
+  },
+  "optionsMediaButtonVideo": {
+    "message": "Sobre leitores de vídeo"
+  },
+  "optionsMediaButtonAudio": {
+    "message": "Sobre leitores de áudio"
+  },
+  "optionsMediaButtonHideDRM": {
+    "message": "Nenhum botão sobre leitores protegidos por DRM"
+  },
+  "optionsMediaMinSeconds": {
+    "message": "Só para multimédia com pelo menos esta duração (segundos)"
+  },
+  "optionsMediaMinSecondsNote": {
+    "message": "0 mostra-o para qualquer duração; acima disso, os clipes curtos, como pré-visualizações e anúncios, ficam sem botão. A multimédia cuja duração ainda não se conhece tem sempre um."
+  },
+  "optionsMediaButtonNote": {
+    "message": "O botão oferece o ficheiro do leitor quando é um ficheiro web comum. Os leitores que transmitem em fragmentos e a multimédia protegida por DRM não podem ser transferidos desta forma (o botão indica-o, a menos que esteja desativado para eles acima). Respeite os termos de cada site. Os sites listados acima também não têm botão."
+  },
+  "optionsSaved": {
+    "message": "Guardado."
+  },
+  "optionsSectionPrivacy": {
+    "message": "O que esta extensão envia, e para onde"
+  },
+  "optionsPrivacyIntro": {
+    "message": "Quando usa um dos seus comandos, ou uma transferência é assumida, a extensão passa estes dados a {APP_NAME} neste Mac através das mensagens nativas (native messaging) do navegador:"
+  },
+  "optionsPrivacyItemLink": {
+    "message": "o endereço do link, o seu texto na página e o nome, o tamanho e o tipo do ficheiro, quando o navegador os conhece;"
+  },
+  "optionsPrivacyItemPage": {
+    "message": "o endereço e o título da página onde estava o link;"
+  },
+  "optionsPrivacyItemUserAgent": {
+    "message": "a identificação (user-agent) do seu navegador;"
+  },
+  "optionsPrivacyItemCookies": {
+    "message": "os cookies do site para esse link, se a definição acima estiver ativada."
+  },
+  "optionsPrivacyMedia": {
+    "message": "Para oferecer ficheiros no botão do leitor, a extensão regista os endereços dos ficheiros de áudio e vídeo que um separador reproduz. Essa lista fica na memória do navegador para esse separador, é apagada quando o separador passa para outra página e só é enviada quando clica no botão."
+  },
+  "optionsPrivacyNothingElse": {
+    "message": "Não envia nada pela rede nem para mais ninguém. A aplicação usa estes dados apenas para fazer os pedidos de transferência, nunca guarda cookies com a lista de transferências (os cookies de uma transferência por concluir aguardam no Acesso a Porta-chaves do macOS até que termine, a menos que desative isso nas definições da aplicação) e o endereço da página passa a ser a “Origem” do ficheiro no Finder. A extensão só lê os links de uma página quando escolhe um comando “Transferir … Links”."
+  },
+  "playerDownloadVideo": {
+    "message": "Transferir vídeo"
+  },
+  "playerDownloadAudio": {
+    "message": "Transferir áudio"
+  },
+  "playerSending": {
+    "message": "A enviar…"
+  },
+  "playerSent": {
+    "message": "Enviado"
+  },
+  "playerNotSent": {
+    "message": "Não enviado"
+  },
+  "playerNoAnswer": {
+    "message": "O gestor de transferências não respondeu."
+  },
+  "playerDRM": {
+    "message": "A multimédia deste leitor está protegida (DRM), por isso não pode ser transferida."
+  },
+  "playerStreamsInPieces": {
+    "message": "Este leitor transmite a multimédia em fragmentos. Use “Transferir Vídeo Nesta Página” no menu de contexto."
+  },
+  "playerNoMediaYet": {
+    "message": "Ainda não foi encontrado nenhum ficheiro multimédia para este leitor. Comece a reproduzi-lo e tente novamente."
+  },
+  "playerFindOnPage": {
+    "message": "Encontrar o vídeo nesta página"
+  },
+  "playerDownloadCover": {
+    "message": "Transferir a imagem de capa"
+  },
+  "playerChooseQualityInApp": {
+    "message": "Escolher a qualidade na aplicação"
+  },
+  "playerChooseQualityInAppHost": {
+    "message": "Escolher a qualidade na aplicação · $HOST$",
+    "placeholders": {
+      "host": {
+        "content": "$1",
+        "example": "cdn.example.com"
+      }
+    }
+  },
+  "playerStreamDASH": {
+    "message": "Transmissão de vídeo (DASH)"
+  },
+  "playerStreamHLS": {
+    "message": "Transmissão de vídeo (HLS)"
+  },
+  "playerChooseInAppWithSizes": {
+    "message": "Escolher na aplicação, com tamanhos"
+  },
+  "sizeBytes": {
+    "message": "$SIZE$ bytes",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "512"
+      }
+    }
+  },
+  "sizeKB": {
+    "message": "$SIZE$ KB",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "640.5"
+      }
+    }
+  },
+  "sizeMB": {
+    "message": "$SIZE$ MB",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "12.3"
+      }
+    }
+  },
+  "sizeGB": {
+    "message": "$SIZE$ GB",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "1.4"
+      }
+    }
+  },
+  "qualityBest": {
+    "message": "Melhor qualidade"
+  },
+  "qualityHeight": {
+    "message": "$HEIGHT$p",
+    "placeholders": {
+      "height": {
+        "content": "$1",
+        "example": "720"
+      }
+    }
+  },
+  "qualityAudioOnly": {
+    "message": "Só áudio"
+  },
+  "qualityOther": {
+    "message": "Outras qualidades…"
+  },
+  "selectionDownloadLink": {
+    "message": "Transferir link com {APP_NAME}"
+  },
+  "selectionDownloadLinks": {
+    "message": "Transferir links com {APP_NAME} ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  }
+}

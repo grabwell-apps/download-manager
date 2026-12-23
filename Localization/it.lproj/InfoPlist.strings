@@ -1,0 +1,4 @@
+/* it: Info.plist text. {APP_NAME} is filled in when the app is built. */
+
+"NSAppleEventsUsageDescription" = "{APP_NAME} chiede a System Events di spegnere il Mac quando scegli “Spegni il Mac” per quando i download sono terminati.";
+"Web Link" = "Link web";

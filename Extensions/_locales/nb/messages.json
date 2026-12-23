@@ -1,0 +1,405 @@
+{
+  "extensionDescription": {
+    "message": "Send lenker og nedlastinger til {APP_NAME} på Macen din."
+  },
+  "menuDownloadLink": {
+    "message": "Last ned lenke med {APP_NAME}"
+  },
+  "menuDownloadMedia": {
+    "message": "Last ned medier med {APP_NAME}"
+  },
+  "menuDownloadSelectedLinks": {
+    "message": "Last ned valgte lenker med {APP_NAME} …"
+  },
+  "menuDownloadAllLinks": {
+    "message": "Last ned alle lenker med {APP_NAME} …"
+  },
+  "menuDownloadPageVideo": {
+    "message": "Last ned video på denne siden med {APP_NAME} …"
+  },
+  "menuExploreSite": {
+    "message": "Utforsk dette nettstedet med nettstedshenteren i {APP_NAME} …"
+  },
+  "errorNoWebLinks": {
+    "message": "Fant ingen nettlenker."
+  },
+  "errorNotWebLink": {
+    "message": "Det er ikke en nettlenke."
+  },
+  "errorNotWebPage": {
+    "message": "Denne siden er ikke en nettside (http eller https)."
+  },
+  "errorUnknown": {
+    "message": "Ukjent feil"
+  },
+  "errorNoReply": {
+    "message": "Ikke noe svar fra {APP_NAME}"
+  },
+  "badgeSent": {
+    "message": "✓"
+  },
+  "badgeError": {
+    "message": "!"
+  },
+  "popupChecking": {
+    "message": "Kontrollerer …"
+  },
+  "popupConnected": {
+    "message": "Koblet til $APP$",
+    "placeholders": {
+      "app": {
+        "content": "$1",
+        "example": "Grabwell"
+      }
+    }
+  },
+  "popupConnectedVersion": {
+    "message": "Koblet til $APP$ $VERSION$",
+    "placeholders": {
+      "app": {
+        "content": "$1",
+        "example": "Grabwell"
+      },
+      "version": {
+        "content": "$2",
+        "example": "0.2.0"
+      }
+    }
+  },
+  "popupCannotReach": {
+    "message": "Får ikke kontakt med {APP_NAME}"
+  },
+  "popupHelpSafari": {
+    "message": "Åpne {APP_NAME} én gang, og prøv deretter på nytt."
+  },
+  "popupHelpConnect": {
+    "message": "Åpne {APP_NAME}, velg Innstillinger › Nettlesere, og klikk på Koble til. Inntil da blir nedlastinger i nettleseren."
+  },
+  "popupTakeOver": {
+    "message": "Overta nedlastinger"
+  },
+  "popupTakeOverOnSite": {
+    "message": "Overta på $SITE$",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "popupDownloadPageLinks": {
+    "message": "Last ned lenker på denne siden …"
+  },
+  "popupDownloadPageMedia": {
+    "message": "Last ned medier på denne siden …"
+  },
+  "popupExploreSite": {
+    "message": "Utforsk dette nettstedet …"
+  },
+  "popupSkipNext": {
+    "message": "La nettleseren ta seg av neste nedlasting"
+  },
+  "popupSkipNextDone": {
+    "message": "Neste nedlasting (innen ett minutt) blir i nettleseren"
+  },
+  "popupSettings": {
+    "message": "Innstillinger"
+  },
+  "popupSending": {
+    "message": "Sender …"
+  },
+  "popupLookingForMedia": {
+    "message": "Ser etter medier …"
+  },
+  "optionsPageTitle": {
+    "message": "Innstillinger for {APP_NAME}-utvidelsen"
+  },
+  "optionsHeading": {
+    "message": "{APP_NAME}-nettleserutvidelse"
+  },
+  "optionsIntro": {
+    "message": "Sender lenker og nedlastinger fra denne nettleseren til {APP_NAME} på Macen din."
+  },
+  "optionsSectionCapture": {
+    "message": "Overta nedlastinger"
+  },
+  "optionsNoCaptureSafari": {
+    "message": "Safari lar ikke utvidelser overta nedlastingene sine. Bruk høyreklikkmenyen, ⌥-klikk på en lenke eller knappen over videospillere for å sende ting til {APP_NAME}."
+  },
+  "optionsCapture": {
+    "message": "Send nedlastinger nettleseren starter, til {APP_NAME}"
+  },
+  "optionsFileTypes": {
+    "message": "Filtyper"
+  },
+  "optionsFileTypesNote": {
+    "message": "Filetternavn atskilt med mellomrom. Andre filer lastes ned i nettleseren som vanlig."
+  },
+  "optionsRestoreDefaultTypes": {
+    "message": "Gjenopprett standardtyper"
+  },
+  "optionsMinSize": {
+    "message": "Minste størrelse som overtas (kB)"
+  },
+  "optionsMinSizeNote": {
+    "message": "0 tar alle størrelser. Nedlastinger der nettleseren ennå ikke vet størrelsen, overtas alltid."
+  },
+  "optionsExcludedSites": {
+    "message": "Nettsteder og adresser som skal være i fred"
+  },
+  "optionsExcludedSitesNote": {
+    "message": "Én per linje. example.com dekker også underdomenene sine. En linje med * er et adressemønster: https://example.org/files/* eller *.example.net/*.zip (* står for hva som helst)."
+  },
+  "optionsClearList": {
+    "message": "Tøm listen"
+  },
+  "optionsCapturePrivate": {
+    "message": "Overta også nedlastinger i private vinduer"
+  },
+  "optionsSendCookies": {
+    "message": "Send nettstedets informasjonskapsler med hver lenke"
+  },
+  "optionsSectionClicks": {
+    "message": "Klikke på lenker"
+  },
+  "optionsForceKey": {
+    "message": "Hold nede mens du klikker på en lenke for å sende den til {APP_NAME}"
+  },
+  "keyOption": {
+    "message": "⌥ Tilvalg"
+  },
+  "keyOptionShift": {
+    "message": "⌥⇧ Tilvalg-Skift"
+  },
+  "keyControlOption": {
+    "message": "⌃⌥ Kontroll-Tilvalg"
+  },
+  "keyNone": {
+    "message": "Ingen tast"
+  },
+  "optionsForceKeyNote": {
+    "message": "Sender lenken uansett filtype, også en som nettleseren ville åpnet som en side."
+  },
+  "optionsForceKeyHold": {
+    "message": "Når tasten holdes nede, sendes også neste nedlasting som starter (for sider av typen «nedlastingen starter om noen sekunder»)"
+  },
+  "optionsForceKeySkipsPages": {
+    "message": "Tasten overlater lenker til sider, bilder og skript til nettleseren"
+  },
+  "optionsSkipKey": {
+    "message": "Hold nede mens du klikker på en lenke for å la nettleseren laste den ned"
+  },
+  "optionsSelectionPanel": {
+    "message": "Tilby å laste ned lenkene i markert tekst"
+  },
+  "optionsSelectionPanelMini": {
+    "message": "Gjør knappen liten (bare et symbol)"
+  },
+  "optionsSelectionPanelSites": {
+    "message": "Bare på disse nettstedene"
+  },
+  "optionsSelectionPanelSitesPlaceholder": {
+    "message": "Alle nettsteder"
+  },
+  "optionsSelectionPanelSitesNote": {
+    "message": "Én per linje, som listen over. Tom tilbyr den overalt."
+  },
+  "optionsSectionMenu": {
+    "message": "Høyreklikkmeny"
+  },
+  "optionsMenuLink": {
+    "message": "Last ned lenke"
+  },
+  "optionsMenuMedia": {
+    "message": "Last ned medier (bilder, video, lyd)"
+  },
+  "optionsMenuSelection": {
+    "message": "Last ned valgte lenker"
+  },
+  "optionsMenuPage": {
+    "message": "Last ned alle lenker (på siden)"
+  },
+  "optionsMenuPageVideo": {
+    "message": "Last ned video på denne siden"
+  },
+  "optionsMenuGrab": {
+    "message": "Utforsk dette nettstedet med nettstedshenteren"
+  },
+  "optionsCookiesNote": {
+    "message": "Uten informasjonskapsler mislykkes nedlastinger i appen som krever at du er logget inn på nettstedet. Informasjonskapsler sendes aldri fra private vinduer."
+  },
+  "optionsSectionPlayers": {
+    "message": "Video- og lydspillere"
+  },
+  "optionsMediaButton": {
+    "message": "Vis en nedlastingsknapp over video- og lydspillere"
+  },
+  "optionsMediaButtonMini": {
+    "message": "Gjør knappen liten (bare et symbol)"
+  },
+  "optionsMediaButtonVideo": {
+    "message": "Over videospillere"
+  },
+  "optionsMediaButtonAudio": {
+    "message": "Over lydspillere"
+  },
+  "optionsMediaButtonHideDRM": {
+    "message": "Ingen knapp over DRM-beskyttede spillere"
+  },
+  "optionsMediaMinSeconds": {
+    "message": "Bare for medier som er minst så lange (sekunder)"
+  },
+  "optionsMediaMinSecondsNote": {
+    "message": "0 viser den for alle lengder. Korte klipp som forhåndsvisninger og reklame får da ingen knapp. Medier der lengden ennå ikke er kjent, får alltid en."
+  },
+  "optionsMediaButtonNote": {
+    "message": "Knappen tilbyr spillerens fil når den er en vanlig nettfil. Spillere som strømmer i deler, og DRM-beskyttede medier kan ikke lastes ned på denne måten (knappen sier fra, med mindre den er slått av for dem over). Respekter vilkårene til hvert nettsted. Nettstedene i listen over får heller ingen knapp."
+  },
+  "optionsSaved": {
+    "message": "Lagret."
+  },
+  "optionsSectionPrivacy": {
+    "message": "Hva denne utvidelsen sender, og hvor"
+  },
+  "optionsPrivacyIntro": {
+    "message": "Når du bruker en av kommandoene, eller en nedlasting overtas, sender utvidelsen dette til {APP_NAME} på denne Macen via nettleserens native messaging:"
+  },
+  "optionsPrivacyItemLink": {
+    "message": "lenkens adresse, teksten på siden og filens navn, størrelse og type når nettleseren kjenner dem;"
+  },
+  "optionsPrivacyItemPage": {
+    "message": "adressen og tittelen på siden lenken var på;"
+  },
+  "optionsPrivacyItemUserAgent": {
+    "message": "nettleserens user agent-streng;"
+  },
+  "optionsPrivacyItemCookies": {
+    "message": "nettstedets informasjonskapsler for den lenken, hvis innstillingen over er på."
+  },
+  "optionsPrivacyMedia": {
+    "message": "For å tilby filer i spillerknappen noterer utvidelsen adressene til lyd- og videofiler en fane spiller av. Listen blir i nettleserens minne for den fanen, tømmes når fanen går til en annen side, og sendes bare når du klikker på knappen."
+  },
+  "optionsPrivacyNothingElse": {
+    "message": "Utvidelsen sender ingenting over nettverket og ingenting til andre. Appen bruker disse bare til å gjøre nedlastingsforespørslene, lagrer aldri informasjonskapsler sammen med nedlastingslisten (informasjonskapslene til en uferdig nedlasting venter i Nøkkelring på macOS til den er ferdig, med mindre du slår det av i appens innstillinger), og sidens adresse blir filens «Hvor fra» i Finder. Utvidelsen leser bare en sides lenker når du velger en «Last ned … lenker»-kommando."
+  },
+  "playerDownloadVideo": {
+    "message": "Last ned video"
+  },
+  "playerDownloadAudio": {
+    "message": "Last ned lyd"
+  },
+  "playerSending": {
+    "message": "Sender …"
+  },
+  "playerSent": {
+    "message": "Sendt"
+  },
+  "playerNotSent": {
+    "message": "Ikke sendt"
+  },
+  "playerNoAnswer": {
+    "message": "Nedlastingsbehandleren svarte ikke."
+  },
+  "playerDRM": {
+    "message": "Mediet i denne spilleren er beskyttet (DRM), så det kan ikke lastes ned."
+  },
+  "playerStreamsInPieces": {
+    "message": "Denne spilleren strømmer mediet i deler. Bruk «Last ned video på denne siden» fra høyreklikkmenyen."
+  },
+  "playerNoMediaYet": {
+    "message": "Fant ingen mediefil for denne spilleren ennå. Start avspillingen, og prøv deretter på nytt."
+  },
+  "playerFindOnPage": {
+    "message": "Finn videoen på denne siden"
+  },
+  "playerDownloadCover": {
+    "message": "Last ned omslagsbilde"
+  },
+  "playerChooseQualityInApp": {
+    "message": "Velg kvaliteten i appen"
+  },
+  "playerChooseQualityInAppHost": {
+    "message": "Velg kvaliteten i appen · $HOST$",
+    "placeholders": {
+      "host": {
+        "content": "$1",
+        "example": "cdn.example.com"
+      }
+    }
+  },
+  "playerStreamDASH": {
+    "message": "Videostrøm (DASH)"
+  },
+  "playerStreamHLS": {
+    "message": "Videostrøm (HLS)"
+  },
+  "playerChooseInAppWithSizes": {
+    "message": "Velg i appen, med størrelser"
+  },
+  "sizeBytes": {
+    "message": "$SIZE$ byte",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "512"
+      }
+    }
+  },
+  "sizeKB": {
+    "message": "$SIZE$ kB",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "640.5"
+      }
+    }
+  },
+  "sizeMB": {
+    "message": "$SIZE$ MB",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "12.3"
+      }
+    }
+  },
+  "sizeGB": {
+    "message": "$SIZE$ GB",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "1.4"
+      }
+    }
+  },
+  "qualityBest": {
+    "message": "Beste kvalitet"
+  },
+  "qualityHeight": {
+    "message": "$HEIGHT$p",
+    "placeholders": {
+      "height": {
+        "content": "$1",
+        "example": "720"
+      }
+    }
+  },
+  "qualityAudioOnly": {
+    "message": "Bare lyd"
+  },
+  "qualityOther": {
+    "message": "Andre kvaliteter …"
+  },
+  "selectionDownloadLink": {
+    "message": "Last ned lenke med {APP_NAME}"
+  },
+  "selectionDownloadLinks": {
+    "message": "Last ned lenker med {APP_NAME} ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  }
+}

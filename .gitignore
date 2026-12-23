@@ -1,0 +1,9 @@
+.build/
+build/
+.swiftpm/
+node_modules/
+.DS_Store
+.env
+*.partial
+# The private half of the Chrome extension key (only for packing a .crx)
+Packaging/extension-key.pem

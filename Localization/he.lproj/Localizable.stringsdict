@@ -1,0 +1,942 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>%@ downloaded in the last %lld hours (allowance: %lld MB).</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%2$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%1$@ הורדו בשעה האחרונה (מכסה: %3$lld MB).</string>
+			<key>other</key>
+			<string>%1$@ הורדו ב-%2$lld השעות האחרונות (מכסה: %3$lld MB).</string>
+			<key>two</key>
+			<string>%1$@ הורדו בשעתיים האחרונות (מכסה: %3$lld MB).</string>
+		</dict>
+	</dict>
+	<key>%@: %lld of %lld videos</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%3$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%1$@: %2$lld מתוך %3$lld סרטון</string>
+			<key>other</key>
+			<string>%1$@: %2$lld מתוך %3$lld סרטונים</string>
+			<key>two</key>
+			<string>%1$@: %2$lld מתוך %3$lld סרטונים</string>
+		</dict>
+	</dict>
+	<key>%lld Downloads Selected</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>הורדה אחת נבחרה</string>
+			<key>other</key>
+			<string>%1$lld הורדות נבחרו</string>
+			<key>two</key>
+			<string>שתי הורדות נבחרו</string>
+		</dict>
+	</dict>
+	<key>%lld connections</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>חיבור אחד</string>
+			<key>other</key>
+			<string>%1$lld חיבורים</string>
+			<key>two</key>
+			<string>שני חיבורים</string>
+		</dict>
+	</dict>
+	<key>%lld downloads</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>הורדה אחת</string>
+			<key>other</key>
+			<string>%1$lld הורדות</string>
+			<key>two</key>
+			<string>שתי הורדות</string>
+		</dict>
+	</dict>
+	<key>%lld downloads aren't finished. What they downloaded so far is deleted.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>הורדה אחת לא הסתיימה. מה שהורד עד כה נמחק.</string>
+			<key>other</key>
+			<string>%1$lld הורדות לא הסתיימו. מה שהורד עד כה נמחק.</string>
+			<key>two</key>
+			<string>שתי הורדות לא הסתיימו. מה שהורד עד כה נמחק.</string>
+		</dict>
+	</dict>
+	<key>%lld downloads failed.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>הורדה אחת נכשלה.</string>
+			<key>other</key>
+			<string>%1$lld הורדות נכשלו.</string>
+			<key>two</key>
+			<string>שתי הורדות נכשלו.</string>
+		</dict>
+	</dict>
+	<key>%lld duplicates hidden</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>כפילות אחת הוסתרה</string>
+			<key>other</key>
+			<string>%1$lld כפילויות הוסתרו</string>
+			<key>two</key>
+			<string>שתי כפילויות הוסתרו</string>
+		</dict>
+	</dict>
+	<key>%lld files</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>קובץ אחד</string>
+			<key>other</key>
+			<string>%1$lld קבצים</string>
+			<key>two</key>
+			<string>שני קבצים</string>
+		</dict>
+	</dict>
+	<key>%lld files found</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>נמצא קובץ אחד</string>
+			<key>other</key>
+			<string>נמצאו %1$lld קבצים</string>
+			<key>two</key>
+			<string>נמצאו שני קבצים</string>
+		</dict>
+	</dict>
+	<key>%lld files, %@ unpacked</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>קובץ אחד, %2$@ לאחר הפריקה</string>
+			<key>other</key>
+			<string>%1$lld קבצים, %2$@ לאחר הפריקה</string>
+			<key>two</key>
+			<string>שני קבצים, %2$@ לאחר הפריקה</string>
+		</dict>
+	</dict>
+	<key>%lld files: %@ … %@</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>קובץ אחד: %2$@ … %3$@</string>
+			<key>other</key>
+			<string>%1$lld קבצים: %2$@ … %3$@</string>
+			<key>two</key>
+			<string>שני קבצים: %2$@ … %3$@</string>
+		</dict>
+	</dict>
+	<key>%lld leftover parts</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>חלק שנותר אחד</string>
+			<key>other</key>
+			<string>%1$lld חלקים שנותרו</string>
+			<key>two</key>
+			<string>שני חלקים שנותרו</string>
+		</dict>
+	</dict>
+	<key>%lld levels on other sites</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>רמה אחת באתרים אחרים</string>
+			<key>other</key>
+			<string>%1$lld רמות באתרים אחרים</string>
+			<key>two</key>
+			<string>שתי רמות באתרים אחרים</string>
+		</dict>
+	</dict>
+	<key>%lld levels on this site</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>רמה אחת באתר זה</string>
+			<key>other</key>
+			<string>%1$lld רמות באתר זה</string>
+			<key>two</key>
+			<string>שתי רמות באתר זה</string>
+		</dict>
+	</dict>
+	<key>%lld links from %@</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>קישור אחד מ-%2$@</string>
+			<key>other</key>
+			<string>%1$lld קישורים מ-%2$@</string>
+			<key>two</key>
+			<string>שני קישורים מ-%2$@</string>
+		</dict>
+	</dict>
+	<key>%lld links · level %lld</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>קישור אחד · רמה %2$lld</string>
+			<key>other</key>
+			<string>%1$lld קישורים · רמה %2$lld</string>
+			<key>two</key>
+			<string>שני קישורים · רמה %2$lld</string>
+		</dict>
+	</dict>
+	<key>%lld newer versions found, downloading</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>נמצאה גרסה חדשה יותר, מוריד</string>
+			<key>other</key>
+			<string>נמצאו %1$lld גרסאות חדשות יותר, מוריד</string>
+			<key>two</key>
+			<string>נמצאו שתי גרסאות חדשות יותר, מוריד</string>
+		</dict>
+	</dict>
+	<key>%lld of %lld files</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%2$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%1$lld מתוך %2$lld קובץ</string>
+			<key>other</key>
+			<string>%1$lld מתוך %2$lld קבצים</string>
+			<key>two</key>
+			<string>%1$lld מתוך %2$lld קבצים</string>
+		</dict>
+	</dict>
+	<key>%lld of %lld files have newer versions</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%2$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>ל-%1$lld מתוך %2$lld קובץ יש גרסה חדשה יותר</string>
+			<key>other</key>
+			<string>ל-%1$lld מתוך %2$lld קבצים יש גרסאות חדשות יותר</string>
+			<key>two</key>
+			<string>ל-%1$lld מתוך %2$lld קבצים יש גרסאות חדשות יותר</string>
+		</dict>
+	</dict>
+	<key>%lld other downloads are still running or waiting and will stop.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>הורדה אחת נוספת עדיין פועלת או ממתינה ותיעצר.</string>
+			<key>other</key>
+			<string>%1$lld הורדות נוספות עדיין פועלות או ממתינות ויעצרו.</string>
+			<key>two</key>
+			<string>שתי הורדות נוספות עדיין פועלות או ממתינות ויעצרו.</string>
+		</dict>
+	</dict>
+	<key>%lld pages explored</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>נסרק דף אחד</string>
+			<key>other</key>
+			<string>נסרקו %1$lld דפים</string>
+			<key>two</key>
+			<string>נסרקו שני דפים</string>
+		</dict>
+	</dict>
+	<key>%lld pages not opened</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>דף אחד לא נפתח</string>
+			<key>other</key>
+			<string>%1$lld דפים לא נפתחו</string>
+			<key>two</key>
+			<string>שני דפים לא נפתחו</string>
+		</dict>
+	</dict>
+	<key>%lld percent</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%1$lld אחוז</string>
+			<key>other</key>
+			<string>%1$lld אחוז</string>
+			<key>two</key>
+			<string>%1$lld אחוז</string>
+		</dict>
+	</dict>
+	<key>%lld videos</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>סרטון אחד</string>
+			<key>other</key>
+			<string>%1$lld סרטונים</string>
+			<key>two</key>
+			<string>שני סרטונים</string>
+		</dict>
+	</dict>
+	<key>Added %lld addresses to %@ without starting.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>כתובת אחת נוספה ל-%2$@ בלי להתחיל.</string>
+			<key>other</key>
+			<string>%1$lld כתובות נוספו ל-%2$@ בלי להתחיל.</string>
+			<key>two</key>
+			<string>שתי כתובות נוספו ל-%2$@ בלי להתחיל.</string>
+		</dict>
+	</dict>
+	<key>Added %lld downloads, paused</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>נוספה הורדה אחת, מושהית</string>
+			<key>other</key>
+			<string>נוספו %1$lld הורדות, מושהות</string>
+			<key>two</key>
+			<string>נוספו שתי הורדות, מושהות</string>
+		</dict>
+	</dict>
+	<key>Added %lld files to the list</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>נוסף קובץ אחד לרשימה</string>
+			<key>other</key>
+			<string>נוספו %1$lld קבצים לרשימה</string>
+			<key>two</key>
+			<string>נוספו שני קבצים לרשימה</string>
+		</dict>
+	</dict>
+	<key>All %lld files are up to date</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>הקובץ מעודכן</string>
+			<key>other</key>
+			<string>כל %1$lld הקבצים מעודכנים</string>
+			<key>two</key>
+			<string>שני הקבצים מעודכנים</string>
+		</dict>
+	</dict>
+	<key>At most %lld addresses at once.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>כתובת אחת לכל היותר בכל פעם.</string>
+			<key>other</key>
+			<string>%1$lld כתובות לכל היותר בכל פעם.</string>
+			<key>two</key>
+			<string>שתי כתובות לכל היותר בכל פעם.</string>
+		</dict>
+	</dict>
+	<key>Download %lld Videos</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>הורד סרטון אחד</string>
+			<key>other</key>
+			<string>הורד %1$lld סרטונים</string>
+			<key>two</key>
+			<string>הורד שני סרטונים</string>
+		</dict>
+	</dict>
+	<key>Download %lld files at a time</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>הורד קובץ אחד בכל פעם</string>
+			<key>other</key>
+			<string>הורד %1$lld קבצים בכל פעם</string>
+			<key>two</key>
+			<string>הורד שני קבצים בכל פעם</string>
+		</dict>
+	</dict>
+	<key>Download %lld videos of a playlist at a time</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>הורד סרטון אחד מרשימת השמעה בכל פעם</string>
+			<key>other</key>
+			<string>הורד %1$lld סרטונים מרשימת השמעה בכל פעם</string>
+			<key>two</key>
+			<string>הורד שני סרטונים מרשימת השמעה בכל פעם</string>
+		</dict>
+	</dict>
+	<key>Every %lld hours</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>כל שעה</string>
+			<key>other</key>
+			<string>כל %1$lld שעות</string>
+			<key>two</key>
+			<string>כל שעתיים</string>
+		</dict>
+	</dict>
+	<key>Every %lld minutes</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>כל דקה</string>
+			<key>other</key>
+			<string>כל %1$lld דקות</string>
+			<key>two</key>
+			<string>כל שתי דקות</string>
+		</dict>
+	</dict>
+	<key>Explore %lld pages at a time</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>סרוק דף אחד בכל פעם</string>
+			<key>other</key>
+			<string>סרוק %1$lld דפים בכל פעם</string>
+			<key>two</key>
+			<string>סרוק שני דפים בכל פעם</string>
+		</dict>
+	</dict>
+	<key>In any %lld hours</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>בכל שעה</string>
+			<key>other</key>
+			<string>בכל %1$lld שעות</string>
+			<key>two</key>
+			<string>בכל שעתיים</string>
+		</dict>
+	</dict>
+	<key>Its %lld downloads move to the Main queue. </key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>ההורדה שלו עוברת לתור הראשי. </string>
+			<key>other</key>
+			<string>%1$lld ההורדות שלו עוברות לתור הראשי. </string>
+			<key>two</key>
+			<string>שתי ההורדות שלו עוברות לתור הראשי. </string>
+		</dict>
+	</dict>
+	<key>Pause the %lld files this project is downloading; resume them from the list</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>השהה את הקובץ שהפרויקט מוריד; המשך אותו מהרשימה</string>
+			<key>other</key>
+			<string>השהה את %1$lld הקבצים שהפרויקט מוריד; המשך אותם מהרשימה</string>
+			<key>two</key>
+			<string>השהה את שני הקבצים שהפרויקט מוריד; המשך אותם מהרשימה</string>
+		</dict>
+	</dict>
+	<key>Remove %lld downloads from the list?</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>להסיר הורדה אחת מהרשימה?</string>
+			<key>other</key>
+			<string>להסיר %1$lld הורדות מהרשימה?</string>
+			<key>two</key>
+			<string>להסיר שתי הורדות מהרשימה?</string>
+		</dict>
+	</dict>
+	<key>Remove the playlist “%@” (%lld videos) from the list?</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%2$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>להסיר מהרשימה את רשימת ההשמעה “%1$@” (סרטון אחד)?</string>
+			<key>other</key>
+			<string>להסיר מהרשימה את רשימת ההשמעה “%1$@” (%2$lld סרטונים)?</string>
+			<key>two</key>
+			<string>להסיר מהרשימה את רשימת ההשמעה “%1$@” (שני סרטונים)?</string>
+		</dict>
+	</dict>
+	<key>Sent %lld addresses to %@.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>נשלחה כתובת אחת ל-%2$@.</string>
+			<key>other</key>
+			<string>נשלחו %1$lld כתובות ל-%2$@.</string>
+			<key>two</key>
+			<string>נשלחו שתי כתובות ל-%2$@.</string>
+		</dict>
+	</dict>
+	<key>Sent %lld addresses to %@; downloading.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>נשלחה כתובת אחת ל-%2$@; ההורדה מתבצעת.</string>
+			<key>other</key>
+			<string>נשלחו %1$lld כתובות ל-%2$@; ההורדה מתבצעת.</string>
+			<key>two</key>
+			<string>נשלחו שתי כתובות ל-%2$@; ההורדה מתבצעת.</string>
+		</dict>
+	</dict>
+	<key>Showing the first %lld of %lld pictures.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%2$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>מציג את %1$lld הראשונות מתוך %2$lld תמונה.</string>
+			<key>other</key>
+			<string>מציג את %1$lld הראשונות מתוך %2$lld תמונות.</string>
+			<key>two</key>
+			<string>מציג את %1$lld הראשונות מתוך %2$lld תמונות.</string>
+		</dict>
+	</dict>
+	<key>Sleep, shut down and quit wait %lld seconds, so you can cancel.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>מעבר לשינה, כיבוי ויציאה ממתינים שנייה אחת, כדי שתוכל לבטל.</string>
+			<key>other</key>
+			<string>מעבר לשינה, כיבוי ויציאה ממתינים %1$lld שניות, כדי שתוכל לבטל.</string>
+			<key>two</key>
+			<string>מעבר לשינה, כיבוי ויציאה ממתינים שתי שניות, כדי שתוכל לבטל.</string>
+		</dict>
+	</dict>
+	<key>Start %lld Downloads</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>התחל הורדה אחת</string>
+			<key>other</key>
+			<string>התחל %1$lld הורדות</string>
+			<key>two</key>
+			<string>התחל שתי הורדות</string>
+		</dict>
+	</dict>
+	<key>The Mac wakes from sleep %lld minutes before each start. It can't start a Mac that is shut down.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>ה-Mac מתעורר משינה דקה אחת לפני כל התחלה. הוא לא יכול להפעיל Mac כבוי.</string>
+			<key>other</key>
+			<string>ה-Mac מתעורר משינה %1$lld דקות לפני כל התחלה. הוא לא יכול להפעיל Mac כבוי.</string>
+			<key>two</key>
+			<string>ה-Mac מתעורר משינה שתי דקות לפני כל התחלה. הוא לא יכול להפעיל Mac כבוי.</string>
+		</dict>
+	</dict>
+	<key>Try a failed download again: %lld times</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>נסה שוב הורדה שנכשלה: פעם אחת</string>
+			<key>other</key>
+			<string>נסה שוב הורדה שנכשלה: %1$lld פעמים</string>
+			<key>two</key>
+			<string>נסה שוב הורדה שנכשלה: פעמיים</string>
+		</dict>
+	</dict>
+	<key>Up to %lld connections fetch different parts of the file at once.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>עד חיבור אחד מוריד חלקים שונים של הקובץ בו-זמנית.</string>
+			<key>other</key>
+			<string>עד %1$lld חיבורים מורידים חלקים שונים של הקובץ בו-זמנית.</string>
+			<key>two</key>
+			<string>עד שני חיבורים מורידים חלקים שונים של הקובץ בו-זמנית.</string>
+		</dict>
+	</dict>
+	<key>Used in the last %lld hours: %@.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>נוצל בשעה האחרונה: %2$@.</string>
+			<key>other</key>
+			<string>נוצל ב-%1$lld השעות האחרונות: %2$@.</string>
+			<key>two</key>
+			<string>נוצל בשעתיים האחרונות: %2$@.</string>
+		</dict>
+	</dict>
+	<key>Without a limit, a failed download goes to the end of the queue and is tried again every %lld seconds until it downloads. With a limit, the queue can finish and do what's set for when it's done.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>ללא מגבלה, הורדה שנכשלה עוברת לסוף התור ומנוסה שוב כל שנייה עד שהיא מורדת. עם מגבלה, התור יכול להסתיים ולבצע את מה שהוגדר לסיומו.</string>
+			<key>other</key>
+			<string>ללא מגבלה, הורדה שנכשלה עוברת לסוף התור ומנוסה שוב כל %1$lld שניות עד שהיא מורדת. עם מגבלה, התור יכול להסתיים ולבצע את מה שהוגדר לסיומו.</string>
+			<key>two</key>
+			<string>ללא מגבלה, הורדה שנכשלה עוברת לסוף התור ומנוסה שוב כל שתי שניות עד שהיא מורדת. עם מגבלה, התור יכול להסתיים ולבצע את מה שהוגדר לסיומו.</string>
+		</dict>
+	</dict>
+	<key>You get %lld seconds to change your mind first.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>יש לך שנייה אחת כדי לשנות את דעתך.</string>
+			<key>other</key>
+			<string>יש לך %1$lld שניות כדי לשנות את דעתך.</string>
+			<key>two</key>
+			<string>יש לך שתי שניות כדי לשנות את דעתך.</string>
+		</dict>
+	</dict>
+</dict>
+</plist>

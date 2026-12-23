@@ -1,0 +1,405 @@
+{
+  "extensionDescription": {
+    "message": "Στέλνει συνδέσμους και λήψεις στο {APP_NAME} στο Mac σας."
+  },
+  "menuDownloadLink": {
+    "message": "Λήψη συνδέσμου με το {APP_NAME}"
+  },
+  "menuDownloadMedia": {
+    "message": "Λήψη πολυμέσων με το {APP_NAME}"
+  },
+  "menuDownloadSelectedLinks": {
+    "message": "Λήψη επιλεγμένων συνδέσμων με το {APP_NAME}…"
+  },
+  "menuDownloadAllLinks": {
+    "message": "Λήψη όλων των συνδέσμων με το {APP_NAME}…"
+  },
+  "menuDownloadPageVideo": {
+    "message": "Λήψη βίντεο σε αυτή τη σελίδα με το {APP_NAME}…"
+  },
+  "menuExploreSite": {
+    "message": "Εξερεύνηση αυτού του ιστοτόπου με τον Συλλέκτη ιστοτόπων του {APP_NAME}…"
+  },
+  "errorNoWebLinks": {
+    "message": "Δεν βρέθηκαν σύνδεσμοι ιστού."
+  },
+  "errorNotWebLink": {
+    "message": "Αυτός δεν είναι σύνδεσμος ιστού."
+  },
+  "errorNotWebPage": {
+    "message": "Αυτή δεν είναι ιστοσελίδα (http ή https)."
+  },
+  "errorUnknown": {
+    "message": "Άγνωστο σφάλμα"
+  },
+  "errorNoReply": {
+    "message": "Καμία απάντηση από το {APP_NAME}"
+  },
+  "badgeSent": {
+    "message": "✓"
+  },
+  "badgeError": {
+    "message": "!"
+  },
+  "popupChecking": {
+    "message": "Έλεγχος…"
+  },
+  "popupConnected": {
+    "message": "Συνδέθηκε με το $APP$",
+    "placeholders": {
+      "app": {
+        "content": "$1",
+        "example": "Grabwell"
+      }
+    }
+  },
+  "popupConnectedVersion": {
+    "message": "Συνδέθηκε με το $APP$ $VERSION$",
+    "placeholders": {
+      "app": {
+        "content": "$1",
+        "example": "Grabwell"
+      },
+      "version": {
+        "content": "$2",
+        "example": "0.2.0"
+      }
+    }
+  },
+  "popupCannotReach": {
+    "message": "Δεν είναι δυνατή η επικοινωνία με το {APP_NAME}"
+  },
+  "popupHelpSafari": {
+    "message": "Ανοίξτε το {APP_NAME} μία φορά και δοκιμάστε ξανά."
+  },
+  "popupHelpConnect": {
+    "message": "Ανοίξτε το {APP_NAME}, επιλέξτε Ρυθμίσεις › Προγράμματα περιήγησης και κάντε κλικ στο Σύνδεση. Μέχρι τότε οι λήψεις μένουν στο πρόγραμμα περιήγησης."
+  },
+  "popupTakeOver": {
+    "message": "Ανάληψη λήψεων"
+  },
+  "popupTakeOverOnSite": {
+    "message": "Ανάληψη στο $SITE$",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "popupDownloadPageLinks": {
+    "message": "Λήψη συνδέσμων σε αυτή τη σελίδα…"
+  },
+  "popupDownloadPageMedia": {
+    "message": "Λήψη πολυμέσων σε αυτή τη σελίδα…"
+  },
+  "popupExploreSite": {
+    "message": "Εξερεύνηση αυτού του ιστοτόπου…"
+  },
+  "popupSkipNext": {
+    "message": "Η επόμενη λήψη να γίνει από το πρόγραμμα περιήγησης"
+  },
+  "popupSkipNextDone": {
+    "message": "Η επόμενη λήψη (μέσα σε ένα λεπτό) μένει στο πρόγραμμα περιήγησης"
+  },
+  "popupSettings": {
+    "message": "Ρυθμίσεις"
+  },
+  "popupSending": {
+    "message": "Αποστολή…"
+  },
+  "popupLookingForMedia": {
+    "message": "Αναζήτηση πολυμέσων…"
+  },
+  "optionsPageTitle": {
+    "message": "Ρυθμίσεις επέκτασης {APP_NAME}"
+  },
+  "optionsHeading": {
+    "message": "Επέκταση προγράμματος περιήγησης {APP_NAME}"
+  },
+  "optionsIntro": {
+    "message": "Στέλνει συνδέσμους και λήψεις από αυτό το πρόγραμμα περιήγησης στο {APP_NAME} στο Mac σας."
+  },
+  "optionsSectionCapture": {
+    "message": "Ανάληψη λήψεων"
+  },
+  "optionsNoCaptureSafari": {
+    "message": "Το Safari δεν επιτρέπει στις επεκτάσεις να αναλαμβάνουν τις λήψεις του. Χρησιμοποιήστε το μενού δεξιού κλικ, ⌥-κλικ σε σύνδεσμο ή το κουμπί πάνω από τα προγράμματα αναπαραγωγής βίντεο για να στείλετε πράγματα στο {APP_NAME}."
+  },
+  "optionsCapture": {
+    "message": "Αποστολή των λήψεων που ξεκινά το πρόγραμμα περιήγησης στο {APP_NAME}"
+  },
+  "optionsFileTypes": {
+    "message": "Τύποι αρχείων"
+  },
+  "optionsFileTypesNote": {
+    "message": "Επεκτάσεις αρχείων χωρισμένες με κενά. Τα άλλα αρχεία λαμβάνονται στο πρόγραμμα περιήγησης όπως συνήθως."
+  },
+  "optionsRestoreDefaultTypes": {
+    "message": "Επαναφορά προεπιλεγμένων τύπων"
+  },
+  "optionsMinSize": {
+    "message": "Ελάχιστο μέγεθος για ανάληψη (KB)"
+  },
+  "optionsMinSizeNote": {
+    "message": "Με 0 αναλαμβάνεται κάθε μέγεθος. Οι λήψεις των οποίων το μέγεθος δεν γνωρίζει ακόμα το πρόγραμμα περιήγησης αναλαμβάνονται πάντα."
+  },
+  "optionsExcludedSites": {
+    "message": "Ιστότοποι και διευθύνσεις που εξαιρούνται"
+  },
+  "optionsExcludedSitesNote": {
+    "message": "Ένα ανά γραμμή. Το example.com καλύπτει και τους υποτομείς του. Μια γραμμή με * είναι μοτίβο διεύθυνσης: https://example.org/files/* ή *.example.net/*.zip (το * σημαίνει οτιδήποτε)."
+  },
+  "optionsClearList": {
+    "message": "Εκκαθάριση λίστας"
+  },
+  "optionsCapturePrivate": {
+    "message": "Ανάληψη λήψεων και σε ιδιωτικά παράθυρα"
+  },
+  "optionsSendCookies": {
+    "message": "Αποστολή cookies του ιστοτόπου με κάθε σύνδεσμο"
+  },
+  "optionsSectionClicks": {
+    "message": "Κλικ σε συνδέσμους"
+  },
+  "optionsForceKey": {
+    "message": "Κρατήστε πατημένο κάνοντας κλικ σε σύνδεσμο για να τον στείλετε στο {APP_NAME}"
+  },
+  "keyOption": {
+    "message": "⌥ Option"
+  },
+  "keyOptionShift": {
+    "message": "⌥⇧ Option-Shift"
+  },
+  "keyControlOption": {
+    "message": "⌃⌥ Control-Option"
+  },
+  "keyNone": {
+    "message": "Κανένα πλήκτρο"
+  },
+  "optionsForceKeyNote": {
+    "message": "Στέλνει τον σύνδεσμο ανεξάρτητα από τον τύπο αρχείου, ακόμα κι αν το πρόγραμμα περιήγησης θα τον άνοιγε ως σελίδα."
+  },
+  "optionsForceKeyHold": {
+    "message": "Όσο κρατάτε πατημένο το πλήκτρο, στέλνεται και η επόμενη λήψη που ξεκινά (για σελίδες «η λήψη σας ξεκινά σε λίγα δευτερόλεπτα»)"
+  },
+  "optionsForceKeySkipsPages": {
+    "message": "Με το πλήκτρο, οι σύνδεσμοι σε σελίδες, εικόνες και σενάρια ανοίγουν κανονικά στο πρόγραμμα περιήγησης"
+  },
+  "optionsSkipKey": {
+    "message": "Κρατήστε πατημένο κάνοντας κλικ σε σύνδεσμο για να τον λάβει το πρόγραμμα περιήγησης"
+  },
+  "optionsSelectionPanel": {
+    "message": "Προσφορά λήψης των συνδέσμων στο επιλεγμένο κείμενο"
+  },
+  "optionsSelectionPanelMini": {
+    "message": "Μικρό κουμπί (μόνο εικονίδιο)"
+  },
+  "optionsSelectionPanelSites": {
+    "message": "Μόνο σε αυτούς τους ιστοτόπους"
+  },
+  "optionsSelectionPanelSitesPlaceholder": {
+    "message": "Όλοι οι ιστότοποι"
+  },
+  "optionsSelectionPanelSitesNote": {
+    "message": "Ένας ανά γραμμή, όπως στην παραπάνω λίστα. Αν μείνει κενό, εμφανίζεται παντού."
+  },
+  "optionsSectionMenu": {
+    "message": "Μενού δεξιού κλικ"
+  },
+  "optionsMenuLink": {
+    "message": "Λήψη συνδέσμου"
+  },
+  "optionsMenuMedia": {
+    "message": "Λήψη πολυμέσων (εικόνες, βίντεο, ήχος)"
+  },
+  "optionsMenuSelection": {
+    "message": "Λήψη επιλεγμένων συνδέσμων"
+  },
+  "optionsMenuPage": {
+    "message": "Λήψη όλων των συνδέσμων (της σελίδας)"
+  },
+  "optionsMenuPageVideo": {
+    "message": "Λήψη βίντεο σε αυτή τη σελίδα"
+  },
+  "optionsMenuGrab": {
+    "message": "Εξερεύνηση αυτού του ιστοτόπου με τον Συλλέκτη ιστοτόπων"
+  },
+  "optionsCookiesNote": {
+    "message": "Χωρίς cookies, οι λήψεις που απαιτούν να είστε συνδεδεμένοι στον ιστότοπο θα αποτύχουν στην εφαρμογή. Για ιδιωτικά παράθυρα τα cookies δεν στέλνονται ποτέ."
+  },
+  "optionsSectionPlayers": {
+    "message": "Προγράμματα αναπαραγωγής βίντεο και ήχου"
+  },
+  "optionsMediaButton": {
+    "message": "Εμφάνιση κουμπιού λήψης πάνω από τα προγράμματα αναπαραγωγής βίντεο και ήχου"
+  },
+  "optionsMediaButtonMini": {
+    "message": "Μικρό κουμπί (μόνο εικονίδιο)"
+  },
+  "optionsMediaButtonVideo": {
+    "message": "Πάνω από προγράμματα αναπαραγωγής βίντεο"
+  },
+  "optionsMediaButtonAudio": {
+    "message": "Πάνω από προγράμματα αναπαραγωγής ήχου"
+  },
+  "optionsMediaButtonHideDRM": {
+    "message": "Χωρίς κουμπί πάνω από προγράμματα αναπαραγωγής με προστασία DRM"
+  },
+  "optionsMediaMinSeconds": {
+    "message": "Μόνο για πολυμέσα τουλάχιστον τόσο μεγάλης διάρκειας (δευτερόλεπτα)"
+  },
+  "optionsMediaMinSecondsNote": {
+    "message": "Με 0 εμφανίζεται για κάθε διάρκεια. Αλλιώς, σύντομα αποσπάσματα όπως προεπισκοπήσεις και διαφημίσεις δεν έχουν κουμπί. Τα πολυμέσα των οποίων η διάρκεια δεν είναι ακόμα γνωστή έχουν πάντα κουμπί."
+  },
+  "optionsMediaButtonNote": {
+    "message": "Το κουμπί προσφέρει το αρχείο του προγράμματος αναπαραγωγής όταν είναι κανονικό αρχείο ιστού. Προγράμματα αναπαραγωγής που μεταδίδουν σε κομμάτια και πολυμέσα με προστασία DRM δεν μπορούν να ληφθούν με αυτόν τον τρόπο (το κουμπί το αναφέρει, εκτός αν έχει απενεργοποιηθεί γι’ αυτά παραπάνω). Σεβαστείτε τους όρους κάθε ιστοτόπου. Οι ιστότοποι της παραπάνω λίστας επίσης δεν έχουν κουμπί."
+  },
+  "optionsSaved": {
+    "message": "Αποθηκεύτηκε."
+  },
+  "optionsSectionPrivacy": {
+    "message": "Τι στέλνει αυτή η επέκταση και πού"
+  },
+  "optionsPrivacyIntro": {
+    "message": "Όταν χρησιμοποιείτε μία από τις εντολές της ή όταν αναλαμβάνεται μια λήψη, η επέκταση μεταβιβάζει στο {APP_NAME} σε αυτό το Mac, μέσω του native messaging του προγράμματος περιήγησης:"
+  },
+  "optionsPrivacyItemLink": {
+    "message": "τη διεύθυνση του συνδέσμου, το κείμενό του στη σελίδα και το όνομα, το μέγεθος και τον τύπο του αρχείου όταν τα γνωρίζει το πρόγραμμα περιήγησης·"
+  },
+  "optionsPrivacyItemPage": {
+    "message": "τη διεύθυνση και τον τίτλο της σελίδας όπου βρισκόταν ο σύνδεσμος·"
+  },
+  "optionsPrivacyItemUserAgent": {
+    "message": "τη συμβολοσειρά user-agent του προγράμματος περιήγησής σας·"
+  },
+  "optionsPrivacyItemCookies": {
+    "message": "τα cookies του ιστοτόπου για αυτόν τον σύνδεσμο, αν η παραπάνω ρύθμιση είναι ενεργή."
+  },
+  "optionsPrivacyMedia": {
+    "message": "Για να προσφέρει αρχεία στο κουμπί του προγράμματος αναπαραγωγής, η επέκταση σημειώνει τις διευθύνσεις των αρχείων ήχου και βίντεο που αναπαράγει μια καρτέλα. Η λίστα μένει στη μνήμη του προγράμματος περιήγησης για εκείνη την καρτέλα, διαγράφεται όταν η καρτέλα μεταβεί σε άλλη σελίδα και στέλνεται μόνο όταν κάνετε κλικ στο κουμπί."
+  },
+  "optionsPrivacyNothingElse": {
+    "message": "Δεν στέλνει τίποτα μέσω δικτύου και τίποτα σε κανέναν άλλο. Η εφαρμογή τα χρησιμοποιεί μόνο για να κάνει τα αιτήματα λήψης, δεν αποθηκεύει ποτέ cookies με τη λίστα λήψεων (τα cookies μιας λήψης που δεν έχει ολοκληρωθεί περιμένουν στην Κλειδοθήκη του macOS μέχρι να ολοκληρωθεί, εκτός αν το απενεργοποιήσετε στις ρυθμίσεις της εφαρμογής) και η διεύθυνση της σελίδας γίνεται η «Προέλευση» του αρχείου στο Finder. Η επέκταση διαβάζει τους συνδέσμους μιας σελίδας μόνο όταν επιλέγετε μια εντολή «Λήψη … συνδέσμων»."
+  },
+  "playerDownloadVideo": {
+    "message": "Λήψη βίντεο"
+  },
+  "playerDownloadAudio": {
+    "message": "Λήψη ήχου"
+  },
+  "playerSending": {
+    "message": "Αποστολή…"
+  },
+  "playerSent": {
+    "message": "Στάλθηκε"
+  },
+  "playerNotSent": {
+    "message": "Δεν στάλθηκε"
+  },
+  "playerNoAnswer": {
+    "message": "Ο διαχειριστής λήψεων δεν απάντησε."
+  },
+  "playerDRM": {
+    "message": "Τα πολυμέσα αυτού του προγράμματος αναπαραγωγής είναι προστατευμένα (DRM), οπότε δεν μπορούν να ληφθούν."
+  },
+  "playerStreamsInPieces": {
+    "message": "Αυτό το πρόγραμμα αναπαραγωγής μεταδίδει τα πολυμέσα σε κομμάτια. Χρησιμοποιήστε το «Λήψη βίντεο σε αυτή τη σελίδα» από το μενού δεξιού κλικ."
+  },
+  "playerNoMediaYet": {
+    "message": "Δεν βρέθηκε ακόμα αρχείο πολυμέσων για αυτό το πρόγραμμα αναπαραγωγής. Ξεκινήστε την αναπαραγωγή και δοκιμάστε ξανά."
+  },
+  "playerFindOnPage": {
+    "message": "Εύρεση του βίντεο σε αυτή τη σελίδα"
+  },
+  "playerDownloadCover": {
+    "message": "Λήψη της εικόνας εξωφύλλου"
+  },
+  "playerChooseQualityInApp": {
+    "message": "Επιλογή ποιότητας στην εφαρμογή"
+  },
+  "playerChooseQualityInAppHost": {
+    "message": "Επιλογή ποιότητας στην εφαρμογή · $HOST$",
+    "placeholders": {
+      "host": {
+        "content": "$1",
+        "example": "cdn.example.com"
+      }
+    }
+  },
+  "playerStreamDASH": {
+    "message": "Μετάδοση βίντεο (DASH)"
+  },
+  "playerStreamHLS": {
+    "message": "Μετάδοση βίντεο (HLS)"
+  },
+  "playerChooseInAppWithSizes": {
+    "message": "Επιλογή στην εφαρμογή, με μεγέθη"
+  },
+  "sizeBytes": {
+    "message": "$SIZE$ byte",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "512"
+      }
+    }
+  },
+  "sizeKB": {
+    "message": "$SIZE$ KB",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "640.5"
+      }
+    }
+  },
+  "sizeMB": {
+    "message": "$SIZE$ MB",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "12.3"
+      }
+    }
+  },
+  "sizeGB": {
+    "message": "$SIZE$ GB",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "1.4"
+      }
+    }
+  },
+  "qualityBest": {
+    "message": "Καλύτερη ποιότητα"
+  },
+  "qualityHeight": {
+    "message": "$HEIGHT$p",
+    "placeholders": {
+      "height": {
+        "content": "$1",
+        "example": "720"
+      }
+    }
+  },
+  "qualityAudioOnly": {
+    "message": "Μόνο ήχος"
+  },
+  "qualityOther": {
+    "message": "Άλλες ποιότητες…"
+  },
+  "selectionDownloadLink": {
+    "message": "Λήψη συνδέσμου με το {APP_NAME}"
+  },
+  "selectionDownloadLinks": {
+    "message": "Λήψη συνδέσμων με το {APP_NAME} ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  }
+}

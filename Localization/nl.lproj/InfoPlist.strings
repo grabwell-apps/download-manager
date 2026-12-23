@@ -1,0 +1,4 @@
+/* nl: Info.plist text. {APP_NAME} is filled in when the app is built. */
+
+"NSAppleEventsUsageDescription" = "{APP_NAME} vraagt aan System Events om je Mac uit te zetten wanneer je “Zet de Mac uit” kiest voor als downloads klaar zijn.";
+"Web Link" = "Weblink";

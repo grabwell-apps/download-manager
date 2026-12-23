@@ -1,0 +1,4 @@
+/* hu: Info.plist text. {APP_NAME} is filled in when the app is built. */
+
+"NSAppleEventsUsageDescription" = "A(z) {APP_NAME} megkéri a System Eventst a Mac leállítására, ha a letöltések befejezésekor a(z) „A Mac leállítása” lehetőséget választod.";
+"Web Link" = "Webes hivatkozás";

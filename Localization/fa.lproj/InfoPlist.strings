@@ -1,0 +1,4 @@
+/* fa: Info.plist text. {APP_NAME} is filled in when the app is built. */
+
+"NSAppleEventsUsageDescription" = "{APP_NAME} از System Events می‌خواهد Mac شما را خاموش کند، وقتی برای زمان پایان دانلودها «خاموش کردن Mac» را برمی‌گزینید.";
+"Web Link" = "پیوند وب";

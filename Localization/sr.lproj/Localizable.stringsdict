@@ -1,0 +1,942 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>%@ downloaded in the last %lld hours (allowance: %lld MB).</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%2$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$@ преузето у последња %2$lld сата (квота: %3$lld MB).</string>
+			<key>one</key>
+			<string>%1$@ преузето у последњих %2$lld сат (квота: %3$lld MB).</string>
+			<key>other</key>
+			<string>%1$@ преузето у последњих %2$lld сати (квота: %3$lld MB).</string>
+		</dict>
+	</dict>
+	<key>%@: %lld of %lld videos</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%3$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$@: %2$lld од %3$lld видео снимака</string>
+			<key>one</key>
+			<string>%1$@: %2$lld од %3$lld видео снимака</string>
+			<key>other</key>
+			<string>%1$@: %2$lld од %3$lld видео снимака</string>
+		</dict>
+	</dict>
+	<key>%lld Downloads Selected</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Изабрана су %1$lld преузимања</string>
+			<key>one</key>
+			<string>Изабрано је %1$lld преузимање</string>
+			<key>other</key>
+			<string>Изабрано је %1$lld преузимања</string>
+		</dict>
+	</dict>
+	<key>%lld connections</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$lld везе</string>
+			<key>one</key>
+			<string>%1$lld веза</string>
+			<key>other</key>
+			<string>%1$lld веза</string>
+		</dict>
+	</dict>
+	<key>%lld downloads</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$lld преузимања</string>
+			<key>one</key>
+			<string>%1$lld преузимање</string>
+			<key>other</key>
+			<string>%1$lld преузимања</string>
+		</dict>
+	</dict>
+	<key>%lld downloads aren't finished. What they downloaded so far is deleted.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$lld преузимања нису завршена. Оно што је до сада преузето биће обрисано.</string>
+			<key>one</key>
+			<string>%1$lld преузимање није завршено. Оно што је до сада преузето биће обрисано.</string>
+			<key>other</key>
+			<string>%1$lld преузимања није завршено. Оно што је до сада преузето биће обрисано.</string>
+		</dict>
+	</dict>
+	<key>%lld downloads failed.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$lld преузимања нису успела.</string>
+			<key>one</key>
+			<string>%1$lld преузимање није успело.</string>
+			<key>other</key>
+			<string>%1$lld преузимања није успело.</string>
+		</dict>
+	</dict>
+	<key>%lld duplicates hidden</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$lld дупликата сакривена</string>
+			<key>one</key>
+			<string>%1$lld дупликат сакривен</string>
+			<key>other</key>
+			<string>%1$lld дупликата сакривено</string>
+		</dict>
+	</dict>
+	<key>%lld files</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$lld датотеке</string>
+			<key>one</key>
+			<string>%1$lld датотека</string>
+			<key>other</key>
+			<string>%1$lld датотека</string>
+		</dict>
+	</dict>
+	<key>%lld files found</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Пронађене %1$lld датотеке</string>
+			<key>one</key>
+			<string>Пронађена %1$lld датотека</string>
+			<key>other</key>
+			<string>Пронађено %1$lld датотека</string>
+		</dict>
+	</dict>
+	<key>%lld files, %@ unpacked</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$lld датотеке, %2$@ распаковано</string>
+			<key>one</key>
+			<string>%1$lld датотека, %2$@ распаковано</string>
+			<key>other</key>
+			<string>%1$lld датотека, %2$@ распаковано</string>
+		</dict>
+	</dict>
+	<key>%lld files: %@ … %@</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$lld датотеке: %2$@ … %3$@</string>
+			<key>one</key>
+			<string>%1$lld датотека: %2$@ … %3$@</string>
+			<key>other</key>
+			<string>%1$lld датотека: %2$@ … %3$@</string>
+		</dict>
+	</dict>
+	<key>%lld leftover parts</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$lld заостала дела</string>
+			<key>one</key>
+			<string>%1$lld заостали део</string>
+			<key>other</key>
+			<string>%1$lld заосталих делова</string>
+		</dict>
+	</dict>
+	<key>%lld levels on other sites</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$lld нивоа на другим сајтовима</string>
+			<key>one</key>
+			<string>%1$lld ниво на другим сајтовима</string>
+			<key>other</key>
+			<string>%1$lld нивоа на другим сајтовима</string>
+		</dict>
+	</dict>
+	<key>%lld levels on this site</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$lld нивоа на овом сајту</string>
+			<key>one</key>
+			<string>%1$lld ниво на овом сајту</string>
+			<key>other</key>
+			<string>%1$lld нивоа на овом сајту</string>
+		</dict>
+	</dict>
+	<key>%lld links from %@</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$lld везе са %2$@</string>
+			<key>one</key>
+			<string>%1$lld веза са %2$@</string>
+			<key>other</key>
+			<string>%1$lld веза са %2$@</string>
+		</dict>
+	</dict>
+	<key>%lld links · level %lld</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$lld везе · ниво %2$lld</string>
+			<key>one</key>
+			<string>%1$lld веза · ниво %2$lld</string>
+			<key>other</key>
+			<string>%1$lld веза · ниво %2$lld</string>
+		</dict>
+	</dict>
+	<key>%lld newer versions found, downloading</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Пронађене %1$lld новије верзије, преузимају се</string>
+			<key>one</key>
+			<string>Пронађена %1$lld новија верзија, преузима се</string>
+			<key>other</key>
+			<string>Пронађено %1$lld новијих верзија, преузима се</string>
+		</dict>
+	</dict>
+	<key>%lld of %lld files</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%2$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$lld од %2$lld датотека</string>
+			<key>one</key>
+			<string>%1$lld од %2$lld датотека</string>
+			<key>other</key>
+			<string>%1$lld од %2$lld датотека</string>
+		</dict>
+	</dict>
+	<key>%lld of %lld files have newer versions</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%2$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$lld од %2$lld датотека има новије верзије</string>
+			<key>one</key>
+			<string>%1$lld од %2$lld датотека има новију верзију</string>
+			<key>other</key>
+			<string>%1$lld од %2$lld датотека има новије верзије</string>
+		</dict>
+	</dict>
+	<key>%lld other downloads are still running or waiting and will stop.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Још %1$lld друга преузимања раде или чекају и биће заустављена.</string>
+			<key>one</key>
+			<string>Још %1$lld друго преузимање ради или чека и биће заустављено.</string>
+			<key>other</key>
+			<string>Још %1$lld других преузимања ради или чека и биће заустављено.</string>
+		</dict>
+	</dict>
+	<key>%lld pages explored</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Истражене %1$lld странице</string>
+			<key>one</key>
+			<string>Истражена %1$lld страница</string>
+			<key>other</key>
+			<string>Истражено %1$lld страница</string>
+		</dict>
+	</dict>
+	<key>%lld pages not opened</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$lld странице нису отворене</string>
+			<key>one</key>
+			<string>%1$lld страница није отворена</string>
+			<key>other</key>
+			<string>%1$lld страница није отворено</string>
+		</dict>
+	</dict>
+	<key>%lld percent</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$lld посто</string>
+			<key>one</key>
+			<string>%1$lld посто</string>
+			<key>other</key>
+			<string>%1$lld посто</string>
+		</dict>
+	</dict>
+	<key>%lld videos</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$lld видео снимка</string>
+			<key>one</key>
+			<string>%1$lld видео снимак</string>
+			<key>other</key>
+			<string>%1$lld видео снимака</string>
+		</dict>
+	</dict>
+	<key>Added %lld addresses to %@ without starting.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$lld адресе су додате у %2$@ без покретања.</string>
+			<key>one</key>
+			<string>%1$lld адреса је додата у %2$@ без покретања.</string>
+			<key>other</key>
+			<string>%1$lld адреса је додато у %2$@ без покретања.</string>
+		</dict>
+	</dict>
+	<key>Added %lld downloads, paused</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Додата %1$lld преузимања, паузирано</string>
+			<key>one</key>
+			<string>Додато %1$lld преузимање, паузирано</string>
+			<key>other</key>
+			<string>Додато %1$lld преузимања, паузирано</string>
+		</dict>
+	</dict>
+	<key>Added %lld files to the list</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Додате %1$lld датотеке на листу</string>
+			<key>one</key>
+			<string>Додата %1$lld датотека на листу</string>
+			<key>other</key>
+			<string>Додато %1$lld датотека на листу</string>
+		</dict>
+	</dict>
+	<key>All %lld files are up to date</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Свих %1$lld датотека је ажурно</string>
+			<key>one</key>
+			<string>Свих %1$lld датотека је ажурно</string>
+			<key>other</key>
+			<string>Свих %1$lld датотека је ажурно</string>
+		</dict>
+	</dict>
+	<key>At most %lld addresses at once.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Највише %1$lld адресе одједном.</string>
+			<key>one</key>
+			<string>Највише %1$lld адреса одједном.</string>
+			<key>other</key>
+			<string>Највише %1$lld адреса одједном.</string>
+		</dict>
+	</dict>
+	<key>Download %lld Videos</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Преузми %1$lld видео снимка</string>
+			<key>one</key>
+			<string>Преузми %1$lld видео снимак</string>
+			<key>other</key>
+			<string>Преузми %1$lld видео снимака</string>
+		</dict>
+	</dict>
+	<key>Download %lld files at a time</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Преузимај %1$lld датотеке истовремено</string>
+			<key>one</key>
+			<string>Преузимај %1$lld датотеку истовремено</string>
+			<key>other</key>
+			<string>Преузимај %1$lld датотека истовремено</string>
+		</dict>
+	</dict>
+	<key>Download %lld videos of a playlist at a time</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Преузимај %1$lld видео снимка плејлисте истовремено</string>
+			<key>one</key>
+			<string>Преузимај %1$lld видео снимак плејлисте истовремено</string>
+			<key>other</key>
+			<string>Преузимај %1$lld видео снимака плејлисте истовремено</string>
+		</dict>
+	</dict>
+	<key>Every %lld hours</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>На свака %1$lld сата</string>
+			<key>one</key>
+			<string>На сваки %1$lld сат</string>
+			<key>other</key>
+			<string>На сваких %1$lld сати</string>
+		</dict>
+	</dict>
+	<key>Every %lld minutes</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>На свака %1$lld минута</string>
+			<key>one</key>
+			<string>На сваки %1$lld минут</string>
+			<key>other</key>
+			<string>На сваких %1$lld минута</string>
+		</dict>
+	</dict>
+	<key>Explore %lld pages at a time</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Истражуј %1$lld странице истовремено</string>
+			<key>one</key>
+			<string>Истражуј %1$lld страницу истовремено</string>
+			<key>other</key>
+			<string>Истражуј %1$lld страница истовремено</string>
+		</dict>
+	</dict>
+	<key>In any %lld hours</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>У било која %1$lld сата</string>
+			<key>one</key>
+			<string>У било ког %1$lld сата</string>
+			<key>other</key>
+			<string>У било којих %1$lld сати</string>
+		</dict>
+	</dict>
+	<key>Its %lld downloads move to the Main queue. </key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Његова %1$lld преузимања се премештају у Главни ред. </string>
+			<key>one</key>
+			<string>Његово %1$lld преузимање се премешта у Главни ред. </string>
+			<key>other</key>
+			<string>Његових %1$lld преузимања се премешта у Главни ред. </string>
+		</dict>
+	</dict>
+	<key>Pause the %lld files this project is downloading; resume them from the list</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Паузирај %1$lld датотеке које овај пројекат преузима; наставите их са листе</string>
+			<key>one</key>
+			<string>Паузирај %1$lld датотеку коју овај пројекат преузима; наставите је са листе</string>
+			<key>other</key>
+			<string>Паузирај %1$lld датотека које овај пројекат преузима; наставите их са листе</string>
+		</dict>
+	</dict>
+	<key>Remove %lld downloads from the list?</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Уклонити %1$lld преузимања са листе?</string>
+			<key>one</key>
+			<string>Уклонити %1$lld преузимање са листе?</string>
+			<key>other</key>
+			<string>Уклонити %1$lld преузимања са листе?</string>
+		</dict>
+	</dict>
+	<key>Remove the playlist “%@” (%lld videos) from the list?</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%2$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Уклонити плејлисту „%1$@” (%2$lld видео снимка) са листе?</string>
+			<key>one</key>
+			<string>Уклонити плејлисту „%1$@” (%2$lld видео снимак) са листе?</string>
+			<key>other</key>
+			<string>Уклонити плејлисту „%1$@” (%2$lld видео снимака) са листе?</string>
+		</dict>
+	</dict>
+	<key>Sent %lld addresses to %@.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$lld адресе су послате апликацији %2$@.</string>
+			<key>one</key>
+			<string>%1$lld адреса је послата апликацији %2$@.</string>
+			<key>other</key>
+			<string>%1$lld адреса је послато апликацији %2$@.</string>
+		</dict>
+	</dict>
+	<key>Sent %lld addresses to %@; downloading.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>%1$lld адресе су послате апликацији %2$@; преузимају се.</string>
+			<key>one</key>
+			<string>%1$lld адреса је послата апликацији %2$@; преузима се.</string>
+			<key>other</key>
+			<string>%1$lld адреса је послато апликацији %2$@; преузимају се.</string>
+		</dict>
+	</dict>
+	<key>Showing the first %lld of %lld pictures.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%2$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Приказано првих %1$lld од %2$lld слика.</string>
+			<key>one</key>
+			<string>Приказано првих %1$lld од %2$lld слика.</string>
+			<key>other</key>
+			<string>Приказано првих %1$lld од %2$lld слика.</string>
+		</dict>
+	</dict>
+	<key>Sleep, shut down and quit wait %lld seconds, so you can cancel.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Мировање, искључивање и затварање чекају %1$lld секунде, па можете да откажете.</string>
+			<key>one</key>
+			<string>Мировање, искључивање и затварање чекају %1$lld секунду, па можете да откажете.</string>
+			<key>other</key>
+			<string>Мировање, искључивање и затварање чекају %1$lld секунди, па можете да откажете.</string>
+		</dict>
+	</dict>
+	<key>Start %lld Downloads</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Покрени %1$lld преузимања</string>
+			<key>one</key>
+			<string>Покрени %1$lld преузимање</string>
+			<key>other</key>
+			<string>Покрени %1$lld преузимања</string>
+		</dict>
+	</dict>
+	<key>The Mac wakes from sleep %lld minutes before each start. It can't start a Mac that is shut down.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Mac се буди из мировања %1$lld минута пре сваког почетка. Не може да покрене Mac који је искључен.</string>
+			<key>one</key>
+			<string>Mac се буди из мировања %1$lld минут пре сваког почетка. Не може да покрене Mac који је искључен.</string>
+			<key>other</key>
+			<string>Mac се буди из мировања %1$lld минута пре сваког почетка. Не може да покрене Mac који је искључен.</string>
+		</dict>
+	</dict>
+	<key>Try a failed download again: %lld times</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Поново покушај неуспело преузимање: %1$lld пута</string>
+			<key>one</key>
+			<string>Поново покушај неуспело преузимање: %1$lld пут</string>
+			<key>other</key>
+			<string>Поново покушај неуспело преузимање: %1$lld пута</string>
+		</dict>
+	</dict>
+	<key>Up to %lld connections fetch different parts of the file at once.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>До %1$lld везе преузимају различите делове датотеке истовремено.</string>
+			<key>one</key>
+			<string>До %1$lld везе преузима различите делове датотеке истовремено.</string>
+			<key>other</key>
+			<string>До %1$lld веза преузима различите делове датотеке истовремено.</string>
+		</dict>
+	</dict>
+	<key>Used in the last %lld hours: %@.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Искоришћено у последња %1$lld сата: %2$@.</string>
+			<key>one</key>
+			<string>Искоришћено у последњих %1$lld сат: %2$@.</string>
+			<key>other</key>
+			<string>Искоришћено у последњих %1$lld сати: %2$@.</string>
+		</dict>
+	</dict>
+	<key>Without a limit, a failed download goes to the end of the queue and is tried again every %lld seconds until it downloads. With a limit, the queue can finish and do what's set for when it's done.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Без ограничења, неуспело преузимање иде на крај реда и поново се покушава сваке %1$lld секунде док се не преузме. Са ограничењем, ред може да се заврши и уради оно што је подешено за крај.</string>
+			<key>one</key>
+			<string>Без ограничења, неуспело преузимање иде на крај реда и поново се покушава сваке %1$lld секунде док се не преузме. Са ограничењем, ред може да се заврши и уради оно што је подешено за крај.</string>
+			<key>other</key>
+			<string>Без ограничења, неуспело преузимање иде на крај реда и поново се покушава сваких %1$lld секунди док се не преузме. Са ограничењем, ред може да се заврши и уради оно што је подешено за крај.</string>
+		</dict>
+	</dict>
+	<key>You get %lld seconds to change your mind first.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%1$#@n@</string>
+		<key>n</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>few</key>
+			<string>Имате %1$lld секунде да се предомислите.</string>
+			<key>one</key>
+			<string>Имате %1$lld секунду да се предомислите.</string>
+			<key>other</key>
+			<string>Имате %1$lld секунди да се предомислите.</string>
+		</dict>
+	</dict>
+</dict>
+</plist>

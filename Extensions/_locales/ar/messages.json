@@ -1,0 +1,405 @@
+{
+  "extensionDescription": {
+    "message": "أرسل الروابط والتنزيلات إلى {APP_NAME} على جهاز Mac لديك."
+  },
+  "menuDownloadLink": {
+    "message": "تنزيل الرابط باستخدام {APP_NAME}"
+  },
+  "menuDownloadMedia": {
+    "message": "تنزيل الوسائط باستخدام {APP_NAME}"
+  },
+  "menuDownloadSelectedLinks": {
+    "message": "تنزيل الروابط المحددة باستخدام {APP_NAME}…"
+  },
+  "menuDownloadAllLinks": {
+    "message": "تنزيل كل الروابط باستخدام {APP_NAME}…"
+  },
+  "menuDownloadPageVideo": {
+    "message": "تنزيل الفيديو في هذه الصفحة باستخدام {APP_NAME}…"
+  },
+  "menuExploreSite": {
+    "message": "استكشاف هذا الموقع باستخدام مُنزِّل المواقع في {APP_NAME}…"
+  },
+  "errorNoWebLinks": {
+    "message": "لم يُعثر على روابط ويب."
+  },
+  "errorNotWebLink": {
+    "message": "هذا ليس رابط ويب."
+  },
+  "errorNotWebPage": {
+    "message": "هذه الصفحة ليست صفحة ويب (http أو https)."
+  },
+  "errorUnknown": {
+    "message": "خطأ غير معروف"
+  },
+  "errorNoReply": {
+    "message": "لا يوجد رد من {APP_NAME}"
+  },
+  "badgeSent": {
+    "message": "✓"
+  },
+  "badgeError": {
+    "message": "!"
+  },
+  "popupChecking": {
+    "message": "جارٍ التحقق…"
+  },
+  "popupConnected": {
+    "message": "متصل بـ $APP$",
+    "placeholders": {
+      "app": {
+        "content": "$1",
+        "example": "Grabwell"
+      }
+    }
+  },
+  "popupConnectedVersion": {
+    "message": "متصل بـ $APP$ $VERSION$",
+    "placeholders": {
+      "app": {
+        "content": "$1",
+        "example": "Grabwell"
+      },
+      "version": {
+        "content": "$2",
+        "example": "0.2.0"
+      }
+    }
+  },
+  "popupCannotReach": {
+    "message": "تعذّر الوصول إلى {APP_NAME}"
+  },
+  "popupHelpSafari": {
+    "message": "افتح {APP_NAME} مرة واحدة ثم حاول مرة أخرى."
+  },
+  "popupHelpConnect": {
+    "message": "افتح {APP_NAME} واختر الإعدادات › المتصفحات وانقر «اتصال». تبقى التنزيلات في المتصفح حتى ذلك الحين."
+  },
+  "popupTakeOver": {
+    "message": "الاستحواذ على التنزيلات"
+  },
+  "popupTakeOverOnSite": {
+    "message": "الاستحواذ على التنزيلات في $SITE$",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "popupDownloadPageLinks": {
+    "message": "تنزيل الروابط في هذه الصفحة…"
+  },
+  "popupDownloadPageMedia": {
+    "message": "تنزيل الوسائط في هذه الصفحة…"
+  },
+  "popupExploreSite": {
+    "message": "استكشاف هذا الموقع…"
+  },
+  "popupSkipNext": {
+    "message": "ترك التنزيل التالي للمتصفح"
+  },
+  "popupSkipNextDone": {
+    "message": "التنزيل التالي (خلال دقيقة) يبقى في المتصفح"
+  },
+  "popupSettings": {
+    "message": "الإعدادات"
+  },
+  "popupSending": {
+    "message": "جارٍ الإرسال…"
+  },
+  "popupLookingForMedia": {
+    "message": "جارٍ البحث عن الوسائط…"
+  },
+  "optionsPageTitle": {
+    "message": "إعدادات امتداد {APP_NAME}"
+  },
+  "optionsHeading": {
+    "message": "امتداد {APP_NAME} للمتصفح"
+  },
+  "optionsIntro": {
+    "message": "يرسل الروابط والتنزيلات من هذا المتصفح إلى {APP_NAME} على جهاز Mac لديك."
+  },
+  "optionsSectionCapture": {
+    "message": "الاستحواذ على التنزيلات"
+  },
+  "optionsNoCaptureSafari": {
+    "message": "لا يسمح Safari للامتدادات بالاستحواذ على تنزيلاته. استخدم قائمة النقر بالزر الأيمن، أو انقر مع ⌥ على رابط، أو الزر الظاهر فوق مشغّلات الفيديو لإرسال الأشياء إلى {APP_NAME}."
+  },
+  "optionsCapture": {
+    "message": "إرسال التنزيلات التي يبدأها المتصفح إلى {APP_NAME}"
+  },
+  "optionsFileTypes": {
+    "message": "أنواع الملفات"
+  },
+  "optionsFileTypesNote": {
+    "message": "امتدادات أسماء ملفات مفصولة بمسافات. تُنزَّل الملفات الأخرى في المتصفح كالمعتاد."
+  },
+  "optionsRestoreDefaultTypes": {
+    "message": "استعادة الأنواع الافتراضية"
+  },
+  "optionsMinSize": {
+    "message": "أصغر حجم للاستحواذ (كيلوبايت)"
+  },
+  "optionsMinSizeNote": {
+    "message": "القيمة 0 تستحوذ على كل الأحجام. التنزيلات التي لا يعرف المتصفح حجمها بعد يُستحوذ عليها دائمًا."
+  },
+  "optionsExcludedSites": {
+    "message": "مواقع وعناوين تُترك للمتصفح"
+  },
+  "optionsExcludedSitesNote": {
+    "message": "واحد في كل سطر. يشمل example.com نطاقاته الفرعية أيضًا. السطر الذي يحتوي على * نمط عنوان: https://example.org/files/* أو *.example.net/*.zip (يمثّل * أي شيء)."
+  },
+  "optionsClearList": {
+    "message": "مسح القائمة"
+  },
+  "optionsCapturePrivate": {
+    "message": "الاستحواذ أيضًا على التنزيلات في النوافذ الخاصة"
+  },
+  "optionsSendCookies": {
+    "message": "إرسال ملفات تعريف الارتباط الخاصة بالموقع مع كل رابط"
+  },
+  "optionsSectionClicks": {
+    "message": "النقر على الروابط"
+  },
+  "optionsForceKey": {
+    "message": "اضغط مع الاستمرار أثناء النقر على رابط لإرساله إلى {APP_NAME}"
+  },
+  "keyOption": {
+    "message": "⌥ Option"
+  },
+  "keyOptionShift": {
+    "message": "⌥⇧ Option-Shift"
+  },
+  "keyControlOption": {
+    "message": "⌃⌥ Control-Option"
+  },
+  "keyNone": {
+    "message": "بلا مفتاح"
+  },
+  "optionsForceKeyNote": {
+    "message": "يرسل الرابط أيًّا كان نوع ملفه، حتى لو كان هذا المتصفح سيفتحه كصفحة."
+  },
+  "optionsForceKeyHold": {
+    "message": "الضغط مع الاستمرار على المفتاح يرسل أيضًا التنزيل التالي الذي يبدأ (لصفحات «سيبدأ التنزيل خلال ثوانٍ»)"
+  },
+  "optionsForceKeySkipsPages": {
+    "message": "يترك المفتاح الروابط إلى الصفحات والصور والنصوص البرمجية للمتصفح"
+  },
+  "optionsSkipKey": {
+    "message": "اضغط مع الاستمرار أثناء النقر على رابط لترك المتصفح ينزّله"
+  },
+  "optionsSelectionPanel": {
+    "message": "اقتراح تنزيل الروابط في النص المحدد"
+  },
+  "optionsSelectionPanelMini": {
+    "message": "تصغير ذلك الزر (أيقونة فقط)"
+  },
+  "optionsSelectionPanelSites": {
+    "message": "في هذه المواقع فقط"
+  },
+  "optionsSelectionPanelSitesPlaceholder": {
+    "message": "كل المواقع"
+  },
+  "optionsSelectionPanelSitesNote": {
+    "message": "واحد في كل سطر، مثل القائمة أعلاه. إذا تُركت فارغة يُعرض الاقتراح في كل مكان."
+  },
+  "optionsSectionMenu": {
+    "message": "قائمة النقر بالزر الأيمن"
+  },
+  "optionsMenuLink": {
+    "message": "تنزيل الرابط"
+  },
+  "optionsMenuMedia": {
+    "message": "تنزيل الوسائط (الصور والفيديو والصوت)"
+  },
+  "optionsMenuSelection": {
+    "message": "تنزيل الروابط المحددة"
+  },
+  "optionsMenuPage": {
+    "message": "تنزيل كل الروابط (في الصفحة)"
+  },
+  "optionsMenuPageVideo": {
+    "message": "تنزيل الفيديو في هذه الصفحة"
+  },
+  "optionsMenuGrab": {
+    "message": "استكشاف هذا الموقع باستخدام مُنزِّل المواقع"
+  },
+  "optionsCookiesNote": {
+    "message": "بدون ملفات تعريف الارتباط، تفشل في التطبيق التنزيلات التي تتطلب تسجيل دخولك إلى الموقع. لا تُرسَل ملفات تعريف الارتباط أبدًا للنوافذ الخاصة."
+  },
+  "optionsSectionPlayers": {
+    "message": "مشغّلات الفيديو والصوت"
+  },
+  "optionsMediaButton": {
+    "message": "إظهار زر تنزيل فوق مشغّلات الفيديو والصوت"
+  },
+  "optionsMediaButtonMini": {
+    "message": "تصغير الزر (أيقونة فقط)"
+  },
+  "optionsMediaButtonVideo": {
+    "message": "فوق مشغّلات الفيديو"
+  },
+  "optionsMediaButtonAudio": {
+    "message": "فوق مشغّلات الصوت"
+  },
+  "optionsMediaButtonHideDRM": {
+    "message": "بلا زر فوق المشغّلات المحمية (DRM)"
+  },
+  "optionsMediaMinSeconds": {
+    "message": "فقط للوسائط التي لا تقل مدتها عن هذا (بالثواني)"
+  },
+  "optionsMediaMinSecondsNote": {
+    "message": "القيمة 0 تُظهره لأي مدة. وبقيمة أكبر لا تحصل المقاطع القصيرة، مثل المعاينات والإعلانات، على زر. أما الوسائط التي لم تُعرف مدتها بعد فتحصل عليه دائمًا."
+  },
+  "optionsMediaButtonNote": {
+    "message": "يعرض الزر ملف المشغّل عندما يكون ملف ويب عاديًا. لا يمكن بهذه الطريقة تنزيل المشغّلات التي تبث على أجزاء ولا الوسائط المحمية (DRM) (يوضّح الزر ذلك، إلا إذا أوقفته لها أعلاه). يُرجى احترام شروط كل موقع. ولا تحصل المواقع المدرجة أعلاه على زر أيضًا."
+  },
+  "optionsSaved": {
+    "message": "تم الحفظ."
+  },
+  "optionsSectionPrivacy": {
+    "message": "ما يرسله هذا الامتداد، وإلى أين"
+  },
+  "optionsPrivacyIntro": {
+    "message": "عند استخدامك أحد أوامره، أو عند الاستحواذ على تنزيل، يمرّر الامتداد ما يلي إلى {APP_NAME} على هذا الـ Mac عبر المراسلة الأصلية للمتصفح (native messaging):"
+  },
+  "optionsPrivacyItemLink": {
+    "message": "عنوان الرابط ونصه في الصفحة، واسم الملف وحجمه ونوعه عندما يعرفها المتصفح؛"
+  },
+  "optionsPrivacyItemPage": {
+    "message": "عنوان الصفحة التي كان فيها الرابط واسمها؛"
+  },
+  "optionsPrivacyItemUserAgent": {
+    "message": "سلسلة وكيل المستخدم (user-agent) لمتصفحك؛"
+  },
+  "optionsPrivacyItemCookies": {
+    "message": "ملفات تعريف الارتباط الخاصة بالموقع لذلك الرابط، إذا كان الإعداد أعلاه مفعّلًا."
+  },
+  "optionsPrivacyMedia": {
+    "message": "لعرض الملفات في زر المشغّل، يدوّن الامتداد عناوين ملفات الصوت والفيديو التي تشغّلها علامة التبويب. تبقى هذه القائمة في ذاكرة المتصفح لتلك العلامة، وتُمسح عند انتقالها إلى صفحة أخرى، ولا تُرسَل إلا عند نقرك على الزر."
+  },
+  "optionsPrivacyNothingElse": {
+    "message": "لا يرسل شيئًا عبر الشبكة ولا شيئًا إلى أي جهة أخرى. يستخدم التطبيق هذه البيانات فقط لإجراء طلبات التنزيل، ولا يحفظ ملفات تعريف الارتباط مع قائمة التنزيلات أبدًا (تنتظر ملفات تعريف الارتباط الخاصة بالتنزيل غير المكتمل في سلسلة مفاتيح macOS حتى يكتمل، ما لم توقف ذلك في إعدادات التطبيق)، ويصبح عنوان الصفحة حقل «من أين» للملف في Finder. لا يقرأ الامتداد روابط الصفحة إلا عند اختيارك أحد أوامر «تنزيل … الروابط»."
+  },
+  "playerDownloadVideo": {
+    "message": "تنزيل الفيديو"
+  },
+  "playerDownloadAudio": {
+    "message": "تنزيل الصوت"
+  },
+  "playerSending": {
+    "message": "جارٍ الإرسال…"
+  },
+  "playerSent": {
+    "message": "تم الإرسال"
+  },
+  "playerNotSent": {
+    "message": "لم يُرسَل"
+  },
+  "playerNoAnswer": {
+    "message": "لم يردّ مدير التنزيل."
+  },
+  "playerDRM": {
+    "message": "وسائط هذا المشغّل محمية (DRM)، لذا لا يمكن تنزيلها."
+  },
+  "playerStreamsInPieces": {
+    "message": "يبث هذا المشغّل الوسائط على أجزاء. استخدم «تنزيل الفيديو في هذه الصفحة» من قائمة النقر بالزر الأيمن."
+  },
+  "playerNoMediaYet": {
+    "message": "لم يُعثر على ملف وسائط لهذا المشغّل بعد. ابدأ تشغيله ثم حاول مرة أخرى."
+  },
+  "playerFindOnPage": {
+    "message": "البحث عن الفيديو في هذه الصفحة"
+  },
+  "playerDownloadCover": {
+    "message": "تنزيل صورة الغلاف"
+  },
+  "playerChooseQualityInApp": {
+    "message": "اختيار الجودة في التطبيق"
+  },
+  "playerChooseQualityInAppHost": {
+    "message": "اختيار الجودة في التطبيق · $HOST$",
+    "placeholders": {
+      "host": {
+        "content": "$1",
+        "example": "cdn.example.com"
+      }
+    }
+  },
+  "playerStreamDASH": {
+    "message": "بث فيديو (DASH)"
+  },
+  "playerStreamHLS": {
+    "message": "بث فيديو (HLS)"
+  },
+  "playerChooseInAppWithSizes": {
+    "message": "الاختيار في التطبيق، مع الأحجام"
+  },
+  "sizeBytes": {
+    "message": "$SIZE$ بايت",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "512"
+      }
+    }
+  },
+  "sizeKB": {
+    "message": "$SIZE$ كيلوبايت",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "640.5"
+      }
+    }
+  },
+  "sizeMB": {
+    "message": "$SIZE$ ميغابايت",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "12.3"
+      }
+    }
+  },
+  "sizeGB": {
+    "message": "$SIZE$ غيغابايت",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "1.4"
+      }
+    }
+  },
+  "qualityBest": {
+    "message": "أفضل جودة"
+  },
+  "qualityHeight": {
+    "message": "$HEIGHT$p",
+    "placeholders": {
+      "height": {
+        "content": "$1",
+        "example": "720"
+      }
+    }
+  },
+  "qualityAudioOnly": {
+    "message": "الصوت فقط"
+  },
+  "qualityOther": {
+    "message": "جودات أخرى…"
+  },
+  "selectionDownloadLink": {
+    "message": "تنزيل الرابط باستخدام {APP_NAME}"
+  },
+  "selectionDownloadLinks": {
+    "message": "تنزيل الروابط باستخدام {APP_NAME} ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  }
+}

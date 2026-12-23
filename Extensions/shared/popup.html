@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="ui.css">
+  <style>
+    body { width: 320px; padding: 14px; }
+    header img { width: 24px; height: 24px; }
+    .actions { display: grid; gap: 8px; margin-top: 10px; }
+    #site { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  </style>
+</head>
+<body>
+  <header class="row">
+    <img src="icons/icon-48.png" alt="">
+    <h1 data-brand></h1>
+  </header>
+  <hr>
+  <div class="status">
+    <span id="dot" class="dot"></span>
+    <div>
+      <div id="status" data-i18n="popupChecking"></div>
+      <div id="help" class="muted" hidden></div>
+    </div>
+  </div>
+  <p id="lastError" class="error" hidden></p>
+  <label class="switch"><span data-i18n="popupTakeOver"></span><input id="capture" type="checkbox"></label>
+  <label class="switch" id="siteRow" hidden><span id="site"></span><input id="siteCapture" type="checkbox"></label>
+  <div class="actions">
+    <button id="pageLinks" data-i18n="popupDownloadPageLinks"></button>
+    <button id="grab" data-i18n="popupExploreSite"></button>
+    <button id="pageMedia" data-i18n="popupDownloadPageMedia"></button>
+    <button id="skip" data-i18n="popupSkipNext"></button>
+    <button id="options" data-i18n="popupSettings"></button>
+  </div>
+  <script src="brand.js"></script>
+  <script src="i18n.js"></script>
+  <script src="common.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

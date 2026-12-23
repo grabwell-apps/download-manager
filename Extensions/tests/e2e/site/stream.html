@@ -1,0 +1,9 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Streaming player</title>
+<style>body{font:15px -apple-system,sans-serif;margin:24px;background:#f4f5f7} video{display:block;margin:16px 0;border-radius:8px;background:#000}</style></head>
+<body><h1>Streaming player (blob source)</h1>
+<video id="player" width="640" height="360" controls muted></video>
+<script>
+// Like a video site: an interface sound loads alongside the stream. The button must not offer it.
+const ding = new Audio("/media/ui-sound.mp3"); ding.preload = "auto"; ding.load();
+fetch("/media/sample-clip.mp4").then(r => r.blob()).then(b => { const v = document.getElementById("player"); v.src = URL.createObjectURL(b); v.play().catch(() => {}); });</script>
+</body></html>

@@ -1,0 +1,405 @@
+{
+  "extensionDescription": {
+    "message": "Шаљите везе и преузимања апликацији {APP_NAME} на вашем Mac-у."
+  },
+  "menuDownloadLink": {
+    "message": "Преузми везу помоћу {APP_NAME}"
+  },
+  "menuDownloadMedia": {
+    "message": "Преузми медије помоћу {APP_NAME}"
+  },
+  "menuDownloadSelectedLinks": {
+    "message": "Преузми изабране везе помоћу {APP_NAME}…"
+  },
+  "menuDownloadAllLinks": {
+    "message": "Преузми све везе помоћу {APP_NAME}…"
+  },
+  "menuDownloadPageVideo": {
+    "message": "Преузми видео са ове странице помоћу {APP_NAME}…"
+  },
+  "menuExploreSite": {
+    "message": "Истражи овај сајт помоћу Преузимача сајтова апликације {APP_NAME}…"
+  },
+  "errorNoWebLinks": {
+    "message": "Нису пронађене веб везе."
+  },
+  "errorNotWebLink": {
+    "message": "То није веб веза."
+  },
+  "errorNotWebPage": {
+    "message": "То није веб страница (http или https)."
+  },
+  "errorUnknown": {
+    "message": "Непозната грешка"
+  },
+  "errorNoReply": {
+    "message": "Нема одговора од {APP_NAME}"
+  },
+  "badgeSent": {
+    "message": "✓"
+  },
+  "badgeError": {
+    "message": "!"
+  },
+  "popupChecking": {
+    "message": "Провера…"
+  },
+  "popupConnected": {
+    "message": "Повезано са $APP$",
+    "placeholders": {
+      "app": {
+        "content": "$1",
+        "example": "Grabwell"
+      }
+    }
+  },
+  "popupConnectedVersion": {
+    "message": "Повезано са $APP$ $VERSION$",
+    "placeholders": {
+      "app": {
+        "content": "$1",
+        "example": "Grabwell"
+      },
+      "version": {
+        "content": "$2",
+        "example": "0.2.0"
+      }
+    }
+  },
+  "popupCannotReach": {
+    "message": "{APP_NAME} није доступан"
+  },
+  "popupHelpSafari": {
+    "message": "Отворите {APP_NAME} једном, па покушајте поново."
+  },
+  "popupHelpConnect": {
+    "message": "Отворите {APP_NAME}, изаберите Подешавања › Прегледачи и кликните на Повежи. До тада преузимања остају у прегледачу."
+  },
+  "popupTakeOver": {
+    "message": "Преузимај преузимања"
+  },
+  "popupTakeOverOnSite": {
+    "message": "Преузимај на $SITE$",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "popupDownloadPageLinks": {
+    "message": "Преузми везе са ове странице…"
+  },
+  "popupDownloadPageMedia": {
+    "message": "Преузми медије са ове странице…"
+  },
+  "popupExploreSite": {
+    "message": "Истражи овај сајт…"
+  },
+  "popupSkipNext": {
+    "message": "Препусти следеће преузимање прегледачу"
+  },
+  "popupSkipNextDone": {
+    "message": "Следеће преузимање (у року од минута) остаје у прегледачу"
+  },
+  "popupSettings": {
+    "message": "Подешавања"
+  },
+  "popupSending": {
+    "message": "Слање…"
+  },
+  "popupLookingForMedia": {
+    "message": "Тражење медија…"
+  },
+  "optionsPageTitle": {
+    "message": "Подешавања проширења {APP_NAME}"
+  },
+  "optionsHeading": {
+    "message": "Проширење прегледача {APP_NAME}"
+  },
+  "optionsIntro": {
+    "message": "Шаље везе и преузимања из овог прегледача апликацији {APP_NAME} на вашем Mac-у."
+  },
+  "optionsSectionCapture": {
+    "message": "Преузимање преузимања"
+  },
+  "optionsNoCaptureSafari": {
+    "message": "Safari не дозвољава проширењима да преузму његова преузимања. Користите мени десног клика, ⌥-клик на везу или дугме преко видео плејера да бисте ствари слали апликацији {APP_NAME}."
+  },
+  "optionsCapture": {
+    "message": "Шаљи апликацији {APP_NAME} преузимања која прегледач покрене"
+  },
+  "optionsFileTypes": {
+    "message": "Типови датотека"
+  },
+  "optionsFileTypesNote": {
+    "message": "Наставци датотека раздвојени размацима. Остале датотеке се преузимају у прегледачу као и обично."
+  },
+  "optionsRestoreDefaultTypes": {
+    "message": "Врати подразумеване типове"
+  },
+  "optionsMinSize": {
+    "message": "Најмања величина за преузимање (KB)"
+  },
+  "optionsMinSizeNote": {
+    "message": "0 преузима сваку величину. Преузимања чију величину прегледач још не зна увек се преузимају."
+  },
+  "optionsExcludedSites": {
+    "message": "Сајтови и адресе које треба заобићи"
+  },
+  "optionsExcludedSitesNote": {
+    "message": "Једна по реду. example.com обухвата и своје поддомене. Ред са * је шаблон адресе: https://example.org/files/* или *.example.net/*.zip (* замењује било шта)."
+  },
+  "optionsClearList": {
+    "message": "Очисти листу"
+  },
+  "optionsCapturePrivate": {
+    "message": "Преузимај преузимања и у приватним прозорима"
+  },
+  "optionsSendCookies": {
+    "message": "Шаљи колачиће сајта уз сваку везу"
+  },
+  "optionsSectionClicks": {
+    "message": "Кликтање на везе"
+  },
+  "optionsForceKey": {
+    "message": "Држите при клику на везу да бисте је послали апликацији {APP_NAME}"
+  },
+  "keyOption": {
+    "message": "⌥ Option"
+  },
+  "keyOptionShift": {
+    "message": "⌥⇧ Option-Shift"
+  },
+  "keyControlOption": {
+    "message": "⌃⌥ Control-Option"
+  },
+  "keyNone": {
+    "message": "Без тастера"
+  },
+  "optionsForceKeyNote": {
+    "message": "Шаље везу без обзира на тип датотеке, чак и ону коју би прегледач отворио као страницу."
+  },
+  "optionsForceKeyHold": {
+    "message": "Држање тастера шаље и следеће преузимање које почне (за странице типа „преузимање почиње за неколико секунди”)"
+  },
+  "optionsForceKeySkipsPages": {
+    "message": "Тастер оставља прегледачу везе ка страницама, сликама и скриптама"
+  },
+  "optionsSkipKey": {
+    "message": "Држите при клику на везу да би је преузео прегледач"
+  },
+  "optionsSelectionPanel": {
+    "message": "Понуди преузимање веза у изабраном тексту"
+  },
+  "optionsSelectionPanelMini": {
+    "message": "Нека то дугме буде мало (само икона)"
+  },
+  "optionsSelectionPanelSites": {
+    "message": "Само на овим сајтовима"
+  },
+  "optionsSelectionPanelSitesPlaceholder": {
+    "message": "Сви сајтови"
+  },
+  "optionsSelectionPanelSitesNote": {
+    "message": "Један по реду, као у листи изнад. Ако је празно, нуди се свуда."
+  },
+  "optionsSectionMenu": {
+    "message": "Мени десног клика"
+  },
+  "optionsMenuLink": {
+    "message": "Преузми везу"
+  },
+  "optionsMenuMedia": {
+    "message": "Преузми медије (слике, видео, звук)"
+  },
+  "optionsMenuSelection": {
+    "message": "Преузми изабране везе"
+  },
+  "optionsMenuPage": {
+    "message": "Преузми све везе (на страници)"
+  },
+  "optionsMenuPageVideo": {
+    "message": "Преузми видео са ове странице"
+  },
+  "optionsMenuGrab": {
+    "message": "Истражи овај сајт помоћу Преузимача сајтова"
+  },
+  "optionsCookiesNote": {
+    "message": "Без колачића, преузимања за која морате бити пријављени на сајт неће успети у апликацији. Колачићи из приватних прозора се никада не шаљу."
+  },
+  "optionsSectionPlayers": {
+    "message": "Видео и аудио плејери"
+  },
+  "optionsMediaButton": {
+    "message": "Прикажи дугме за преузимање преко видео и аудио плејера"
+  },
+  "optionsMediaButtonMini": {
+    "message": "Нека дугме буде мало (само икона)"
+  },
+  "optionsMediaButtonVideo": {
+    "message": "Преко видео плејера"
+  },
+  "optionsMediaButtonAudio": {
+    "message": "Преко аудио плејера"
+  },
+  "optionsMediaButtonHideDRM": {
+    "message": "Без дугмета преко плејера заштићених DRM-ом"
+  },
+  "optionsMediaMinSeconds": {
+    "message": "Само за медије који трају најмање оволико (секунди)"
+  },
+  "optionsMediaMinSecondsNote": {
+    "message": "0 га приказује за било коју дужину. Кратки снимци као што су најаве и рекламе тада не добијају дугме. Медији чија дужина још није позната увек га добијају."
+  },
+  "optionsMediaButtonNote": {
+    "message": "Дугме нуди датотеку плејера када је то обична веб датотека. Плејери који стримују у деловима и медији заштићени DRM-ом не могу се овако преузети (дугме то каже, осим ако је за њих искључено изнад). Поштујте услове сваког сајта. Ни сајтови наведени изнад не добијају дугме."
+  },
+  "optionsSaved": {
+    "message": "Сачувано."
+  },
+  "optionsSectionPrivacy": {
+    "message": "Шта ово проширење шаље и где"
+  },
+  "optionsPrivacyIntro": {
+    "message": "Када користите неку од његових команди или када се преузимање преузме, проширење прослеђује следеће апликацији {APP_NAME} на овом Mac-у, преко изворне размене порука (native messaging) прегледача:"
+  },
+  "optionsPrivacyItemLink": {
+    "message": "адресу везе, њен текст на страници и име, величину и тип датотеке када их прегледач зна;"
+  },
+  "optionsPrivacyItemPage": {
+    "message": "адресу и наслов странице на којој је била веза;"
+  },
+  "optionsPrivacyItemUserAgent": {
+    "message": "user-agent ниску вашег прегледача;"
+  },
+  "optionsPrivacyItemCookies": {
+    "message": "колачиће сајта за ту везу, ако је подешавање изнад укључено."
+  },
+  "optionsPrivacyMedia": {
+    "message": "Да би нудило датотеке у дугмету плејера, проширење бележи адресе аудио и видео датотека које картица репродукује. Та листа остаје у меморији прегледача за ту картицу, брише се када картица пређе на другу страницу и шаље се само када кликнете на дугме."
+  },
+  "optionsPrivacyNothingElse": {
+    "message": "Не шаље ништа преко мреже нити било коме другом. Апликација их користи само за захтеве за преузимање, никада не чува колачиће са листом преузимања (колачићи недовршеног преузимања чекају у привеску кључева macOS-а док се оно не заврши, осим ако то не искључите у подешавањима апликације), а адреса странице постаје поље „Where from” датотеке у Finder-у. Проширење чита везе са странице само када изаберете команду „Преузми … везе”."
+  },
+  "playerDownloadVideo": {
+    "message": "Преузми видео"
+  },
+  "playerDownloadAudio": {
+    "message": "Преузми звук"
+  },
+  "playerSending": {
+    "message": "Слање…"
+  },
+  "playerSent": {
+    "message": "Послато"
+  },
+  "playerNotSent": {
+    "message": "Није послато"
+  },
+  "playerNoAnswer": {
+    "message": "Менаџер преузимања није одговорио."
+  },
+  "playerDRM": {
+    "message": "Медији овог плејера су заштићени (DRM), па се не могу преузети."
+  },
+  "playerStreamsInPieces": {
+    "message": "Овај плејер стримује медије у деловима. Користите „Преузми видео са ове странице” из менија десног клика."
+  },
+  "playerNoMediaYet": {
+    "message": "За овај плејер још није пронађена медијска датотека. Покрените репродукцију, па покушајте поново."
+  },
+  "playerFindOnPage": {
+    "message": "Пронађи видео на овој страници"
+  },
+  "playerDownloadCover": {
+    "message": "Преузми насловну слику"
+  },
+  "playerChooseQualityInApp": {
+    "message": "Изаберите квалитет у апликацији"
+  },
+  "playerChooseQualityInAppHost": {
+    "message": "Изаберите квалитет у апликацији · $HOST$",
+    "placeholders": {
+      "host": {
+        "content": "$1",
+        "example": "cdn.example.com"
+      }
+    }
+  },
+  "playerStreamDASH": {
+    "message": "Видео стрим (DASH)"
+  },
+  "playerStreamHLS": {
+    "message": "Видео стрим (HLS)"
+  },
+  "playerChooseInAppWithSizes": {
+    "message": "Изаберите у апликацији, са величинама"
+  },
+  "sizeBytes": {
+    "message": "$SIZE$ бајтова",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "512"
+      }
+    }
+  },
+  "sizeKB": {
+    "message": "$SIZE$ KB",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "640.5"
+      }
+    }
+  },
+  "sizeMB": {
+    "message": "$SIZE$ MB",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "12.3"
+      }
+    }
+  },
+  "sizeGB": {
+    "message": "$SIZE$ GB",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "1.4"
+      }
+    }
+  },
+  "qualityBest": {
+    "message": "Најбољи квалитет"
+  },
+  "qualityHeight": {
+    "message": "$HEIGHT$p",
+    "placeholders": {
+      "height": {
+        "content": "$1",
+        "example": "720"
+      }
+    }
+  },
+  "qualityAudioOnly": {
+    "message": "Само звук"
+  },
+  "qualityOther": {
+    "message": "Други квалитети…"
+  },
+  "selectionDownloadLink": {
+    "message": "Преузми везу помоћу {APP_NAME}"
+  },
+  "selectionDownloadLinks": {
+    "message": "Преузми везе помоћу {APP_NAME} ($COUNT$)",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  }
+}

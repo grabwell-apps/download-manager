@@ -1,0 +1,405 @@
+{
+  "extensionDescription": {
+    "message": "Macの{APP_NAME}にリンクとダウンロードを送信します。"
+  },
+  "menuDownloadLink": {
+    "message": "{APP_NAME}でリンクをダウンロード"
+  },
+  "menuDownloadMedia": {
+    "message": "{APP_NAME}でメディアをダウンロード"
+  },
+  "menuDownloadSelectedLinks": {
+    "message": "{APP_NAME}で選択したリンクをダウンロード…"
+  },
+  "menuDownloadAllLinks": {
+    "message": "{APP_NAME}ですべてのリンクをダウンロード…"
+  },
+  "menuDownloadPageVideo": {
+    "message": "{APP_NAME}でこのページのビデオをダウンロード…"
+  },
+  "menuExploreSite": {
+    "message": "{APP_NAME}のサイト一括取得でこのサイトを探索…"
+  },
+  "errorNoWebLinks": {
+    "message": "Webリンクが見つかりません。"
+  },
+  "errorNotWebLink": {
+    "message": "Webリンクではありません。"
+  },
+  "errorNotWebPage": {
+    "message": "このページはWebページ（httpまたはhttps）ではありません。"
+  },
+  "errorUnknown": {
+    "message": "不明なエラー"
+  },
+  "errorNoReply": {
+    "message": "{APP_NAME}から応答がありません"
+  },
+  "badgeSent": {
+    "message": "✓"
+  },
+  "badgeError": {
+    "message": "!"
+  },
+  "popupChecking": {
+    "message": "確認中…"
+  },
+  "popupConnected": {
+    "message": "$APP$に接続済み",
+    "placeholders": {
+      "app": {
+        "content": "$1",
+        "example": "Grabwell"
+      }
+    }
+  },
+  "popupConnectedVersion": {
+    "message": "$APP$ $VERSION$に接続済み",
+    "placeholders": {
+      "app": {
+        "content": "$1",
+        "example": "Grabwell"
+      },
+      "version": {
+        "content": "$2",
+        "example": "0.2.0"
+      }
+    }
+  },
+  "popupCannotReach": {
+    "message": "{APP_NAME}に接続できません"
+  },
+  "popupHelpSafari": {
+    "message": "{APP_NAME}を一度開いてから、もう一度お試しください。"
+  },
+  "popupHelpConnect": {
+    "message": "{APP_NAME}を開き、「設定」›「ブラウザ」を選んで「接続」をクリックしてください。それまでダウンロードはブラウザに残ります。"
+  },
+  "popupTakeOver": {
+    "message": "ダウンロードを引き継ぐ"
+  },
+  "popupTakeOverOnSite": {
+    "message": "$SITE$で引き継ぐ",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "popupDownloadPageLinks": {
+    "message": "このページのリンクをダウンロード…"
+  },
+  "popupDownloadPageMedia": {
+    "message": "このページのメディアをダウンロード…"
+  },
+  "popupExploreSite": {
+    "message": "このサイトを探索…"
+  },
+  "popupSkipNext": {
+    "message": "次のダウンロードをブラウザに任せる"
+  },
+  "popupSkipNextDone": {
+    "message": "次のダウンロード（1分以内）はブラウザに残ります"
+  },
+  "popupSettings": {
+    "message": "設定"
+  },
+  "popupSending": {
+    "message": "送信中…"
+  },
+  "popupLookingForMedia": {
+    "message": "メディアを探しています…"
+  },
+  "optionsPageTitle": {
+    "message": "{APP_NAME}機能拡張の設定"
+  },
+  "optionsHeading": {
+    "message": "{APP_NAME}ブラウザ機能拡張"
+  },
+  "optionsIntro": {
+    "message": "このブラウザからMacの{APP_NAME}に、リンクとダウンロードを送信します。"
+  },
+  "optionsSectionCapture": {
+    "message": "ダウンロードの引き継ぎ"
+  },
+  "optionsNoCaptureSafari": {
+    "message": "Safariでは、機能拡張がダウンロードを引き継ぐことはできません。{APP_NAME}に送信するには、右クリックメニュー、リンクの⌥クリック、またはビデオプレーヤ上のボタンを使用してください。"
+  },
+  "optionsCapture": {
+    "message": "ブラウザで開始したダウンロードを{APP_NAME}に送信"
+  },
+  "optionsFileTypes": {
+    "message": "ファイルタイプ"
+  },
+  "optionsFileTypesNote": {
+    "message": "拡張子をスペースで区切って入力します。ほかのファイルは通常どおりブラウザでダウンロードされます。"
+  },
+  "optionsRestoreDefaultTypes": {
+    "message": "デフォルトのタイプに戻す"
+  },
+  "optionsMinSize": {
+    "message": "引き継ぐ最小サイズ（KB）"
+  },
+  "optionsMinSizeNote": {
+    "message": "0にするとすべてのサイズを引き継ぎます。ブラウザがまだサイズを把握していないダウンロードは、常に引き継がれます。"
+  },
+  "optionsExcludedSites": {
+    "message": "対象外にするサイトとアドレス"
+  },
+  "optionsExcludedSitesNote": {
+    "message": "1行に1つずつ入力します。example.comはそのサブドメインも対象になります。*を含む行はアドレスのパターンです: https://example.org/files/* または *.example.net/*.zip（*は任意の文字列を表します）。"
+  },
+  "optionsClearList": {
+    "message": "リストを消去"
+  },
+  "optionsCapturePrivate": {
+    "message": "プライベートウインドウでのダウンロードも引き継ぐ"
+  },
+  "optionsSendCookies": {
+    "message": "各リンクとともにサイトのCookieを送信"
+  },
+  "optionsSectionClicks": {
+    "message": "リンクのクリック"
+  },
+  "optionsForceKey": {
+    "message": "押しながらリンクをクリックすると{APP_NAME}に送信"
+  },
+  "keyOption": {
+    "message": "⌥ Option"
+  },
+  "keyOptionShift": {
+    "message": "⌥⇧ Option＋Shift"
+  },
+  "keyControlOption": {
+    "message": "⌃⌥ Control＋Option"
+  },
+  "keyNone": {
+    "message": "キーなし"
+  },
+  "optionsForceKeyNote": {
+    "message": "ファイルタイプに関係なく、このブラウザがページとして開くリンクでも送信します。"
+  },
+  "optionsForceKeyHold": {
+    "message": "キーを押している間は、次に開始されるダウンロードも送信（「数秒後にダウンロードが始まります」というページ用）"
+  },
+  "optionsForceKeySkipsPages": {
+    "message": "このキーを押していても、ページ、画像、スクリプトへのリンクはブラウザに任せる"
+  },
+  "optionsSkipKey": {
+    "message": "押しながらリンクをクリックするとブラウザでダウンロード"
+  },
+  "optionsSelectionPanel": {
+    "message": "選択したテキスト内のリンクのダウンロードを提案"
+  },
+  "optionsSelectionPanelMini": {
+    "message": "そのボタンを小さくする（アイコンのみ）"
+  },
+  "optionsSelectionPanelSites": {
+    "message": "次のサイトのみ"
+  },
+  "optionsSelectionPanelSitesPlaceholder": {
+    "message": "すべてのサイト"
+  },
+  "optionsSelectionPanelSitesNote": {
+    "message": "上のリストと同様に1行に1つずつ入力します。空のままにすると、すべてのサイトで提案します。"
+  },
+  "optionsSectionMenu": {
+    "message": "右クリックメニュー"
+  },
+  "optionsMenuLink": {
+    "message": "リンクをダウンロード"
+  },
+  "optionsMenuMedia": {
+    "message": "メディアをダウンロード（画像、ビデオ、オーディオ）"
+  },
+  "optionsMenuSelection": {
+    "message": "選択したリンクをダウンロード"
+  },
+  "optionsMenuPage": {
+    "message": "すべてのリンクをダウンロード（ページ内）"
+  },
+  "optionsMenuPageVideo": {
+    "message": "このページのビデオをダウンロード"
+  },
+  "optionsMenuGrab": {
+    "message": "サイト一括取得でこのサイトを探索"
+  },
+  "optionsCookiesNote": {
+    "message": "Cookieがないと、サイトへのサインインが必要なダウンロードはアプリで失敗します。プライベートウインドウのCookieが送信されることはありません。"
+  },
+  "optionsSectionPlayers": {
+    "message": "ビデオとオーディオのプレーヤ"
+  },
+  "optionsMediaButton": {
+    "message": "ビデオとオーディオのプレーヤ上にダウンロードボタンを表示"
+  },
+  "optionsMediaButtonMini": {
+    "message": "ボタンを小さくする（アイコンのみ）"
+  },
+  "optionsMediaButtonVideo": {
+    "message": "ビデオプレーヤ上"
+  },
+  "optionsMediaButtonAudio": {
+    "message": "オーディオプレーヤ上"
+  },
+  "optionsMediaButtonHideDRM": {
+    "message": "DRMで保護されたプレーヤにはボタンを表示しない"
+  },
+  "optionsMediaMinSeconds": {
+    "message": "この長さ以上のメディアのみ（秒）"
+  },
+  "optionsMediaMinSecondsNote": {
+    "message": "0にすると長さに関係なく表示します。0より大きくすると、プレビューや広告などの短いクリップにはボタンが表示されません。長さがまだわからないメディアには常に表示されます。"
+  },
+  "optionsMediaButtonNote": {
+    "message": "プレーヤのファイルが通常のWebファイルの場合は、ボタンでそのファイルを提供します。分割してストリーミングするプレーヤやDRMで保護されたメディアは、この方法ではダウンロードできません（上でオフにしていない限り、ボタンにその旨が表示されます）。各サイトの利用規約を守ってください。上に記載したサイトにもボタンは表示されません。"
+  },
+  "optionsSaved": {
+    "message": "保存しました。"
+  },
+  "optionsSectionPrivacy": {
+    "message": "この機能拡張が送信する内容と送信先"
+  },
+  "optionsPrivacyIntro": {
+    "message": "コマンドを使用したとき、またはダウンロードが引き継がれたとき、この機能拡張はブラウザのネイティブメッセージングを通じて、このMacの{APP_NAME}に次の情報を渡します:"
+  },
+  "optionsPrivacyItemLink": {
+    "message": "リンクのアドレス、ページ上のリンクのテキスト、およびブラウザが把握している場合はファイルの名前、サイズ、種類"
+  },
+  "optionsPrivacyItemPage": {
+    "message": "リンクがあったページのアドレスとタイトル"
+  },
+  "optionsPrivacyItemUserAgent": {
+    "message": "ブラウザのユーザエージェント文字列"
+  },
+  "optionsPrivacyItemCookies": {
+    "message": "上の設定がオンの場合は、そのリンクに対するサイトのCookie"
+  },
+  "optionsPrivacyMedia": {
+    "message": "プレーヤのボタンでファイルを提供するために、この機能拡張はタブで再生されたオーディオファイルとビデオファイルのアドレスを記録します。このリストはそのタブ用にブラウザのメモリ内にのみ保持され、タブが別のページに移ると消去され、ボタンをクリックしたときにのみ送信されます。"
+  },
+  "optionsPrivacyNothingElse": {
+    "message": "ネットワーク経由でも、ほかの誰に対しても、何も送信しません。アプリはこれらの情報をダウンロードのリクエストにのみ使用し、Cookieをダウンロードリストと一緒に保存することはありません（未完了のダウンロードのCookieは、アプリの設定でオフにしない限り、完了するまでmacOSのキーチェーンに保管されます）。また、ページのアドレスはFinderでファイルの「取得元」になります。この機能拡張がページのリンクを読み取るのは、「…リンクをダウンロード」コマンドを選んだときだけです。"
+  },
+  "playerDownloadVideo": {
+    "message": "ビデオをダウンロード"
+  },
+  "playerDownloadAudio": {
+    "message": "オーディオをダウンロード"
+  },
+  "playerSending": {
+    "message": "送信中…"
+  },
+  "playerSent": {
+    "message": "送信済み"
+  },
+  "playerNotSent": {
+    "message": "送信できませんでした"
+  },
+  "playerNoAnswer": {
+    "message": "ダウンロードマネージャから応答がありませんでした。"
+  },
+  "playerDRM": {
+    "message": "このプレーヤのメディアは保護されている（DRM）ため、ダウンロードできません。"
+  },
+  "playerStreamsInPieces": {
+    "message": "このプレーヤはメディアを分割してストリーミングしています。右クリックメニューの「このページのビデオをダウンロード」を使用してください。"
+  },
+  "playerNoMediaYet": {
+    "message": "このプレーヤのメディアファイルはまだ見つかりません。再生を開始してから、もう一度お試しください。"
+  },
+  "playerFindOnPage": {
+    "message": "このページのビデオを探す"
+  },
+  "playerDownloadCover": {
+    "message": "カバー画像をダウンロード"
+  },
+  "playerChooseQualityInApp": {
+    "message": "画質はアプリで選択"
+  },
+  "playerChooseQualityInAppHost": {
+    "message": "画質はアプリで選択 · $HOST$",
+    "placeholders": {
+      "host": {
+        "content": "$1",
+        "example": "cdn.example.com"
+      }
+    }
+  },
+  "playerStreamDASH": {
+    "message": "ビデオストリーム（DASH）"
+  },
+  "playerStreamHLS": {
+    "message": "ビデオストリーム（HLS）"
+  },
+  "playerChooseInAppWithSizes": {
+    "message": "アプリでサイズを確認して選択"
+  },
+  "sizeBytes": {
+    "message": "$SIZE$バイト",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "512"
+      }
+    }
+  },
+  "sizeKB": {
+    "message": "$SIZE$ KB",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "640.5"
+      }
+    }
+  },
+  "sizeMB": {
+    "message": "$SIZE$ MB",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "12.3"
+      }
+    }
+  },
+  "sizeGB": {
+    "message": "$SIZE$ GB",
+    "placeholders": {
+      "size": {
+        "content": "$1",
+        "example": "1.4"
+      }
+    }
+  },
+  "qualityBest": {
+    "message": "最高画質"
+  },
+  "qualityHeight": {
+    "message": "$HEIGHT$p",
+    "placeholders": {
+      "height": {
+        "content": "$1",
+        "example": "720"
+      }
+    }
+  },
+  "qualityAudioOnly": {
+    "message": "オーディオのみ"
+  },
+  "qualityOther": {
+    "message": "ほかの画質…"
+  },
+  "selectionDownloadLink": {
+    "message": "{APP_NAME}でリンクをダウンロード"
+  },
+  "selectionDownloadLinks": {
+    "message": "{APP_NAME}でリンクをダウンロード（$COUNT$）",
+    "placeholders": {
+      "count": {
+        "content": "$1",
+        "example": "3"
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+This application includes FFmpeg (https://ffmpeg.org), version 9.1, used only to repackage downloaded audio and
+video streams into one file (for example WebM video with Opus audio into MKV). It is a separate program in
+Contents/Helpers/ffmpeg, run as a separate process.
+
+FFmpeg is licensed under the GNU Lesser General Public License, version 2.1 or later; the licence text is in
+ffmpeg-LGPL-2.1.txt next to this file. This build contains no GPL or non-free components.
+
+Source: the unmodified release https://ffmpeg.org/releases/ffmpeg-9.1.tar.xz
+(SHA-256 1a4d394ae63d190a526cd052eb4415c156b5c5e2df37efab41a7de0b8fde2433, signed with FFmpeg's release key
+FCF986EA15E6E293A5644F10B4322F04D67658D8), configured as in scripts/build-ffmpeg.sh of this application's source:
+--disable-everything --disable-autodetect --disable-network --disable-programs --enable-ffmpeg --enable-static
+--enable-zlib, with only the file and pipe protocols, the Matroska/WebM, MP4/MOV, MPEG-TS, Ogg, AAC, MP3, FLAC, WAV
+and subtitle demuxers and muxers, the matching parsers and bitstream filters, and text-subtitle codecs.
+FFmpeg is a trademark of Fabrice Bellard, originator of the FFmpeg project.

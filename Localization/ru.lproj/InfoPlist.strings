@@ -1,0 +1,4 @@
+/* ru: Info.plist text. {APP_NAME} is filled in when the app is built. */
+
+"NSAppleEventsUsageDescription" = "{APP_NAME} просит «System Events» выключить ваш Mac, когда вы выбираете «Выключить Mac» для момента завершения загрузок.";
+"Web Link" = "Веб-ссылка";

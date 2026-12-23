@@ -1,0 +1,4 @@
+/* vi: Info.plist text. {APP_NAME} is filled in when the app is built. */
+
+"NSAppleEventsUsageDescription" = "{APP_NAME} yêu cầu System Events tắt Mac của bạn khi bạn chọn “Tắt máy Mac” cho thời điểm các mục tải xuống hoàn tất.";
+"Web Link" = "Liên kết web";

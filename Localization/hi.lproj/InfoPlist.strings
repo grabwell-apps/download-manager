@@ -1,0 +1,4 @@
+/* hi: Info.plist text. {APP_NAME} is filled in when the app is built. */
+
+"NSAppleEventsUsageDescription" = "जब डाउनलोड पूरे होने पर आप “Mac बंद करें” चुनते हैं, तो {APP_NAME} System Events से आपका Mac बंद करने को कहता है।";
+"Web Link" = "वेब लिंक";
